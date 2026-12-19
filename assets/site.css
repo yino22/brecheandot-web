@@ -1,0 +1,77 @@
+/* BRECHEANDOT — estilos de las páginas (Privacidad, Nosotros, Contacto).
+   La portada (index.html) lleva los suyos propios, del diseño aprobado. */
+button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+:root {
+  --bg: #f2f3f5;
+  --surface: #ffffff;
+  --ink: #101418;
+  --muted: #5b6470;
+  --line: #dde1e6;
+  --red: #d90429;
+  --red-dark: #a90320;
+  --nav-bg: #101418;
+  --nav-ink: #f2f4f6;
+  --shadow: 0 1px 2px rgba(16,20,24,.06), 0 8px 24px rgba(16,20,24,.06);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0d10;
+    --surface: #14171c;
+    --ink: #f2f4f6;
+    --muted: #9aa4ae;
+    --line: #262b33;
+    --red: #ff2e4d;
+    --red-dark: #ff2e4d;
+    --nav-bg: #05070a;
+    --nav-ink: #f2f4f6;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Barlow", system-ui, sans-serif; font-size: 16px; line-height: 1.45;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+.wrap { max-width: 1220px; margin: 0 auto; padding: 0 16px; }
+
+.topbar { background: var(--nav-bg); color: var(--nav-ink); font-size: .82rem; }
+.topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 38px; padding-top: 4px; padding-bottom: 4px; }
+.socials { display: flex; gap: 4px; }
+.socials a { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 8px; color: var(--nav-ink); }
+.socials a:hover { background: rgba(255,255,255,.14); }
+.socials svg { width: 18px; height: 18px; fill: currentColor; }
+
+.masthead { background: var(--surface); border-bottom: 3px solid var(--red); }
+.masthead .wrap { display: flex; align-items: center; gap: 16px; padding-top: 14px; padding-bottom: 12px; flex-wrap: wrap; }
+.logo-img { height: 72px; width: auto; border-radius: 12px; box-shadow: var(--shadow); }
+@media (max-width: 560px) { .logo-img { height: 56px; border-radius: 9px; } }
+.wordmark {
+  font-family: "Barlow Condensed", sans-serif; font-weight: 800;
+  font-size: clamp(2.1rem, 5vw, 3rem); line-height: .95; letter-spacing: .01em;
+  text-transform: uppercase; text-decoration: none; color: var(--ink);
+}
+.wordmark .t, .wordmark .dot { color: var(--red); }
+.tagline { margin: 2px 0 0; color: var(--muted); font-size: .92rem; font-weight: 500; }
+
+.pagina { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 24px 22px; margin: 22px 0 6px; max-width: 860px; }
+.pagina h1 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 6px; }
+.pagina h2 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: 1.35rem; margin: 24px 0 6px; }
+.pagina p, .pagina li { font-size: 1rem; }
+.pagina .muted { color: var(--muted); }
+.pagina a { color: var(--red-dark); font-weight: 600; }
+.pagina .redes-lista { list-style: none; padding: 0; display: grid; gap: 8px; }
+.pagina .redes-lista a { display: inline-flex; min-height: 38px; align-items: center; }
+
+footer { margin-top: 36px; background: var(--nav-bg); color: var(--nav-ink); padding: 26px 0 calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+footer .cols { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+footer .wordmark { color: var(--nav-ink); font-size: 1.8rem; }
+footer p { color: rgba(255,255,255,.66); font-size: .9rem; margin: 8px 0 0; max-width: 44ch; }
+footer ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px 18px; flex-wrap: wrap; }
+footer ul a { color: rgba(255,255,255,.8); text-decoration: none; padding: 5px 0; display: inline-block; min-height: 32px; }
+footer ul a:hover { color: #fff; text-decoration: underline; }
+.nota-diseno { border-top: 1px solid rgba(255,255,255,.16); margin-top: 20px; padding-top: 14px; font-size: .82rem; color: rgba(255,255,255,.55); }
