@@ -1,0 +1,5 @@
+# ads.txt de BRECHEANDOT (brecheandot.com)
+# Todavia no hay anuncios: este archivo queda listo para Google AdSense.
+# Cuando Google entregue el ID de editor, reemplaza la linea de ejemplo
+# por la real (sin el #):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

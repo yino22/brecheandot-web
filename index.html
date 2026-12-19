@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="BRECHEANDOT — Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a la web; los videos, de las redes directo a aquí." />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <title>BRECHEANDOT — Noticias en caliente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <!-- AdSense (v1.87): cuando Google apruebe la cuenta, pega el ID de
+         editor en BRECHE_ADSENSE (abajo, antes del script principal) y los
+         espacios .ad-slot se convierten en anuncios reales. Mientras tanto
+         enseñan un módulo discreto de la casa, nunca un hueco vacío. -->
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #f2f3f5;
+        --surface: #ffffff;
+        --surface-2: #e9ebee;
+        --ink: #101418;
+        --muted: #5b6470;
+        --line: #dde1e6;
+        --red: #d90429;
+        --red-dark: #a90320;
+        --auto: #0a7d4f;
+        --auto-bg: #e2f4ea;
+        --nav-bg: #101418;
+        --nav-ink: #f2f4f6;
+        --chip-bg: #ffffff;
+        --shadow: 0 1px 2px rgba(16,20,24,.06), 0 8px 24px rgba(16,20,24,.06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0d10;
+          --surface: #14171c;
+          --surface-2: #1c2027;
+          --ink: #f2f4f6;
+          --muted: #9aa4ae;
+          --line: #262b33;
+          --red: #ff2e4d;
+          --red-dark: #ff2e4d;
+          --auto: #35c37d;
+          --auto-bg: #123527;
+          --nav-bg: #05070a;
+          --nav-ink: #f2f4f6;
+          --chip-bg: #14171c;
+          --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Barlow", system-ui, sans-serif;
+        font-size: 16px;
+        line-height: 1.45;
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; }
+      .wrap { max-width: 1220px; margin: 0 auto; padding: 0 16px; }
+
+      /* ---------- Barra superior ---------- */
+      .topbar {
+        background: var(--nav-bg); color: var(--nav-ink);
+        font-size: .82rem;
+      }
+      .topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 38px; padding-top: 4px; padding-bottom: 4px; }
+      .topbar .fecha { text-transform: capitalize; letter-spacing: .02em; opacity: .92; }
+      .socials { display: flex; gap: 4px; }
+      .socials a {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 36px; height: 36px; border-radius: 8px; color: var(--nav-ink);
+      }
+      .socials a:hover { background: rgba(255,255,255,.14); }
+      .socials svg { width: 18px; height: 18px; fill: currentColor; }
+
+      /* ---------- Masthead ---------- */
+      .masthead { background: var(--surface); border-bottom: 3px solid var(--red); }
+      .masthead .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 12px; flex-wrap: wrap; }
+      .marca { display: flex; align-items: center; gap: 16px; min-width: 0; }
+      .logo-img { height: 84px; width: auto; border-radius: 12px; box-shadow: var(--shadow); flex-shrink: 0; }
+      @media (max-width: 560px) { .logo-img { height: 62px; border-radius: 9px; } .marca { gap: 12px; } }
+      footer .logo-img { height: 68px; box-shadow: none; margin-bottom: 12px; }
+      .wordmark {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 800;
+        font-size: clamp(2.4rem, 6vw, 3.6rem); line-height: .95; letter-spacing: .01em;
+        text-transform: uppercase; text-decoration: none; color: var(--ink);
+      }
+      .wordmark .t { color: var(--red); }
+      .wordmark .dot { color: var(--red); }
+      .tagline { margin: 2px 0 0; color: var(--muted); font-size: .92rem; font-weight: 500; }
+      .mast-side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+      .en-vivo {
+        display: inline-flex; align-items: center; gap: 8px;
+        background: var(--red); color: #fff; font-weight: 700; font-size: .8rem;
+        letter-spacing: .12em; padding: 7px 12px; border-radius: 6px; text-transform: uppercase;
+      }
+      .en-vivo .pulso { width: 9px; height: 9px; border-radius: 50%; background: #fff; animation: pulso 1.4s infinite; }
+      @keyframes pulso { 0% { opacity: 1; } 50% { opacity: .25; } 100% { opacity: 1; } }
+      .mast-side small { color: var(--muted); font-size: .8rem; }
+
+      /* ---------- Nav ---------- */
+      .mainnav { background: var(--nav-bg); position: sticky; top: 0; z-index: 40; }
+      .mainnav .wrap { display: flex; flex-wrap: wrap; }
+      .mainnav a {
+        color: var(--nav-ink); text-decoration: none; font-family: "Barlow Condensed", sans-serif;
+        font-weight: 600; font-size: 1.02rem; letter-spacing: .06em; text-transform: uppercase;
+        padding: 11px 14px; min-height: 44px; display: inline-flex; align-items: center;
+      }
+      .mainnav a:hover { background: var(--red); color: #fff; }
+      .mainnav a.activo { box-shadow: inset 0 -3px 0 var(--red); }
+
+      /* ---------- Ticker ---------- */
+      .ticker { background: var(--surface); border-bottom: 1px solid var(--line); overflow: hidden; }
+      .ticker .wrap { display: flex; align-items: stretch; gap: 0; padding-left: 0; padding-right: 0; max-width: 1220px; }
+      .ticker-label {
+        background: var(--red); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 700;
+        letter-spacing: .1em; text-transform: uppercase; font-size: .95rem;
+        display: flex; align-items: center; padding: 8px 14px; white-space: nowrap;
+      }
+      .ticker-ventana { overflow: hidden; flex: 1; display: flex; align-items: center; mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+      .ticker-pista { display: inline-flex; gap: 48px; white-space: nowrap; padding-left: 16px; animation: ticker 46s linear infinite; font-weight: 600; font-size: .95rem; }
+      .ticker-pista span::before { content: "///"; color: var(--red); margin-right: 12px; font-weight: 700; }
+      @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+      @media (prefers-reduced-motion: reduce) {
+        .ticker-pista { animation: none; }
+        .en-vivo .pulso { animation: none; }
+        html { scroll-behavior: auto; }
+      }
+
+      /* ---------- Espacios de anuncios (AdSense) ---------- */
+      /* Sin AdSense activo: un módulo discreto de la casa (nunca un hueco).
+         Con AdSense: el script sustituye el interior por el anuncio real. */
+      .ad-slot {
+        margin: 18px 0 0;
+        background: var(--nav-bg); color: var(--nav-ink);
+        border-radius: 10px; padding: 12px 16px;
+        display: flex; align-items: center; justify-content: center; gap: 12px;
+        font-family: "Barlow Condensed", sans-serif; text-transform: uppercase;
+        letter-spacing: .08em; font-size: .95rem; text-align: center;
+      }
+      .ad-slot a { color: var(--nav-ink); text-decoration: none; font-weight: 700; }
+      .ad-slot a:hover { color: #fff; text-decoration: underline; }
+      .ad-slot .sep { color: var(--red); font-weight: 800; }
+      .ad-slot ins.adsbygoogle { display: block; width: 100%; }
+
+      /* ---------- Secciones ---------- */
+      section { padding: 26px 0 6px; }
+      .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+      .sec-head h2 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase;
+        font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0; letter-spacing: .02em; display: flex; align-items: center; gap: 10px;
+      }
+      .sec-head h2 .barra { width: 10px; height: 26px; background: var(--red); display: inline-block; }
+      .sec-head p { margin: 0; color: var(--muted); font-size: .9rem; font-weight: 500; }
+
+      .badge-auto {
+        display: inline-flex; align-items: center; gap: 6px;
+        background: var(--auto-bg); color: var(--auto);
+        font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+        padding: 4px 9px; border-radius: 999px; white-space: nowrap;
+      }
+      .badge-auto svg { width: 12px; height: 12px; fill: currentColor; }
+      .badge-cat {
+        display: inline-block; background: var(--red); color: #fff;
+        font-size: .72rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+        padding: 4px 9px; border-radius: 4px;
+      }
+      .badge-cat.oscuro { background: var(--nav-bg); }
+      .hora { color: var(--muted); font-size: .8rem; font-weight: 600; display: inline-flex; align-items: center; gap: 5px; }
+      .hora svg { width: 12px; height: 12px; fill: currentColor; }
+      .vacio { color: var(--muted); font-weight: 600; padding: 10px 0 4px; }
+
+      /* ---------- Hero ---------- */
+      .hero { display: grid; grid-template-columns: 1fr; gap: 18px; }
+      @media (min-width: 900px) { .hero { grid-template-columns: 2fr 1fr; } }
+      .hero-main { position: relative; border-radius: 12px; overflow: hidden; background: #000; box-shadow: var(--shadow); min-height: 320px; }
+      .hero-main img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0; }
+      .hero-main .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 34%, rgba(0,0,0,.82) 88%); }
+      .hero-main .texto { position: absolute; left: 0; right: 0; bottom: 0; padding: 20px; color: #fff; }
+      .hero-main h1 { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: clamp(1.7rem, 4.2vw, 2.7rem); line-height: 1.04; margin: 10px 0 8px; text-transform: uppercase; }
+      .hero-main p { margin: 0; color: rgba(255,255,255,.88); font-size: 1rem; max-width: 56ch; }
+      .hero-main .fila-badges { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+      .hero-lado { display: flex; flex-direction: column; gap: 14px; }
+      .mini-card { display: grid; grid-template-columns: 118px 1fr; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); text-decoration: none; flex: 1; }
+      .mini-card img { width: 118px; height: 100%; min-height: 96px; object-fit: cover; }
+      .mini-card .cuerpo { padding: 10px 12px 10px 0; display: flex; flex-direction: column; gap: 5px; justify-content: center; }
+      .mini-card h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 600; font-size: 1.12rem; line-height: 1.12; margin: 0; text-transform: uppercase; }
+      .hero-lado .ad-slot { margin: 0; flex: 0 0 auto; }
+
+      /* ---------- Flujo automático ---------- */
+      .flujo { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 20px; display: grid; gap: 16px; }
+      @media (min-width: 820px) { .flujo { grid-template-columns: 1fr auto 1fr; align-items: stretch; } }
+      .flujo .carril h3 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: 1.25rem; margin: 0 0 6px; font-weight: 700; }
+      .flujo .carril p { margin: 0 0 12px; color: var(--muted); font-size: .95rem; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .chip-red {
+        display: inline-flex; align-items: center; gap: 7px; min-height: 36px;
+        background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px;
+        padding: 6px 13px; font-weight: 600; font-size: .88rem;
+      }
+      .chip-red svg { width: 15px; height: 15px; fill: currentColor; }
+      .flujo .centro { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: var(--red); }
+      .flujo .centro svg { width: 40px; height: 40px; fill: currentColor; }
+      @media (max-width: 819px) { .flujo .centro svg { transform: rotate(90deg); } }
+      .flujo .destino { background: var(--nav-bg); color: var(--nav-ink); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+      .flujo .destino strong { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: 1.3rem; letter-spacing: .02em; }
+      .flujo .destino span { color: rgba(255,255,255,.75); font-size: .9rem; }
+
+      /* ---------- Tendencias ---------- */
+      .trend-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+      @media (min-width: 700px) { .trend-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 1020px) { .trend-grid { grid-template-columns: repeat(4, 1fr); } }
+      .trend-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .trend-card .foto { position: relative; aspect-ratio: 16/10; overflow: hidden; background: var(--surface-2); }
+      .trend-card .foto img { width: 100%; height: 100%; object-fit: cover; }
+      .trend-num {
+        position: absolute; top: 10px; left: 10px; background: var(--red); color: #fff;
+        font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.05rem;
+        padding: 3px 10px; border-radius: 6px;
+      }
+      .trend-card .cuerpo { padding: 13px 14px 15px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+      .trend-card h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 600; text-transform: uppercase; font-size: 1.22rem; line-height: 1.12; margin: 0; }
+      .trend-card .meta { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+      /* ---------- Últimas / tarjetas ---------- */
+      .filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+      .filtros button {
+        font-family: "Barlow", sans-serif; font-weight: 600; font-size: .92rem;
+        background: var(--chip-bg); color: var(--ink); border: 1px solid var(--line);
+        border-radius: 999px; padding: 8px 16px; min-height: 38px; cursor: pointer;
+      }
+      .filtros button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+      .news-grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+      @media (min-width: 640px) { .news-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 1020px) { .news-grid { grid-template-columns: repeat(3, 1fr); } }
+      .news-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+      .news-card .foto { aspect-ratio: 16/10; overflow: hidden; background: var(--surface-2); }
+      .news-card .foto img { width: 100%; height: 100%; object-fit: cover; }
+      .news-card .cuerpo { padding: 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+      .news-card h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 600; text-transform: uppercase; font-size: 1.3rem; line-height: 1.12; margin: 0; }
+      .news-card p { margin: 0; color: var(--muted); font-size: .93rem; }
+      .news-card .meta { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 4px; }
+      .plataformas { display: inline-flex; gap: 5px; }
+      .plataformas a, .plataformas span { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 6px; background: var(--surface-2); color: var(--muted); }
+      .plataformas svg { width: 13px; height: 13px; fill: currentColor; }
+      .oculto { display: none !important; }
+
+      /* ---------- Videos ---------- */
+      .videos-banda { background: var(--nav-bg); color: var(--nav-ink); margin-top: 30px; padding: 28px 0 34px; }
+      .videos-banda .sec-head { border-bottom-color: rgba(255,255,255,.85); }
+      .videos-banda .sec-head p { color: rgba(255,255,255,.65); }
+      .video-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+      @media (min-width: 760px) { .video-grid { grid-template-columns: repeat(4, 1fr); } }
+      .video-card { position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 9/16; background: #000; }
+      .video-card video, .video-card img { width: 100%; height: 100%; object-fit: cover; }
+      .video-card .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 52%, rgba(0,0,0,.86) 92%); pointer-events: none; }
+      .video-card .red-origen { position: absolute; top: 10px; left: 10px; display: inline-flex; align-items: center; gap: 6px; background: rgba(0,0,0,.72); color: #fff; font-size: .75rem; font-weight: 700; padding: 5px 9px; border-radius: 5px; z-index: 2; }
+      .video-card .red-origen svg { width: 13px; height: 13px; fill: #fff; }
+      .video-card .texto { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px; color: #fff; pointer-events: none; }
+      .video-card .texto h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 600; text-transform: uppercase; font-size: 1.12rem; line-height: 1.15; margin: 0; }
+
+      /* ---------- Lo más visto ---------- */
+      .visto { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 6px 18px; }
+      .visto ol { list-style: none; margin: 0; padding: 0; counter-reset: visto; }
+      .visto li { display: flex; gap: 14px; align-items: baseline; padding: 13px 0; border-bottom: 1px solid var(--line); }
+      .visto li:last-child { border-bottom: 0; }
+      .visto .n { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: 1.7rem; color: var(--red); line-height: 1; min-width: 30px; }
+      .visto a { text-decoration: none; font-weight: 600; font-size: 1.02rem; }
+      .visto a:hover { color: var(--red-dark); text-decoration: underline; }
+      .visto .cat { display: block; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 2px; }
+
+      /* ---------- Páginas (Privacidad / Nosotros / Contacto) ---------- */
+      .pagina { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); padding: 24px 22px; margin-top: 22px; }
+      .pagina h1 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 6px; }
+      .pagina h2 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: 1.35rem; margin: 22px 0 6px; }
+      .pagina p, .pagina li { color: var(--ink); font-size: 1rem; }
+      .pagina .muted { color: var(--muted); }
+      .pagina a { color: var(--red-dark); font-weight: 600; }
+
+      /* ---------- Footer ---------- */
+      footer { margin-top: 36px; background: var(--nav-bg); color: var(--nav-ink); padding: 30px 0 calc(26px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
+      footer .cols { display: grid; gap: 22px; grid-template-columns: 1fr; }
+      @media (min-width: 760px) { footer .cols { grid-template-columns: 2fr 1fr 1fr; } }
+      footer .wordmark { color: var(--nav-ink); font-size: 2.1rem; }
+      footer p { color: rgba(255,255,255,.66); font-size: .9rem; margin: 8px 0 0; max-width: 44ch; }
+      footer h4 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .06em; margin: 4px 0 10px; font-size: 1.05rem; }
+      footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+      footer ul a { color: rgba(255,255,255,.8); text-decoration: none; padding: 5px 0; display: inline-block; min-height: 32px; }
+      footer ul a:hover { color: #fff; text-decoration: underline; }
+      .nota-diseno { border-top: 1px solid rgba(255,255,255,.16); margin-top: 24px; padding-top: 16px; font-size: .82rem; color: rgba(255,255,255,.55); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    </style>
+  </head>
+  <body>
+    <!-- ===== Barra superior ===== -->
+    <div class="topbar">
+      <div class="wrap">
+        <span class="fecha" id="fecha-hoy"></span>
+        <div class="socials">
+          <a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener" aria-label="BRECHEANDOT en Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+          <a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.3.2-5.3 2.2-5.4 5.4-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.3 2.1 5.3 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.3-.2 5.3-2.2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.3-2.1-5.3-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg></a>
+          <a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.6 0-3-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Masthead ===== -->
+    <header class="masthead">
+      <div class="wrap">
+        <div class="marca">
+          <img class="logo-img" src="assets/logo.png" alt="Logo de BRECHEANDOT" />
+          <div>
+            <a class="wordmark" href="./">Brecheando<span class="t">T</span><span class="dot">.</span></a>
+            <p class="tagline">Noticias en caliente: lo que está pasando, cuando está pasando.</p>
+          </div>
+        </div>
+        <div class="mast-side">
+          <span class="en-vivo"><span class="pulso"></span> En caliente</span>
+          <small id="ultima-act">La web se actualiza sola con cada noticia</small>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== Nav ===== -->
+    <nav class="mainnav" aria-label="Secciones">
+      <div class="wrap">
+        <a href="#ultimas" data-nav="general">General</a>
+        <a href="#ultimas" data-nav="nueva-york">Nueva York</a>
+        <a href="#ultimas" data-nav="dominicana">Rep. Dominicana</a>
+        <a href="#ultimas" data-nav="deportes">Deportes</a>
+        <a href="#ultimas" data-nav="clima">Clima</a>
+        <a href="#ultimas" data-nav="entretenimiento">Entretenimiento</a>
+        <a href="#videos">Videos</a>
+        <a href="#tendencias">Tendencias</a>
+      </div>
+    </nav>
+
+    <!-- ===== Ticker ===== -->
+    <div class="ticker" aria-label="Última hora">
+      <div class="wrap">
+        <div class="ticker-label">Última hora</div>
+        <div class="ticker-ventana"><div class="ticker-pista" id="ticker-pista"><span>BRECHEANDOT en caliente</span></div></div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <!-- Espacio publicitario: cabecera (AdSense cuando se active) -->
+      <div class="ad-slot" data-ad="cabecera"><span>BRECHEANDOT</span><span class="sep">·</span><a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener">Síguenos en Instagram</a><span class="sep">·</span><a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener">TikTok</a><span class="sep">·</span><a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener">Facebook</a></div>
+    </div>
+
+    <main class="wrap">
+      <!-- ===== Portada ===== -->
+      <section aria-label="Noticia principal" id="portada-sec">
+        <div class="hero">
+          <article class="hero-main" id="hero-main"></article>
+          <div class="hero-lado" id="hero-lado">
+            <!-- Espacio publicitario: lateral (AdSense cuando se active) -->
+            <div class="ad-slot" data-ad="lateral"><span>BRECHEANDOT en vivo, todo el día</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Cómo se alimenta ===== -->
+      <section aria-label="Cómo se alimenta esta página">
+        <div class="flujo">
+          <div class="carril">
+            <h3>Lo que sale en redes, sale aquí</h3>
+            <p>Cada noticia que BRECHEANDOT publica en sus redes entra también a esta página, con su foto o su video y el enlace al post original.</p>
+            <div class="chips">
+              <span class="chip-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg> Facebook</span>
+              <span class="chip-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.3.2-5.3 2.2-5.4 5.4-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.3 2.1 5.3 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.3-.2 5.3-2.2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.3-2.1-5.3-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg> Instagram</span>
+              <span class="chip-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.6 0-3-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg> TikTok</span>
+              <span class="chip-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> YouTube Shorts</span>
+            </div>
+          </div>
+          <div class="centro" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+            <span class="badge-auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> Automático</span>
+          </div>
+          <div class="carril">
+            <h3>Y lo que está en tendencia llega solo</h3>
+            <p>El Radar detecta las noticias en caliente y las sube directo a esta página, sin esperar a nadie.</p>
+            <div class="destino">
+              <strong>🌐 Esta web</strong>
+              <span>brecheandot.com — la noticia llega sola, en el momento.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Tendencias ===== -->
+      <section id="tendencias" aria-label="En tendencia ahora">
+        <div class="sec-head">
+          <h2><span class="barra"></span> En tendencia ahora</h2>
+          <p>Detectado en caliente por el Radar — directo a la web</p>
+        </div>
+        <div class="trend-grid" id="trend-grid"></div>
+      </section>
+
+      <!-- ===== Últimas ===== -->
+      <section id="ultimas" aria-label="Últimas noticias">
+        <div class="sec-head">
+          <h2><span class="barra"></span> Últimas noticias</h2>
+          <p id="ultimas-nota">Del Radar a la web, en el momento en que salen</p>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar por sección" id="filtros"></div>
+        <div class="news-grid" id="news-grid"></div>
+        <!-- Espacio publicitario: entre tarjetas (AdSense cuando se active) -->
+        <div class="ad-slot" data-ad="feed"><span>BRECHEANDOT</span><span class="sep">·</span><a href="#tendencias">Lo que está en tendencia, aquí</a></div>
+      </section>
+    </main>
+
+    <!-- ===== Videos ===== -->
+    <div class="videos-banda" id="videos">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2><span class="barra"></span> Videos</h2>
+          <p>Los videos de las redes, también en la web</p>
+        </div>
+        <div class="video-grid" id="video-grid"></div>
+      </div>
+    </div>
+
+    <!-- ===== Lo más visto ===== -->
+    <div class="wrap">
+      <section aria-label="Lo más visto">
+        <div class="sec-head">
+          <h2><span class="barra"></span> Lo más caliente</h2>
+          <p>Según la puntuación del Radar</p>
+        </div>
+        <div class="visto"><ol id="visto-list"></ol></div>
+      </section>
+    </div>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <img class="logo-img" src="assets/logo.png" alt="Logo de BRECHEANDOT" />
+            <span class="wordmark">Brecheando<span class="t">T</span><span class="dot">.</span></span>
+            <p>Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a esta web; lo que sale en redes, también vive aquí.</p>
+          </div>
+          <div>
+            <h4>Secciones</h4>
+            <ul>
+              <li><a href="#ultimas">Últimas noticias</a></li>
+              <li><a href="#tendencias">En tendencia</a></li>
+              <li><a href="#videos">Videos</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>BRECHEANDOT</h4>
+            <ul>
+              <li><a href="nosotros.html">Sobre nosotros</a></li>
+              <li><a href="contacto.html">Contacto</a></li>
+              <li><a href="privacidad.html">Política de privacidad</a></li>
+              <li><a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener">TikTok</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="nota-diseno">
+          <span>© 2026 BRECHEANDOT · brecheandot.com</span>
+          <span>Hecho con el Radar BRECHEANDOT</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- AdSense: pega aquí el ID de editor cuando Google lo entregue
+         (queda vacío a propósito: sin ID no se carga ningún anuncio). -->
+    <script>window.BRECHE_ADSENSE = "";</script>
+    <script>
+      "use strict";
+      const $ = (s, c) => (c || document).querySelector(s);
+      const SECCIONES = {
+        "general": "General", "nueva-york": "Nueva York",
+        "dominicana": "Rep. Dominicana", "deportes": "Deportes",
+        "clima": "Clima", "entretenimiento": "Entretenimiento"
+      };
+      const ICONOS = {
+        facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>',
+        instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1z"/></svg>',
+        tiktok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.6 0-3-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg>',
+        youtube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+        reloj: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5h-2v6l5.2 3.1 1-1.6-4.2-2.5V7z"/></svg>',
+        rayo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>'
+      };
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g,
+          c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+      }
+      function hace(ts) {
+        if (!ts) return "";
+        const s = Math.max(0, Math.floor(Date.now() / 1000) - ts);
+        if (s < 3600) return "Hace " + Math.max(1, Math.floor(s / 60)) + " min";
+        if (s < 86400) return "Hace " + Math.floor(s / 3600) + " h";
+        return "Hace " + Math.floor(s / 86400) + " d";
+      }
+      function seccionDe(e) { return SECCIONES[e.seccion] || "General"; }
+      function plataformas(e) {
+        const r = e.redes || {};
+        const defs = [["facebook", "Facebook"], ["facebook_news", "Facebook"],
+                      ["instagram", "Instagram"], ["tiktok", "TikTok"], ["youtube", "YouTube"]];
+        let h = "";
+        for (const [k, nombre] of defs) {
+          if (r[k]) h += '<a href="' + esc(r[k]) + '" target="_blank" rel="noopener" aria-label="Ver en ' + nombre + '">' + (ICONOS[k] || ICONOS.facebook) + "</a>";
+        }
+        return h ? '<span class="plataformas">' + h + "</span>" : "";
+      }
+      function tarjetaNoticia(e) {
+        const foto = e.foto ? '<div class="foto"><img src="' + esc(e.foto) + '" alt="" loading="lazy" /></div>' : "";
+        const origen = e.origen === "tendencia"
+          ? '<span class="badge-auto">' + ICONOS.rayo + " Tendencia · web</span>"
+          : plataformas(e);
+        const texto = e.texto ? "<p>" + esc(String(e.texto).slice(0, 150)) + "</p>" : "";
+        return '<article class="news-card" data-cat="' + esc(e.seccion || "general") + '">'
+          + foto
+          + '<div class="cuerpo"><span class="badge-cat">' + esc(seccionDe(e)) + "</span>"
+          + "<h3>" + esc(e.titular) + "</h3>" + texto
+          + '<div class="meta"><span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span>"
+          + origen + "</div></div></article>";
+      }
+      function pintarTodo(datos) {
+        const items = (datos.items || []).slice().sort((a, b) => (b.fecha || 0) - (a.fecha || 0));
+        // Fecha de hoy y última actualización
+        try {
+          $("#fecha-hoy").textContent = new Date().toLocaleDateString("es", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+          if (datos.actualizado) $("#ultima-act").textContent = "Última noticia: " + hace(datos.actualizado);
+        } catch (e) { /* la fecha es un adorno */ }
+        // Ticker
+        const tit = items.slice(0, 8).map(e => e.titular).filter(Boolean);
+        if (tit.length) {
+          const una = tit.map(t => "<span>" + esc(t) + "</span>").join("");
+          $("#ticker-pista").innerHTML = una + una;
+        }
+        // Portada
+        const conFoto = items.filter(e => e.foto);
+        const hero = conFoto[0] || items[0];
+        if (hero) {
+          $("#hero-main").innerHTML =
+            (hero.foto ? '<img src="' + esc(hero.foto) + '" alt="" />' : "")
+            + '<div class="velo"></div><div class="texto"><div class="fila-badges">'
+            + '<span class="badge-cat">' + esc(seccionDe(hero)) + "</span>"
+            + (hero.origen === "tendencia" ? '<span class="badge-auto">' + ICONOS.rayo + " Tendencia</span>" : "")
+            + '</div><h1>' + esc(hero.titular) + "</h1>"
+            + (hero.texto ? "<p>" + esc(String(hero.texto).slice(0, 220)) + "</p>" : "")
+            + "</div>";
+          const lado = items.filter(e => e !== hero).slice(0, 3).map(e =>
+            '<article class="mini-card">'
+            + (e.foto ? '<img src="' + esc(e.foto) + '" alt="" loading="lazy" />' : "<span></span>")
+            + '<div class="cuerpo"><span class="badge-cat oscuro">' + esc(seccionDe(e)) + "</span>"
+            + "<h3>" + esc(e.titular) + "</h3>"
+            + '<span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span></div></article>").join("");
+          $("#hero-lado").insertAdjacentHTML("afterbegin", lado);
+        } else {
+          $("#portada-sec").innerHTML = '<p class="vacio">Muy pronto: las noticias de BRECHEANDOT empezarán a llegar solas a esta página.</p>';
+        }
+        // Tendencias
+        const tends = items.filter(e => e.origen === "tendencia")
+          .sort((a, b) => ((b.puntos || 0) - (a.puntos || 0)) || ((b.fecha || 0) - (a.fecha || 0))).slice(0, 4);
+        $("#trend-grid").innerHTML = tends.length ? tends.map((e, i) =>
+          '<article class="trend-card"><div class="foto">'
+          + (e.foto ? '<img src="' + esc(e.foto) + '" alt="" loading="lazy" />' : "")
+          + '<span class="trend-num">#' + (i + 1) + '</span></div><div class="cuerpo">'
+          + '<span class="badge-auto">' + ICONOS.rayo + " En tendencia</span>"
+          + "<h3>" + esc(e.titular) + "</h3>"
+          + '<div class="meta"><span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span>"
+          + (e.puntos != null ? '<span class="badge-cat">' + esc(e.puntos) + " pts</span>" : "")
+          + "</div></div></article>").join("")
+          : '<p class="vacio">El Radar está cazando: lo que entre en caliente aparecerá aquí solo.</p>';
+        // Últimas + filtros por las secciones presentes
+        const presentes = [...new Set(items.map(e => e.seccion || "general"))];
+        const orden = ["general", "nueva-york", "dominicana", "deportes", "clima", "entretenimiento"];
+        presentes.sort((a, b) => orden.indexOf(a) - orden.indexOf(b));
+        let f = '<button type="button" data-f="todas" aria-pressed="true">Todas</button>';
+        for (const s of presentes) f += '<button type="button" data-f="' + esc(s) + '" aria-pressed="false">' + esc(SECCIONES[s] || s) + "</button>";
+        $("#filtros").innerHTML = f;
+        $("#news-grid").innerHTML = items.length
+          ? items.slice(0, 24).map(tarjetaNoticia).join("")
+          : '<p class="vacio">Todavía no hay noticias publicadas: la primera que salga en redes o entre en tendencia aparecerá aquí.</p>';
+        // Videos
+        const vids = items.filter(e => e.video).slice(0, 8);
+        $("#video-grid").innerHTML = vids.length ? vids.map(e => {
+          const r = e.redes || {};
+          const red = r.tiktok ? "TikTok" : (r.instagram ? "Instagram" : (r.facebook || r.facebook_news ? "Facebook" : (r.youtube ? "YouTube" : "Web")));
+          const icono = red === "TikTok" ? ICONOS.tiktok : (red === "Instagram" ? ICONOS.instagram : (red === "YouTube" ? ICONOS.youtube : ICONOS.facebook));
+          return '<article class="video-card">'
+            + '<video controls preload="none" playsinline' + (e.foto ? ' poster="' + esc(e.foto) + '"' : "") + ' src="' + esc(e.video) + '"></video>'
+            + '<span class="red-origen">' + icono + " " + red + '</span><div class="velo"></div>'
+            + '<div class="texto"><h3>' + esc(e.titular) + "</h3></div></article>";
+        }).join("") : '<p class="vacio" style="color:rgba(255,255,255,.7)">Los videos que salgan en redes se verán aquí también.</p>';
+        // Lo más caliente
+        const vistos = items.filter(e => e.puntos != null)
+          .sort((a, b) => (b.puntos || 0) - (a.puntos || 0)).slice(0, 5);
+        const lista = (vistos.length ? vistos : items.slice(0, 5));
+        $("#visto-list").innerHTML = lista.length ? lista.map((e, i) =>
+          '<li><span class="n">' + (i + 1) + '</span><span><span class="cat">'
+          + esc(seccionDe(e)) + (e.puntos != null ? " · " + esc(e.puntos) + " pts" : "")
+          + "</span>" + esc(e.titular) + "</span></li>").join("")
+          : '<li><span class="vacio">Sin datos todavía.</span></li>';
+      }
+      // Filtro de Últimas (delegado: los botones nacen con los datos)
+      document.addEventListener("click", ev => {
+        const b = ev.target.closest("#filtros button");
+        if (b) {
+          document.querySelectorAll("#filtros button").forEach(x => x.setAttribute("aria-pressed", "false"));
+          b.setAttribute("aria-pressed", "true");
+          const f = b.getAttribute("data-f");
+          document.querySelectorAll("#news-grid .news-card").forEach(c =>
+            c.classList.toggle("oculto", f !== "todas" && c.getAttribute("data-cat") !== f));
+          return;
+        }
+        const nav = ev.target.closest(".mainnav a[data-nav]");
+        if (nav) {
+          const f = nav.getAttribute("data-nav");
+          const btn = document.querySelector('#filtros button[data-f="' + f + '"]')
+            || document.querySelector('#filtros button[data-f="todas"]');
+          if (btn) btn.click();
+        }
+      });
+      // Los datos: noticias.json lo actualiza el Radar en cada publicación
+      fetch("noticias.json", { cache: "no-store" })
+        .then(r => r.ok ? r.json() : { actualizado: 0, items: [] })
+        .then(pintarTodo)
+        .catch(() => pintarTodo({ actualizado: 0, items: [] }));
+      // AdSense: con el ID puesto, los espacios se vuelven anuncios
+      if (window.BRECHE_ADSENSE) {
+        const s = document.createElement("script");
+        s.async = true; s.crossOrigin = "anonymous";
+        s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + window.BRECHE_ADSENSE;
+        document.head.appendChild(s);
+        document.querySelectorAll(".ad-slot").forEach(slot => {
+          slot.innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-client="'
+            + window.BRECHE_ADSENSE + '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        });
+      }
+    </script>
+  </body>
+</html>
