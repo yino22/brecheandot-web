@@ -1,6 +1,21 @@
 {
- "actualizado": 1797789225,
+ "actualizado": 1797790515,
  "items": [
+  {
+   "id": "diario-77463f7789c1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Vestidos de fiesta para Nochevieja por menos de $100 recomendados por E! News",
+   "texto": "E! News publicó una guía de compras de fiesta con vestidos para Nochevieja por menos de 100 dólares. La selección de moda accesible destaca prendas diseñadas para reutilizarse en otros eventos a lo largo del año.",
+   "foto": "media/diario-77463f7789c1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438939/festive-new-years-eve-dresses-under-s100?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 8,
+   "fecha": 1797790515
+  },
   {
    "id": "diario-e526cdf61efe",
    "tipo": "noticia",
