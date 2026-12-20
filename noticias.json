@@ -1,6 +1,21 @@
 {
- "actualizado": 1797808160,
+ "actualizado": 1797808889,
  "items": [
+  {
+   "id": "senal-b4df2eed9a19",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "carson beck",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~5000+ busquedas. Relacionado: Carson Beck Active For Cardinals As Backup QB Against Jets",
+   "foto": "media/senal-b4df2eed9a19.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.azcardinals.com/news/carson-beck-active-for-cardinals-as-backup-qb-against-jets",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797808889
+  },
   {
    "id": "cand-5938",
    "tipo": "noticia",
