@@ -387,7 +387,7 @@
           </div>
           <div class="carril">
             <h3>Y lo que está en tendencia llega solo</h3>
-            <p>El Radar detecta las noticias en caliente y las sube directo a esta página, sin esperar a nadie.</p>
+            <p>Las noticias en caliente suben directo a esta página, en el momento en 
             <div class="destino">
               <strong>🌐 Esta web</strong>
               <span>brecheandot.com — la noticia llega sola, en el momento.</span>
@@ -400,7 +400,7 @@
       <section id="tendencias" aria-label="En tendencia ahora">
         <div class="sec-head">
           <h2><span class="barra"></span> En tendencia ahora</h2>
-          <p>Detectado en caliente por el Radar — directo a la web</p>
+          <p>En caliente, directo a la web</p>
         </div>
         <div class="trend-grid" id="trend-grid"></div>
       </section>
@@ -409,7 +409,7 @@
       <section id="ultimas" aria-label="Últimas noticias">
         <div class="sec-head">
           <h2><span class="barra"></span> Últimas noticias</h2>
-          <p id="ultimas-nota">Del Radar a la web, en el momento en que salen</p>
+          <p id="ultimas-nota">En el momento en que salen</p>
         </div>
         <div class="filtros" role="group" aria-label="Filtrar por sección" id="filtros"></div>
         <div class="news-grid" id="news-grid"></div>
@@ -434,7 +434,7 @@
       <section aria-label="Lo más visto">
         <div class="sec-head">
           <h2><span class="barra"></span> Lo más caliente</h2>
-          <p>Según la puntuación del Radar</p>
+          <p>Lo que más está sonando</p>
         </div>
         <div class="visto"><ol id="visto-list"></ol></div>
       </section>
@@ -471,7 +471,7 @@
         </div>
         <div class="nota-diseno">
           <span>© 2026 BRECHEANDOT · brecheandot.com</span>
-          <span>Hecho con el Radar BRECHEANDOT</span>
+          <span>Hecho por BRECHEANDOT</span>
         </div>
       </div>
     </footer>
@@ -577,7 +577,7 @@
           + '<div class="meta"><span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span>"
           + (e.puntos != null ? '<span class="badge-cat">' + esc(e.puntos) + " pts</span>" : "")
           + "</div></div></article>").join("")
-          : '<p class="vacio">El Radar está cazando: lo que entre en caliente aparecerá aquí solo.</p>';
+          : '<p class="vacio">Lo que entre en caliente aparecerá aquí.</p>';
         // Últimas + filtros por las secciones presentes
         const presentes = [...new Set(items.map(e => e.seccion || "general"))];
         const orden = ["general", "nueva-york", "dominicana", "deportes", "clima", "entretenimiento"];
@@ -628,7 +628,7 @@
           if (btn) btn.click();
         }
       });
-      // Los datos: noticias.json lo actualiza el Radar en cada publicación
+      // Los datos: noticias.json se actualiza en cada publicación
       fetch("noticias.json", { cache: "no-store" })
         .then(r => r.ok ? r.json() : { actualizado: 0, items: [] })
         .then(pintarTodo)
