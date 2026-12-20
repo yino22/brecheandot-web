@@ -1,6 +1,21 @@
 {
- "actualizado": 1797795516,
+ "actualizado": 1797796798,
  "items": [
+  {
+   "id": "diario-54ec1690de45",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Demandan a Trump en Nueva York por el nombre del lago Ontario",
+   "texto": "Dos gobiernos locales del norte de Nueva York presentaron una demanda contra Donald Trump por el intento de cambiar el nombre del lago Ontario. Descubre por qué esta disputa legal genera debate en el país.",
+   "foto": "media/diario-54ec1690de45.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/demandan-a-trump-por-lago-ontario-rcna615620",
+   "seccion": "nueva-york",
+   "puntos": 35,
+   "fecha": 1797796798
+  },
   {
    "id": "diario-b9c90cbe610a",
    "tipo": "noticia",
