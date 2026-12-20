@@ -1,6 +1,21 @@
 {
- "actualizado": 1797785315,
+ "actualizado": 1797786646,
  "items": [
+  {
+   "id": "diario-00a1f6bc5c26",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Andrew Garfield y Jude Law se hicieron amigos tomando el sol desnudos",
+   "texto": "El actor Andrew Garfield contó que entabló una gran amistad con Jude Law al tomar el sol desnudos juntos durante un rodaje. Te contamos por qué los actores comparten estas anécdotas de sus películas.",
+   "foto": "media/diario-00a1f6bc5c26.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438968/andrew-garfield-says-he-jude-law-bonded-while-tanning-naked-together?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1797786646
+  },
   {
    "id": "cand-5997",
    "tipo": "noticia",
