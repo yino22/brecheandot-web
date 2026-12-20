@@ -1,6 +1,21 @@
 {
- "actualizado": 1797806247,
+ "actualizado": 1797806433,
  "items": [
+  {
+   "id": "senal-fafaecbdd163",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "afc standings",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~2000+ busquedas. Relacionado: Patriots Week 15 rooting guide: Best results for playoff odds",
+   "foto": "media/senal-fafaecbdd163.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.patspulpit.com/new-england-patriots-opinion/147634/week-15-rooting-guide-best-outcome-playoff-odds",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797806433
+  },
   {
    "id": "cand-5999",
    "tipo": "noticia",
