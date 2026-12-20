@@ -1,6 +1,21 @@
 {
- "actualizado": 1797802648,
+ "actualizado": 1797802748,
  "items": [
+  {
+   "id": "senal-0cf0113ea342",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "panthers nfl standings",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~10000+ busquedas. Relacionado: Week 15 Inactives vs. Cincinnati: Darren Waller out again this week",
+   "foto": "media/senal-0cf0113ea342.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
+   "seccion": "deportes",
+   "puntos": null,
+   "fecha": 1797802748
+  },
   {
    "id": "cand-5996",
    "tipo": "noticia",
