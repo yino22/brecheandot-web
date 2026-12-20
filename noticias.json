@@ -1,6 +1,21 @@
 {
- "actualizado": 1797797259,
+ "actualizado": 1797798073,
  "items": [
+  {
+   "id": "diario-e8a067cad390",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Devastadoras inundaciones en Ecuador dejan decenas de muertos",
+   "texto": "Equipos de auxilio en Ecuador continúan la búsqueda de personas desaparecidas tras fuertes lluvias e inundaciones que han dejado decenas de muertos. Qué significa esto para las labores de rescate y la gestión de emergencias en las áreas afectadas.",
+   "foto": "media/diario-e8a067cad390.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/desaparecidos-tormentas-ecuador-rcna615628",
+   "seccion": "clima",
+   "puntos": 70,
+   "fecha": 1797798073
+  },
   {
    "id": "cand-5995",
    "tipo": "noticia",
