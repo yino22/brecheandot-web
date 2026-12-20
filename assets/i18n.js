@@ -38,7 +38,7 @@
 
       /* ----- Portada: estático ----- */
       title_home: "BRECHEANDOT — Noticias en caliente",
-      meta_home: "BRECHEANDOT — Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a la web; los videos, de las redes directo a aquí.",
+      meta_home: "BRECHEANDOT — Noticias en caliente de Nueva York, República Dominicana y el mundo, en el momento en que salen.",
       live_badge: "En caliente",
       home_updated_default: "La web se actualiza sola con cada noticia",
       latest_story: "Última noticia: ",
@@ -68,7 +68,7 @@
       viewed_aria: "Lo más visto",
       viewed_h2: "Lo más caliente",
       viewed_sub: "Lo que más está sonando",
-      footer_about_long: "Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a esta web; lo que sale en redes, también vive aquí.",
+      footer_about_long: "Noticias en caliente de Nueva York, República Dominicana y el mundo, en el momento en que salen.",
       footer_sections: "Secciones",
       footer_latest: "Últimas noticias",
       footer_trending: "En tendencia",
@@ -218,7 +218,7 @@
 
       /* ----- Home: static ----- */
       title_home: "BRECHEANDOT — Breaking news",
-      meta_home: "BRECHEANDOT — Breaking news from New York, the Dominican Republic and the world. Trending stories land on the web on their own; the videos, straight from social to here.",
+      meta_home: "BRECHEANDOT — Breaking news from New York, the Dominican Republic and the world, the moment it happens.",
       live_badge: "Happening now",
       home_updated_default: "This site updates itself with every story",
       latest_story: "Latest story: ",
@@ -248,7 +248,7 @@
       viewed_aria: "Most viewed",
       viewed_h2: "The hottest",
       viewed_sub: "What everyone is talking about",
-      footer_about_long: "Breaking news from New York, the Dominican Republic and the world. Trending stories arrive on this site on their own; what goes out on social lives here too.",
+      footer_about_long: "Breaking news from New York, the Dominican Republic and the world, the moment it happens.",
       footer_sections: "Sections",
       footer_latest: "Latest news",
       footer_trending: "Trending",
