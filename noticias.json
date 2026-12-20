@@ -1,6 +1,21 @@
 {
- "actualizado": 1797790515,
+ "actualizado": 1797792415,
  "items": [
+  {
+   "id": "diario-fbe36ea12174",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Fallece Rafael Antonio Romero, director regional del Indrhi",
+   "texto": "Rafael Antonio Romero, quien ejercía como director regional Norte del Instituto Nacional de Recursos Hidráulicos (Indrhi), falleció en República Dominicana. Autoridades y allegados lamentaron la partida del funcionario.",
+   "foto": "media/diario-fbe36ea12174.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/20261220/fallece-rafael-antonio-romero-director-regional-norte-indrhi_934430.html",
+   "seccion": "dominicana",
+   "puntos": 12,
+   "fecha": 1797792415
+  },
   {
    "id": "diario-77463f7789c1",
    "tipo": "noticia",
