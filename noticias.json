@@ -1,6 +1,21 @@
 {
- "actualizado": 1797793799,
+ "actualizado": 1797795516,
  "items": [
+  {
+   "id": "diario-b9c90cbe610a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Copa Cap Cana premiada como Torneo del Año 2026 por la ATP",
+   "texto": "La ATP reconoció al República Dominicana Open Copa Cap Cana como Torneo del Año 2026 en Challenger 175. Conoce qué significa esto para el deporte en la región.",
+   "foto": "media/diario-b9c90cbe610a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/mas-deportes/2026/12/20/copa-cap-cana-torneo-del-ano-2026-en-atp-challenger-175-2192768/",
+   "seccion": "deportes",
+   "puntos": 15,
+   "fecha": 1797795516
+  },
   {
    "id": "diario-4d1abc875174",
    "tipo": "noticia",
