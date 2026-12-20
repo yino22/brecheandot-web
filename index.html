@@ -389,6 +389,7 @@
         </div>
         <div class="filtros" role="group" aria-label="Filtrar por sección" id="filtros" data-i18n-attr="aria-label:filter_aria"></div>
         <div class="news-grid" id="news-grid"></div>
+        <p class="vacio" id="filtro-vacio" hidden></p>
         <!-- Espacio publicitario: entre tarjetas (AdSense cuando se active) -->
         <div class="ad-slot" data-ad="feed"><span>BRECHEANDOT</span><span class="sep">·</span><a href="#tendencias" data-i18n="ad_trending_here">Lo que está en tendencia, aquí</a></div>
       </section>
@@ -486,11 +487,11 @@
       function seccionDe(e) { return t(SECCIONES[e.seccion] || "sec_general"); }
       function plataformas(e) {
         const r = e.redes || {};
-        const defs = [["facebook", "Facebook"], ["facebook_news", "Facebook"],
-                      ["instagram", "Instagram"], ["tiktok", "TikTok"], ["youtube", "YouTube"]];
+        const defs = [["facebook", "Facebook", ""], ["facebook_news", "Facebook News", '<span style="font-size:.6rem;font-weight:700;margin-left:1px">News</span>'],
+                      ["instagram", "Instagram", ""], ["tiktok", "TikTok", ""], ["youtube", "YouTube", ""]];
         let h = "";
-        for (const [k, nombre] of defs) {
-          if (r[k]) h += '<a href="' + esc(r[k]) + '" target="_blank" rel="noopener" aria-label="' + t("view_on") + nombre + '">' + (ICONOS[k] || ICONOS.facebook) + "</a>";
+        for (const [k, nombre, extra] of defs) {
+          if (r[k]) h += '<a href="' + esc(r[k]) + '" target="_blank" rel="noopener" aria-label="' + t("view_on") + nombre + '">' + (ICONOS[k] || ICONOS.facebook) + extra + "</a>";
         }
         return h ? '<span class="plataformas">' + h + "</span>" : "";
       }
@@ -558,13 +559,14 @@
           + (e.puntos != null ? '<span class="badge-cat">' + esc(e.puntos) + " pts</span>" : "")
           + "</div></div></article>").join("")
           : '<p class="vacio">' + t("empty_trend") + "</p>";
-        // Últimas + filtros por las secciones presentes
-        const presentes = [...new Set(items.map(e => e.seccion || "general"))];
-        const orden = ["general", "nueva-york", "dominicana", "deportes", "clima", "entretenimiento"];
-        presentes.sort((a, b) => orden.indexOf(a) - orden.indexOf(b));
+        // Últimas + filtros: TODAS las secciones siempre,
+        // aunque una aún no tenga tarjetas (su botón enseña
+        // el aviso de vacío en vez de caer en «Todas»)
+        const presentes = ["general", "nueva-york", "dominicana", "deportes", "entretenimiento"];
         let f = '<button type="button" data-f="todas" aria-pressed="true">' + t("filter_all") + "</button>";
         for (const s of presentes) f += '<button type="button" data-f="' + esc(s) + '" aria-pressed="false">' + esc(SECCIONES[s] ? t(SECCIONES[s]) : s) + "</button>";
         $("#filtros").innerHTML = f;
+        const nota0 = $("#filtro-vacio"); if (nota0) nota0.hidden = true;
         $("#news-grid").innerHTML = items.length
           ? items.slice(0, 24).map(tarjetaNoticia).join("")
           : '<p class="vacio">' + t("empty_news") + "</p>";
@@ -599,8 +601,17 @@
           document.querySelectorAll("#filtros button").forEach(x => x.setAttribute("aria-pressed", "false"));
           b.setAttribute("aria-pressed", "true");
           const f = b.getAttribute("data-f");
-          document.querySelectorAll("#news-grid .news-card").forEach(c =>
-            c.classList.toggle("oculto", f !== "todas" && c.getAttribute("data-cat") !== f));
+          let visibles = 0;
+          document.querySelectorAll("#news-grid .news-card").forEach(c => {
+            const ok = f === "todas" || c.getAttribute("data-cat") === f;
+            c.classList.toggle("oculto", !ok);
+            if (ok) visibles++;
+          });
+          const nota = $("#filtro-vacio");
+          if (nota) {
+            nota.hidden = !(f !== "todas" && visibles === 0);
+            if (!nota.hidden) nota.textContent = t("empty_section");
+          }
           return;
         }
         const nav = ev.target.closest(".mainnav a[data-nav]");
