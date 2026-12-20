@@ -4,12 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="BRECHEANDOT — Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a la web; los videos, de las redes directo a aquí." />
+    <meta name="description" content="BRECHEANDOT — Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a la web; los videos, de las redes directo a aquí." data-i18n-attr="content:meta_home" />
     <link rel="icon" type="image/png" href="assets/logo.png" />
-    <title>BRECHEANDOT — Noticias en caliente</title>
+    <title data-i18n="title_home">BRECHEANDOT — Noticias en caliente</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="assets/i18n.js"></script>
     <!-- AdSense (v1.87): cuando Google apruebe la cuenta, pega el ID de
          editor en BRECHE_ADSENSE (abajo, antes del script principal) y los
          espacios .ad-slot se convierten en anuncios reales. Mientras tanto
@@ -261,7 +262,9 @@
       .video-grid { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
       @media (min-width: 760px) { .video-grid { grid-template-columns: repeat(4, 1fr); } }
       .video-card { position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 9/16; background: #000; }
-      .video-card video, .video-card img { width: 100%; height: 100%; object-fit: cover; }
+      .video-card video, .video-card img, .video-card iframe { width: 100%; height: 100%; object-fit: cover; border: 0; }
+      .news-card .fuente { color: var(--accent, #c8102e); font-weight: 600; text-decoration: none; }
+      .news-card .fuente:hover { text-decoration: underline; }
       .video-card .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 52%, rgba(0,0,0,.86) 92%); pointer-events: none; }
       .video-card .red-origen { position: absolute; top: 10px; left: 10px; display: inline-flex; align-items: center; gap: 6px; background: rgba(0,0,0,.72); color: #fff; font-size: .75rem; font-weight: 700; padding: 5px 9px; border-radius: 5px; z-index: 2; }
       .video-card .red-origen svg { width: 13px; height: 13px; fill: #fff; }
@@ -305,10 +308,10 @@
       <div class="wrap">
         <span class="fecha" id="fecha-hoy"></span>
         <div class="socials">
-          <a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener" aria-label="BRECHEANDOT en Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
-          <a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.3.2-5.3 2.2-5.4 5.4-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.3 2.1 5.3 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.3-.2 5.3-2.2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.3-2.1-5.3-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg></a>
-          <a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.6 0-3-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></a>
-          <a href="https://www.youtube.com/@brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>
+          <a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener" aria-label="BRECHEANDOT en Facebook" data-i18n-attr="aria-label:social_on_fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+          <a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en Instagram" data-i18n-attr="aria-label:social_on_ig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.3.2-5.3 2.2-5.4 5.4-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.3 2.1 5.3 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.3-.2 5.3-2.2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.3-2.1-5.3-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg></a>
+          <a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en TikTok" data-i18n-attr="aria-label:social_on_tt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.6 0-3-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></a>
+          <a href="https://www.youtube.com/@brecheandot" target="_blank" rel="noopener" aria-label="BRECHEANDOT en YouTube" data-i18n-attr="aria-label:social_on_yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>
         </div>
       </div>
     </div>
@@ -317,64 +320,64 @@
     <header class="masthead">
       <div class="wrap">
         <div class="marca">
-          <img class="logo-img" src="assets/logo.png" alt="Logo de BRECHEANDOT" />
+          <img class="logo-img" src="assets/logo.png" alt="Logo de BRECHEANDOT" data-i18n-attr="alt:logo_alt" />
           <div>
             <a class="wordmark" href="./">Brecheando<span class="t">T</span><span class="dot">.</span></a>
-            <p class="tagline">Noticias en caliente: lo que está pasando, cuando está pasando.</p>
+            <p class="tagline" data-i18n="tagline">Noticias en caliente: lo que está pasando, cuando está pasando.</p>
           </div>
         </div>
         <div class="mast-side">
-          <span class="en-vivo"><span class="pulso"></span> En caliente</span>
-          <small id="ultima-act">La web se actualiza sola con cada noticia</small>
+          <span class="en-vivo"><span class="pulso"></span> <span data-i18n="live_badge">En caliente</span></span>
+          <small id="ultima-act" data-i18n="home_updated_default">La web se actualiza sola con cada noticia</small>
         </div>
       </div>
     </header>
 
     <!-- ===== Nav ===== -->
-    <nav class="mainnav" aria-label="Secciones">
+    <nav class="mainnav" aria-label="Secciones" data-i18n-attr="aria-label:nav_sections">
       <div class="wrap">
-        <a href="#ultimas" data-nav="general">General</a>
-        <a href="#ultimas" data-nav="nueva-york">Nueva York</a>
-        <a href="#ultimas" data-nav="dominicana">Rep. Dominicana</a>
-        <a href="#ultimas" data-nav="deportes">Deportes</a>
-        <a href="clima.html">Clima</a>
-        <a href="#ultimas" data-nav="entretenimiento">Entretenimiento</a>
-        <a href="#videos">Videos</a>
-        <a href="#tendencias">Tendencias</a>
+        <a href="#ultimas" data-nav="general" data-i18n="nav_general">General</a>
+        <a href="#ultimas" data-nav="nueva-york" data-i18n="nav_nueva_york">Nueva York</a>
+        <a href="#ultimas" data-nav="dominicana" data-i18n="nav_dominicana">Rep. Dominicana</a>
+        <a href="#ultimas" data-nav="deportes" data-i18n="nav_deportes">Deportes</a>
+        <a href="clima.html" data-i18n="nav_clima">Clima</a>
+        <a href="#ultimas" data-nav="entretenimiento" data-i18n="nav_entretenimiento">Entretenimiento</a>
+        <a href="#videos" data-i18n="nav_videos">Videos</a>
+        <a href="#tendencias" data-i18n="nav_tendencias">Tendencias</a>
       </div>
     </nav>
 
     <!-- ===== Ticker ===== -->
-    <div class="ticker" aria-label="Última hora">
+    <div class="ticker" aria-label="Última hora" data-i18n-attr="aria-label:ticker_aria">
       <div class="wrap">
-        <div class="ticker-label">Última hora</div>
-        <div class="ticker-ventana"><div class="ticker-pista" id="ticker-pista"><span>BRECHEANDOT en caliente</span></div></div>
+        <div class="ticker-label" data-i18n="ticker_label">Última hora</div>
+        <div class="ticker-ventana"><div class="ticker-pista" id="ticker-pista"><span data-i18n="ticker_default">BRECHEANDOT en caliente</span></div></div>
       </div>
     </div>
 
     <div class="wrap">
       <!-- Espacio publicitario: cabecera (AdSense cuando se active) -->
-      <div class="ad-slot" data-ad="cabecera"><span>BRECHEANDOT</span><span class="sep">·</span><a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener">Síguenos en Instagram</a><span class="sep">·</span><a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener">TikTok</a><span class="sep">·</span><a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener">Facebook</a><span class="sep">·</span><a href="https://www.youtube.com/@brecheandot" target="_blank" rel="noopener">YouTube</a></div>
+      <div class="ad-slot" data-ad="cabecera"><span>BRECHEANDOT</span><span class="sep">·</span><a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener" data-i18n="follow_ig">Síguenos en Instagram</a><span class="sep">·</span><a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener">TikTok</a><span class="sep">·</span><a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener">Facebook</a><span class="sep">·</span><a href="https://www.youtube.com/@brecheandot" target="_blank" rel="noopener">YouTube</a></div>
     </div>
 
     <main class="wrap">
       <!-- ===== Portada ===== -->
-      <section aria-label="Noticia principal" id="portada-sec">
+      <section aria-label="Noticia principal" id="portada-sec" data-i18n-attr="aria-label:aria_top_story">
         <div class="hero">
           <article class="hero-main" id="hero-main"></article>
           <div class="hero-lado" id="hero-lado">
             <!-- Espacio publicitario: lateral (AdSense cuando se active) -->
-            <div class="ad-slot" data-ad="lateral"><span>BRECHEANDOT en vivo, todo el día</span></div>
+            <div class="ad-slot" data-ad="lateral"><span data-i18n="ad_live_all_day">BRECHEANDOT en vivo, todo el día</span></div>
           </div>
         </div>
       </section>
 
       <!-- ===== Cómo se alimenta ===== -->
-      <section aria-label="Cómo se alimenta esta página">
+      <section aria-label="Cómo se alimenta esta página" data-i18n-attr="aria-label:aria_how_fed">
         <div class="flujo">
           <div class="carril">
-            <h3>Lo que sale en redes, sale aquí</h3>
-            <p>Cada noticia que BRECHEANDOT publica en sus redes entra también a esta página, con su foto o su video y el enlace al post original.</p>
+            <h3 data-i18n="flow_h1">Lo que sale en redes, sale aquí</h3>
+            <p data-i18n="flow_p1">Cada noticia que BRECHEANDOT publica en sus redes entra también a esta página, con su foto o su video y el enlace al post original.</p>
             <div class="chips">
               <span class="chip-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg> Facebook</span>
               <span class="chip-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.3.2-5.3 2.2-5.4 5.4-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.3 2.1 5.3 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.3-.2 5.3-2.2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.3-2.1-5.3-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg> Instagram</span>
@@ -384,38 +387,38 @@
           </div>
           <div class="centro" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
-            <span class="badge-auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> Automático</span>
+            <span class="badge-auto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg> <span data-i18n="flow_auto">Automático</span></span>
           </div>
           <div class="carril">
-            <h3>Y lo que está en tendencia llega solo</h3>
-            <p>Las noticias en caliente suben directo a esta página, en el momento en 
+            <h3 data-i18n="flow_h2">Y lo que está en tendencia llega solo</h3>
+            <p data-i18n="flow_p2">Las noticias en caliente suben directo a esta página, en el momento en que salen.</p>
             <div class="destino">
-              <strong>🌐 Esta web</strong>
-              <span>brecheandot.com — la noticia llega sola, en el momento.</span>
+              <strong data-i18n="flow_dest_title">🌐 Esta web</strong>
+              <span data-i18n="flow_dest_text">brecheandot.com — la noticia llega sola, en el momento.</span>
             </div>
           </div>
         </div>
       </section>
 
       <!-- ===== Tendencias ===== -->
-      <section id="tendencias" aria-label="En tendencia ahora">
+      <section id="tendencias" aria-label="En tendencia ahora" data-i18n-attr="aria-label:trend_aria">
         <div class="sec-head">
-          <h2><span class="barra"></span> En tendencia ahora</h2>
-          <p>En caliente, directo a la web</p>
+          <h2><span class="barra"></span> <span data-i18n="trend_h2">En tendencia ahora</span></h2>
+          <p data-i18n="trend_sub">En caliente, directo a la web</p>
         </div>
         <div class="trend-grid" id="trend-grid"></div>
       </section>
 
       <!-- ===== Últimas ===== -->
-      <section id="ultimas" aria-label="Últimas noticias">
+      <section id="ultimas" aria-label="Últimas noticias" data-i18n-attr="aria-label:latest_aria">
         <div class="sec-head">
-          <h2><span class="barra"></span> Últimas noticias</h2>
-          <p id="ultimas-nota">En el momento en que salen</p>
+          <h2><span class="barra"></span> <span data-i18n="latest_h2">Últimas noticias</span></h2>
+          <p id="ultimas-nota" data-i18n="latest_sub">En el momento en que salen</p>
         </div>
-        <div class="filtros" role="group" aria-label="Filtrar por sección" id="filtros"></div>
+        <div class="filtros" role="group" aria-label="Filtrar por sección" id="filtros" data-i18n-attr="aria-label:filter_aria"></div>
         <div class="news-grid" id="news-grid"></div>
         <!-- Espacio publicitario: entre tarjetas (AdSense cuando se active) -->
-        <div class="ad-slot" data-ad="feed"><span>BRECHEANDOT</span><span class="sep">·</span><a href="#tendencias">Lo que está en tendencia, aquí</a></div>
+        <div class="ad-slot" data-ad="feed"><span>BRECHEANDOT</span><span class="sep">·</span><a href="#tendencias" data-i18n="ad_trending_here">Lo que está en tendencia, aquí</a></div>
       </section>
     </main>
 
@@ -423,8 +426,8 @@
     <div class="videos-banda" id="videos">
       <div class="wrap">
         <div class="sec-head">
-          <h2><span class="barra"></span> Videos</h2>
-          <p>Los videos de las redes, también en la web</p>
+          <h2><span class="barra"></span> <span data-i18n="nav_videos">Videos</span></h2>
+          <p data-i18n="videos_sub">Los videos de las redes, también en la web</p>
         </div>
         <div class="video-grid" id="video-grid"></div>
       </div>
@@ -432,10 +435,10 @@
 
     <!-- ===== Lo más visto ===== -->
     <div class="wrap">
-      <section aria-label="Lo más visto">
+      <section aria-label="Lo más visto" data-i18n-attr="aria-label:viewed_aria">
         <div class="sec-head">
-          <h2><span class="barra"></span> Lo más caliente</h2>
-          <p>Lo que más está sonando</p>
+          <h2><span class="barra"></span> <span data-i18n="viewed_h2">Lo más caliente</span></h2>
+          <p data-i18n="viewed_sub">Lo que más está sonando</p>
         </div>
         <div class="visto"><ol id="visto-list"></ol></div>
       </section>
@@ -446,24 +449,24 @@
       <div class="wrap">
         <div class="cols">
           <div>
-            <img class="logo-img" src="assets/logo.png" alt="Logo de BRECHEANDOT" />
+            <img class="logo-img" src="assets/logo.png" alt="Logo de BRECHEANDOT" data-i18n-attr="alt:logo_alt" />
             <span class="wordmark">Brecheando<span class="t">T</span><span class="dot">.</span></span>
-            <p>Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a esta web; lo que sale en redes, también vive aquí.</p>
+            <p data-i18n="footer_about_long">Noticias en caliente de Nueva York, República Dominicana y el mundo. Las tendencias llegan solas a esta web; lo que sale en redes, también vive aquí.</p>
           </div>
           <div>
-            <h4>Secciones</h4>
+            <h4 data-i18n="footer_sections">Secciones</h4>
             <ul>
-              <li><a href="#ultimas">Últimas noticias</a></li>
-              <li><a href="#tendencias">En tendencia</a></li>
-              <li><a href="#videos">Videos</a></li>
+              <li><a href="#ultimas" data-i18n="footer_latest">Últimas noticias</a></li>
+              <li><a href="#tendencias" data-i18n="footer_trending">En tendencia</a></li>
+              <li><a href="#videos" data-i18n="nav_videos">Videos</a></li>
             </ul>
           </div>
           <div>
             <h4>BRECHEANDOT</h4>
             <ul>
-              <li><a href="nosotros.html">Sobre nosotros</a></li>
-              <li><a href="contacto.html">Contacto</a></li>
-              <li><a href="privacidad.html">Política de privacidad</a></li>
+              <li><a href="nosotros.html" data-i18n="footer_about">Sobre nosotros</a></li>
+              <li><a href="contacto.html" data-i18n="footer_contact">Contacto</a></li>
+              <li><a href="privacidad.html" data-i18n="footer_privacy">Política de privacidad</a></li>
               <li><a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener">Facebook</a></li>
               <li><a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener">Instagram</a></li>
               <li><a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener">TikTok</a></li>
@@ -473,7 +476,7 @@
         </div>
         <div class="nota-diseno">
           <span>© 2026 BRECHEANDOT · brecheandot.com</span>
-          <span>Hecho por BRECHEANDOT</span>
+          <span data-i18n="made_by">Hecho por BRECHEANDOT</span>
         </div>
       </div>
     </footer>
@@ -485,9 +488,9 @@
       "use strict";
       const $ = (s, c) => (c || document).querySelector(s);
       const SECCIONES = {
-        "general": "General", "nueva-york": "Nueva York",
-        "dominicana": "Rep. Dominicana", "deportes": "Deportes",
-        "clima": "Clima", "entretenimiento": "Entretenimiento"
+        "general": "sec_general", "nueva-york": "sec_nueva_york",
+        "dominicana": "sec_dominicana", "deportes": "sec_deportes",
+        "clima": "sec_clima", "entretenimiento": "sec_entretenimiento"
       };
       const ICONOS = {
         facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>',
@@ -504,25 +507,25 @@
       function hace(ts) {
         if (!ts) return "";
         const s = Math.max(0, Math.floor(Date.now() / 1000) - ts);
-        if (s < 3600) return "Hace " + Math.max(1, Math.floor(s / 60)) + " min";
-        if (s < 86400) return "Hace " + Math.floor(s / 3600) + " h";
-        return "Hace " + Math.floor(s / 86400) + " d";
+        if (s < 3600) return t("hace_min", { n: Math.max(1, Math.floor(s / 60)) });
+        if (s < 86400) return t("hace_h", { n: Math.floor(s / 3600) });
+        return t("hace_d", { n: Math.floor(s / 86400) });
       }
-      function seccionDe(e) { return SECCIONES[e.seccion] || "General"; }
+      function seccionDe(e) { return t(SECCIONES[e.seccion] || "sec_general"); }
       function plataformas(e) {
         const r = e.redes || {};
         const defs = [["facebook", "Facebook"], ["facebook_news", "Facebook"],
                       ["instagram", "Instagram"], ["tiktok", "TikTok"], ["youtube", "YouTube"]];
         let h = "";
         for (const [k, nombre] of defs) {
-          if (r[k]) h += '<a href="' + esc(r[k]) + '" target="_blank" rel="noopener" aria-label="Ver en ' + nombre + '">' + (ICONOS[k] || ICONOS.facebook) + "</a>";
+          if (r[k]) h += '<a href="' + esc(r[k]) + '" target="_blank" rel="noopener" aria-label="' + t("view_on") + nombre + '">' + (ICONOS[k] || ICONOS.facebook) + "</a>";
         }
         return h ? '<span class="plataformas">' + h + "</span>" : "";
       }
       function tarjetaNoticia(e) {
         const foto = e.foto ? '<div class="foto"><img src="' + esc(e.foto) + '" alt="" loading="lazy" /></div>' : "";
         const origen = e.origen === "tendencia"
-          ? '<span class="badge-auto">' + ICONOS.rayo + " Tendencia · web</span>"
+          ? '<span class="badge-auto">' + ICONOS.rayo + " " + t("badge_trending_web") + "</span>"
           : plataformas(e);
         const texto = e.texto ? "<p>" + esc(String(e.texto).slice(0, 150)) + "</p>" : "";
         return '<article class="news-card" data-cat="' + esc(e.seccion || "general") + '">'
@@ -530,14 +533,16 @@
           + '<div class="cuerpo"><span class="badge-cat">' + esc(seccionDe(e)) + "</span>"
           + "<h3>" + esc(e.titular) + "</h3>" + texto
           + '<div class="meta"><span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span>"
+          + (e.url_fuente ? '<a class="fuente" href="' + esc(e.url_fuente) + '" target="_blank" rel="noopener">' + t("source") + ": " + esc(e.fuente || t("source_original")) + "</a>" : "")
           + origen + "</div></div></article>";
       }
       function pintarTodo(datos) {
+        window.__datosBRECHE = datos;
         const items = (datos.items || []).slice().sort((a, b) => (b.fecha || 0) - (a.fecha || 0));
         // Fecha de hoy y última actualización
         try {
-          $("#fecha-hoy").textContent = new Date().toLocaleDateString("es", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-          if (datos.actualizado) $("#ultima-act").textContent = "Última noticia: " + hace(datos.actualizado);
+          $("#fecha-hoy").textContent = new Date().toLocaleDateString(window.BRECHE_LANG === "en" ? "en-US" : "es", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+          if (datos.actualizado) $("#ultima-act").textContent = t("latest_story") + hace(datos.actualizado);
         } catch (e) { /* la fecha es un adorno */ }
         // Ticker
         const tit = items.slice(0, 8).map(e => e.titular).filter(Boolean);
@@ -553,7 +558,7 @@
             (hero.foto ? '<img src="' + esc(hero.foto) + '" alt="" />' : "")
             + '<div class="velo"></div><div class="texto"><div class="fila-badges">'
             + '<span class="badge-cat">' + esc(seccionDe(hero)) + "</span>"
-            + (hero.origen === "tendencia" ? '<span class="badge-auto">' + ICONOS.rayo + " Tendencia</span>" : "")
+            + (hero.origen === "tendencia" ? '<span class="badge-auto">' + ICONOS.rayo + " " + t("badge_trending") + "</span>" : "")
             + '</div><h1>' + esc(hero.titular) + "</h1>"
             + (hero.texto ? "<p>" + esc(String(hero.texto).slice(0, 220)) + "</p>" : "")
             + "</div>";
@@ -565,7 +570,7 @@
             + '<span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span></div></article>").join("");
           $("#hero-lado").insertAdjacentHTML("afterbegin", lado);
         } else {
-          $("#portada-sec").innerHTML = '<p class="vacio">Muy pronto: las noticias de BRECHEANDOT empezarán a llegar solas a esta página.</p>';
+          $("#portada-sec").innerHTML = '<p class="vacio">' + t("empty_hero") + "</p>";
         }
         // Tendencias
         const tends = items.filter(e => e.origen === "tendencia")
@@ -574,33 +579,36 @@
           '<article class="trend-card"><div class="foto">'
           + (e.foto ? '<img src="' + esc(e.foto) + '" alt="" loading="lazy" />' : "")
           + '<span class="trend-num">#' + (i + 1) + '</span></div><div class="cuerpo">'
-          + '<span class="badge-auto">' + ICONOS.rayo + " En tendencia</span>"
+          + '<span class="badge-auto">' + ICONOS.rayo + " " + t("badge_trending") + "</span>"
           + "<h3>" + esc(e.titular) + "</h3>"
           + '<div class="meta"><span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span>"
           + (e.puntos != null ? '<span class="badge-cat">' + esc(e.puntos) + " pts</span>" : "")
           + "</div></div></article>").join("")
-          : '<p class="vacio">Lo que entre en caliente aparecerá aquí.</p>';
+          : '<p class="vacio">' + t("empty_trend") + "</p>";
         // Últimas + filtros por las secciones presentes
         const presentes = [...new Set(items.map(e => e.seccion || "general"))];
         const orden = ["general", "nueva-york", "dominicana", "deportes", "clima", "entretenimiento"];
         presentes.sort((a, b) => orden.indexOf(a) - orden.indexOf(b));
-        let f = '<button type="button" data-f="todas" aria-pressed="true">Todas</button>';
-        for (const s of presentes) f += '<button type="button" data-f="' + esc(s) + '" aria-pressed="false">' + esc(SECCIONES[s] || s) + "</button>";
+        let f = '<button type="button" data-f="todas" aria-pressed="true">' + t("filter_all") + "</button>";
+        for (const s of presentes) f += '<button type="button" data-f="' + esc(s) + '" aria-pressed="false">' + esc(SECCIONES[s] ? t(SECCIONES[s]) : s) + "</button>";
         $("#filtros").innerHTML = f;
         $("#news-grid").innerHTML = items.length
           ? items.slice(0, 24).map(tarjetaNoticia).join("")
-          : '<p class="vacio">Todavía no hay noticias publicadas: la primera que salga en redes o entre en tendencia aparecerá aquí.</p>';
+          : '<p class="vacio">' + t("empty_news") + "</p>";
         // Videos
-        const vids = items.filter(e => e.video).slice(0, 8);
+        const vids = items.filter(e => e.video || e.youtube).slice(0, 8);
         $("#video-grid").innerHTML = vids.length ? vids.map(e => {
           const r = e.redes || {};
           const red = r.tiktok ? "TikTok" : (r.instagram ? "Instagram" : (r.facebook || r.facebook_news ? "Facebook" : (r.youtube ? "YouTube" : "Web")));
           const icono = red === "TikTok" ? ICONOS.tiktok : (red === "Instagram" ? ICONOS.instagram : (red === "YouTube" ? ICONOS.youtube : ICONOS.facebook));
+          const repro = e.youtube
+            ? '<iframe src="https://www.youtube.com/embed/' + esc(e.youtube) + '?rel=0" title="' + esc(e.titular) + '" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+            : '<video controls preload="none" playsinline' + (e.foto ? ' poster="' + esc(e.foto) + '"' : "") + ' src="' + esc(e.video) + '"></video>';
           return '<article class="video-card">'
-            + '<video controls preload="none" playsinline' + (e.foto ? ' poster="' + esc(e.foto) + '"' : "") + ' src="' + esc(e.video) + '"></video>'
+            + repro
             + '<span class="red-origen">' + icono + " " + red + '</span><div class="velo"></div>'
             + '<div class="texto"><h3>' + esc(e.titular) + "</h3></div></article>";
-        }).join("") : '<p class="vacio" style="color:rgba(255,255,255,.7)">Los videos que salgan en redes se verán aquí también.</p>';
+        }).join("") : '<p class="vacio" style="color:rgba(255,255,255,.7)">' + t("empty_videos") + "</p>";
         // Lo más caliente
         const vistos = items.filter(e => e.puntos != null)
           .sort((a, b) => (b.puntos || 0) - (a.puntos || 0)).slice(0, 5);
@@ -609,7 +617,7 @@
           '<li><span class="n">' + (i + 1) + '</span><span><span class="cat">'
           + esc(seccionDe(e)) + (e.puntos != null ? " · " + esc(e.puntos) + " pts" : "")
           + "</span>" + esc(e.titular) + "</span></li>").join("")
-          : '<li><span class="vacio">Sin datos todavía.</span></li>';
+          : '<li><span class="vacio">' + t("empty_viewed") + "</span></li>";
       }
       // Filtro de Últimas (delegado: los botones nacen con los datos)
       document.addEventListener("click", ev => {
@@ -630,6 +638,8 @@
           if (btn) btn.click();
         }
       });
+      // Al cambiar el idioma con el botón ES | EN, se repinta todo
+      window.addEventListener("breche:lang", () => { if (window.__datosBRECHE) pintarTodo(window.__datosBRECHE); });
       // Los datos: noticias.json se actualiza en cada publicación
       fetch("noticias.json", { cache: "no-store" })
         .then(r => r.ok ? r.json() : { actualizado: 0, items: [] })
