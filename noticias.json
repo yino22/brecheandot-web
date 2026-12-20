@@ -1,6 +1,25 @@
 {
- "actualizado": 1797781440,
+ "actualizado": 1797783020,
  "items": [
+  {
+   "id": "cand-4935",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Esa Cúpula de Hierro NO dispara a todos los cohetes",
+   "texto": "Esa Cúpula de Hierro NO dispara a todos los cohetes\n\nLa Cúpula de Hierro es el sistema de defensa aérea de corto alcance de Israel, en servicio desde 2011, y funciona como lanzar una piedra contra otra piedra en el aire. Tiene tres piezas: un radar gigante, el EL/M-2084, que detecta los cohetes a decenas de kilómetros apenas despegan; una computadora que calcula la trayectoria de cada cohete y predice dónde va a caer; y el interceptor Tamir, que solo sale si el cohete amenaza una zona con gente. Si el cohete va a caer en un campo abierto o en el mar, el sistema lo ignora: cada Tamir cuesta unos 40.000 a 50.000 dólares, mientras un cohete casero cuesta unos pocos cientos. Cada lanzador lleva 20 interceptores Tamir, de unos 3 metros y 90 kilos, con su propio motor, aletas y un radar pequeño en la punta; no choca de frente, explota cerca del cohete y lo destruye en el aire. Todo el sistema va sobre remolques y se mueve según la amenaza, y la cadena completa, detectar, calcular, decidir y disparar, pasa en segundos.\n\n¿Sabías que la Cúpula de Hierro ignora los cohetes que caen en campo abierto? Sigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#AprendiendoConBrecheandot #Brecheandot #CupulaDeHierro #IronDome #DefensaAerea #Radar #TecnologiaMilitar #Misil #Tamir #AprendeAlgoNuevo",
+   "foto": "media/cand-4935.jpg",
+   "video": "media/cand-4935.mp4",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1046807487738778/",
+    "facebook_news": "https://www.facebook.com/reel/1521532683421434/",
+    "instagram": "https://www.instagram.com/reel/DhLS5OmMosi/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721417644506713358",
+    "youtube": "https://www.youtube.com/shorts/E79MCoAOEPI"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797783020
+  },
   {
    "id": "cand-5989",
    "tipo": "noticia",
