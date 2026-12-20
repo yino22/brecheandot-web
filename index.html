@@ -513,20 +513,22 @@
       function pintarTodo(datos) {
         window.__datosBRECHE = datos;
         const items = (datos.items || []).slice().sort((a, b) => (b.fecha || 0) - (a.fecha || 0));
+        // Los videos SOLO salen en su sección: fuera de portada, ticker, tendencias y Últimas
+        const noticias = items.filter(e => !e.video && !e.youtube);
         // Fecha de hoy y última actualización
         try {
           $("#fecha-hoy").textContent = new Date().toLocaleDateString(window.BRECHE_LANG === "en" ? "en-US" : "es", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
           if (datos.actualizado) $("#ultima-act").textContent = t("latest_story") + hace(datos.actualizado);
         } catch (e) { /* la fecha es un adorno */ }
         // Ticker
-        const tit = items.slice(0, 8).map(e => e.titular).filter(Boolean);
+        const tit = noticias.slice(0, 8).map(e => e.titular).filter(Boolean);
         if (tit.length) {
           const una = tit.map(t => "<span>" + esc(t) + "</span>").join("");
           $("#ticker-pista").innerHTML = una + una;
         }
         // Portada
-        const conFoto = items.filter(e => e.foto);
-        const hero = conFoto[0] || items[0];
+        const conFoto = noticias.filter(e => e.foto);
+        const hero = conFoto[0] || noticias[0];
         if (hero) {
           $("#hero-main").innerHTML =
             (hero.foto ? '<img src="' + esc(hero.foto) + '" alt="" />' : "")
@@ -536,7 +538,7 @@
             + '</div><h1>' + esc(hero.titular) + "</h1>"
             + (hero.texto ? "<p>" + esc(String(hero.texto).slice(0, 220)) + "</p>" : "")
             + "</div>";
-          const lado = items.filter(e => e !== hero).slice(0, 3).map(e =>
+          const lado = noticias.filter(e => e !== hero).slice(0, 3).map(e =>
             '<article class="mini-card">'
             + (e.foto ? '<img src="' + esc(e.foto) + '" alt="" loading="lazy" />' : "<span></span>")
             + '<div class="cuerpo"><span class="badge-cat oscuro">' + esc(seccionDe(e)) + "</span>"
@@ -548,7 +550,7 @@
           $("#portada-sec").innerHTML = '<p class="vacio">' + t("empty_hero") + "</p>";
         }
         // Tendencias
-        const tends = items.filter(e => e.origen === "tendencia")
+        const tends = noticias.filter(e => e.origen === "tendencia")
           .sort((a, b) => ((b.puntos || 0) - (a.puntos || 0)) || ((b.fecha || 0) - (a.fecha || 0))).slice(0, 4);
         $("#trend-grid").innerHTML = tends.length ? tends.map((e, i) =>
           '<article class="trend-card"><div class="foto">'
@@ -568,8 +570,8 @@
         for (const s of presentes) f += '<button type="button" data-f="' + esc(s) + '" aria-pressed="false">' + esc(SECCIONES[s] ? t(SECCIONES[s]) : s) + "</button>";
         $("#filtros").innerHTML = f;
         const nota0 = $("#filtro-vacio"); if (nota0) nota0.hidden = true;
-        $("#news-grid").innerHTML = items.length
-          ? items.slice(0, 24).map(tarjetaNoticia).join("")
+        $("#news-grid").innerHTML = noticias.length
+          ? noticias.slice(0, 24).map(tarjetaNoticia).join("")
           : '<p class="vacio">' + t("empty_news") + "</p>";
         // Videos
         const vids = items.filter(e => e.video || e.youtube).slice(0, 8);
@@ -592,9 +594,9 @@
             + '<div class="texto"><h3>' + esc(e.titular) + "</h3></div></article>";
         }).join("") : '<p class="vacio" style="color:rgba(255,255,255,.7)">' + t("empty_videos") + "</p>";
         // Lo más caliente
-        const vistos = items.filter(e => e.puntos != null)
+        const vistos = noticias.filter(e => e.puntos != null)
           .sort((a, b) => (b.puntos || 0) - (a.puntos || 0)).slice(0, 5);
-        const lista = (vistos.length ? vistos : items.slice(0, 5));
+        const lista = (vistos.length ? vistos : noticias.slice(0, 5));
         $("#visto-list").innerHTML = lista.length ? lista.map((e, i) =>
           '<li><span class="n">' + (i + 1) + '</span><span><span class="cat">'
           + esc(seccionDe(e)) + (e.puntos != null ? " · " + esc(e.puntos) + " pts" : "")
