@@ -1,6 +1,21 @@
 {
- "actualizado": 1797786646,
+ "actualizado": 1797787968,
  "items": [
+  {
+   "id": "diario-aadcba08bd9e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Timothée Chalamet aclara sus polémicos comentarios sobre el ballet y la ópera",
+   "texto": "En su reciente aparición en Saturday Night Live, Timothée Chalamet abordó la controversia por sus comentarios pasados sobre el ballet y la ópera. Descubre por qué Timothée Chalamet decidió aclarar su postura sobre las artes clásicas.",
+   "foto": "media/diario-aadcba08bd9e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438967/timothee-chalamet-speaks-out-about-ballet-opera-comments-on-snl?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 48,
+   "fecha": 1797787968
+  },
   {
    "id": "diario-00a1f6bc5c26",
    "tipo": "noticia",
