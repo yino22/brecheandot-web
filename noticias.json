@@ -1,6 +1,21 @@
 {
- "actualizado": 1797787968,
+ "actualizado": 1797789225,
  "items": [
+  {
+   "id": "diario-e526cdf61efe",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "La princesa Charlotte es idéntica a Kate Middleton en su nueva postal navideña",
+   "texto": "El príncipe Guillermo y Kate Middleton compartieron la tarjeta de Navidad oficial de la familia real británica junto a sus hijos. En redes destacan por qué la princesa Charlotte lució idéntica a su madre en esta imagen festiva.",
+   "foto": "media/diario-e526cdf61efe.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438969/prince-william-kate-middleton-unveil-royal-family-christmas-card-with-kids?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 30,
+   "fecha": 1797789225
+  },
   {
    "id": "diario-aadcba08bd9e",
    "tipo": "noticia",
