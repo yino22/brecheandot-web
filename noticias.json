@@ -1,6 +1,21 @@
 {
- "actualizado": 1797809906,
+ "actualizado": 1797810116,
  "items": [
+  {
+   "id": "senal-ef468ee41e13",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "waymo",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~1000+ busquedas. Relacionado: Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
+   "foto": "media/senal-ef468ee41e13.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://finance.yahoo.com/markets/stocks/articles/tesla-earns-9x-waymo-profit-135051392.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797810116
+  },
   {
    "id": "cand-6000",
    "tipo": "noticia",
