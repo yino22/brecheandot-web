@@ -510,7 +510,7 @@
           ? '<span class="badge-auto">' + ICONOS.rayo + " " + t("badge_trending_web") + "</span>"
           : plataformas(e);
         const texto = e.texto ? "<p>" + esc(String(e.texto).slice(0, 150)) + "</p>" : "";
-        return '<article class="news-card" data-cat="' + esc(e.seccion || "general") + '">'
+        return '<article class="news-card" data-cat="' + esc(e.seccion || "general") + '" data-org="' + esc(e.origen || "") + '">'
           + foto
           + '<div class="cuerpo"><span class="badge-cat">' + esc(seccionDe(e)) + "</span>"
           + "<h3>" + esc(e.titular) + "</h3>" + texto
@@ -576,6 +576,7 @@
         const presentes = ["general", "nueva-york", "dominicana", "deportes", "entretenimiento"];
         let f = '<button type="button" data-f="todas" aria-pressed="true">' + t("filter_all") + "</button>";
         for (const s of presentes) f += '<button type="button" data-f="' + esc(s) + '" aria-pressed="false">' + esc(SECCIONES[s] ? t(SECCIONES[s]) : s) + "</button>";
+        f += '<button type="button" data-f="tendencias" aria-pressed="false">' + t("nav_tendencias") + "</button>";
         $("#filtros").innerHTML = f;
         const nota0 = $("#filtro-vacio"); if (nota0) nota0.hidden = true;
         $("#news-grid").innerHTML = noticias.length
@@ -620,7 +621,7 @@
           const f = b.getAttribute("data-f");
           let visibles = 0;
           document.querySelectorAll("#news-grid .news-card").forEach(c => {
-            const ok = f === "todas" || c.getAttribute("data-cat") === f;
+            const ok = f === "todas" || (f === "tendencias" ? c.getAttribute("data-org") === "tendencia" : c.getAttribute("data-cat") === f);
             c.classList.toggle("oculto", !ok);
             if (ok) visibles++;
           });
