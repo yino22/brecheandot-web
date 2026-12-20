@@ -349,6 +349,7 @@
         <a href="#ultimas" data-nav="nueva-york" data-i18n="nav_nueva_york">Nueva York</a>
         <a href="#ultimas" data-nav="dominicana" data-i18n="nav_dominicana">Rep. Dominicana</a>
         <a href="#ultimas" data-nav="deportes" data-i18n="nav_deportes">Deportes</a>
+        <a href="#ultimas" data-nav="economia" data-i18n="nav_economia">Economía</a>
         <a href="clima.html" data-i18n="nav_clima">Clima</a>
         <a href="#ultimas" data-nav="entretenimiento" data-i18n="nav_entretenimiento">Entretenimiento</a>
         <a href="#videos" data-i18n="nav_videos">Videos</a>
@@ -471,7 +472,7 @@
       const $ = (s, c) => (c || document).querySelector(s);
       const SECCIONES = {
         "general": "sec_general", "nueva-york": "sec_nueva_york",
-        "dominicana": "sec_dominicana", "deportes": "sec_deportes",
+        "dominicana": "sec_dominicana", "deportes": "sec_deportes", "economia": "sec_economia",
         "clima": "sec_clima", "entretenimiento": "sec_entretenimiento"
       };
       const ICONOS = {
@@ -573,7 +574,7 @@
         // Últimas + filtros: TODAS las secciones siempre,
         // aunque una aún no tenga tarjetas (su botón enseña
         // el aviso de vacío en vez de caer en «Todas»)
-        const presentes = ["general", "nueva-york", "dominicana", "deportes", "entretenimiento"];
+        const presentes = ["general", "nueva-york", "dominicana", "deportes", "economia", "entretenimiento"];
         let f = '<button type="button" data-f="todas" aria-pressed="true">' + t("filter_all") + "</button>";
         for (const s of presentes) f += '<button type="button" data-f="' + esc(s) + '" aria-pressed="false">' + esc(SECCIONES[s] ? t(SECCIONES[s]) : s) + "</button>";
         f += '<button type="button" data-f="tendencias" aria-pressed="false">' + t("nav_tendencias") + "</button>";
