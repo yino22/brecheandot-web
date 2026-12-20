@@ -1,6 +1,21 @@
 {
- "actualizado": 1797799100,
+ "actualizado": 1797799311,
  "items": [
+  {
+   "id": "diario-5e074e354787",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cuatro detenidos en Haina por la muerte de una menor",
+   "texto": "La Policía Nacional en Haina, República Dominicana, arrestó a tres personas y a un adolescente de 14 años vinculados a la muerte de una menor. Las autoridades judiciales mantienen la investigación abierta para esclarecer las circunstancias del hecho.",
+   "foto": "media/diario-5e074e354787.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/20261220/tres-personas-adolescente-14-anos-apresadas-muerte-menor-haina_934436.html",
+   "seccion": "dominicana",
+   "puntos": 32,
+   "fecha": 1797799311
+  },
   {
    "id": "cand-5998",
    "tipo": "noticia",
