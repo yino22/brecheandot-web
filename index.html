@@ -268,6 +268,7 @@
       .video-card .velo { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.28) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 52%, rgba(0,0,0,.86) 92%); pointer-events: none; }
       .video-card .red-origen { position: absolute; top: 10px; left: 10px; display: inline-flex; align-items: center; gap: 6px; background: rgba(0,0,0,.72); color: #fff; font-size: .75rem; font-weight: 700; padding: 5px 9px; border-radius: 5px; z-index: 2; }
       .video-card .red-origen svg { width: 13px; height: 13px; fill: #fff; }
+      .video-card a.red-origen { text-decoration: none; cursor: pointer; }
       .video-card .texto { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px; color: #fff; pointer-events: none; }
       .video-card .texto h3 { font-family: "Barlow Condensed", sans-serif; font-weight: 600; text-transform: uppercase; font-size: 1.12rem; line-height: 1.15; margin: 0; }
 
@@ -576,12 +577,18 @@
           const r = e.redes || {};
           const red = r.tiktok ? "TikTok" : (r.instagram ? "Instagram" : (r.facebook || r.facebook_news ? "Facebook" : (r.youtube ? "YouTube" : "Web")));
           const icono = red === "TikTok" ? ICONOS.tiktok : (red === "Instagram" ? ICONOS.instagram : (red === "YouTube" ? ICONOS.youtube : ICONOS.facebook));
-          const repro = e.youtube
-            ? '<iframe src="https://www.youtube.com/embed/' + esc(e.youtube) + '?rel=0" title="' + esc(e.titular) + '" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
+          const ytUrl = r.youtube || "";
+          const ytId = e.youtube || ((ytUrl.match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{6,})/) || [])[1] || "");
+          const repro = ytId
+            ? '<iframe src="https://www.youtube.com/embed/' + esc(ytId) + '?rel=0" title="' + esc(e.titular) + '" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>'
             : '<video controls preload="none" playsinline' + (e.foto ? ' poster="' + esc(e.foto) + '"' : "") + ' src="' + esc(e.video) + '"></video>';
+          const enlace = r.tiktok || r.instagram || r.facebook || r.facebook_news || ytUrl || "";
+          const insignia = enlace
+            ? '<a class="red-origen" href="' + esc(enlace) + '" target="_blank" rel="noopener">' + icono + " " + red + "</a>"
+            : '<span class="red-origen">' + icono + " " + red + "</span>";
           return '<article class="video-card">'
             + repro
-            + '<span class="red-origen">' + icono + " " + red + '</span><div class="velo"></div>'
+            + insignia + '<div class="velo"></div>'
             + '<div class="texto"><h3>' + esc(e.titular) + "</h3></div></article>";
         }).join("") : '<p class="vacio" style="color:rgba(255,255,255,.7)">' + t("empty_videos") + "</p>";
         // Lo más caliente
