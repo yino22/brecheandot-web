@@ -540,6 +540,7 @@
             + '<div class="cuerpo"><span class="badge-cat oscuro">' + esc(seccionDe(e)) + "</span>"
             + "<h3>" + esc(e.titular) + "</h3>"
             + '<span class="hora">' + ICONOS.reloj + " " + esc(hace(e.fecha)) + "</span></div></article>").join("");
+          $("#hero-lado").querySelectorAll(".mini-card").forEach(n => n.remove());
           $("#hero-lado").insertAdjacentHTML("afterbegin", lado);
         } else {
           $("#portada-sec").innerHTML = '<p class="vacio">' + t("empty_hero") + "</p>";
