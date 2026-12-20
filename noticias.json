@@ -1,6 +1,25 @@
 {
- "actualizado": 1797805203,
+ "actualizado": 1797806247,
  "items": [
+  {
+   "id": "cand-5999",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Arden 320 coches eléctricos BYD en el puerto de Gijón tras una inundación",
+   "texto": "🚨 A massive chain-reaction fire destroyed hundreds of electric vehicles stored at a Spanish port. A total of 320 BYD electric cars stored at the Port of Gijon caught fire after being submerged in saltwater caused by high storm waves. The exposure of lithium-ion batteries to seawater can generate severe short circuits and thermal runaway. Authorities are working on containment while experts analyze why electric vehicle batteries react to saltwater flooding.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Gijón, España — Dec 20, 2026\n\n🚨 Un incendio en cadena ha destruido cientos de vehículos eléctricos almacenados en un puerto español. Un total de 320 coches eléctricos de la marca BYD almacenados en el puerto de Gijón sufrieron un incendio en cadena tras ser inundados por el agua del mar durante un temporal. El contacto del agua salada con las baterías de estos autos puede generar graves cortocircuitos. Los servicios de emergencia acudieron a la zona mientras los expertos analizan por qué ocurren estos incendios en vehículos eléctricos inundados.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BYD #CochesElectricos #Gijon #brecheandot",
+   "foto": "media/cand-5999.jpg",
+   "video": "media/cand-5999.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1891912598555133/",
+    "facebook_news": "https://www.facebook.com/reel/1834839840968008/",
+    "instagram": "https://www.instagram.com/reel/DhL_WA6Mxza/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721517710365953310"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1797806247
+  },
   {
    "id": "senal-db21200c8b17",
    "tipo": "tendencia",
