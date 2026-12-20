@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="El clima de tu ubicación en BRECHEANDOT: condiciones actuales, las próximas 24 horas, los próximos 7 días y alertas oficiales." />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <title>Clima — BRECHEANDOT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <style>
+      /* ---------- Nav (mismo estilo que la portada) ---------- */
+      .mainnav { background: var(--nav-bg); position: sticky; top: 0; z-index: 40; }
+      .mainnav .wrap { display: flex; flex-wrap: wrap; }
+      .mainnav a {
+        color: var(--nav-ink); text-decoration: none; font-family: "Barlow Condensed", sans-serif;
+        font-weight: 600; font-size: 1.02rem; letter-spacing: .06em; text-transform: uppercase;
+        padding: 11px 14px; min-height: 44px; display: inline-flex; align-items: center;
+      }
+      .mainnav a:hover { background: var(--red); color: #fff; }
+      .mainnav a.activo { box-shadow: inset 0 -3px 0 var(--red); }
+
+      .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; margin: 22px 0 18px; flex-wrap: wrap; }
+      .sec-head h2 {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; text-transform: uppercase;
+        font-size: clamp(1.5rem, 3.4vw, 2rem); margin: 0; letter-spacing: .02em; display: flex; align-items: center; gap: 10px;
+      }
+      .sec-head h2 .barra { width: 10px; height: 26px; background: var(--red); display: inline-block; }
+      .sec-head p { margin: 0; color: var(--muted); font-size: .9rem; font-weight: 500; }
+
+      /* ---------- Clima ---------- */
+      .clima-intro { margin: 22px 0 0; max-width: 860px; }
+      .clima-intro h1 { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; font-size: clamp(1.9rem, 4.5vw, 2.6rem); margin: 0 0 4px; }
+      .clima-intro p { color: var(--muted); margin: 0; font-size: 1rem; }
+
+      .wx-estado {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        box-shadow: var(--shadow); padding: 16px; margin: 18px 0 0; max-width: 860px;
+        display: grid; gap: 12px;
+      }
+      .wx-estado .msg { font-size: 1rem; margin: 0; }
+      .wx-estado .msg b { font-weight: 700; }
+      .wx-estado .nota { color: var(--muted); font-size: .86rem; margin: 0; }
+      .wx-fila { display: flex; gap: 10px; flex-wrap: wrap; align-items: stretch; }
+      .wx-btn {
+        background: var(--red); color: #fff; border: 0; border-radius: 8px; cursor: pointer;
+        font-family: "Barlow", sans-serif; font-weight: 700; font-size: .95rem;
+        padding: 10px 16px; min-height: 44px;
+      }
+      .wx-btn:hover { background: var(--red-dark); }
+      .wx-btn.secundario { background: var(--nav-bg); color: var(--nav-ink); }
+      .wx-buscar { display: flex; gap: 10px; flex-wrap: wrap; flex: 1; min-width: 260px; }
+      .wx-buscar input {
+        flex: 1; min-width: 180px; border: 1px solid var(--line); border-radius: 8px;
+        background: var(--bg); color: var(--ink); font: inherit; padding: 10px 12px; min-height: 44px;
+      }
+      .wx-resultados { display: grid; gap: 6px; }
+      .wx-resultados button {
+        text-align: left; background: var(--bg); color: var(--ink); border: 1px solid var(--line);
+        border-radius: 8px; padding: 10px 12px; cursor: pointer; font: inherit; min-height: 44px;
+      }
+      .wx-resultados button:hover { border-color: var(--red); }
+      .wx-resultados small { color: var(--muted); display: block; }
+
+      .wx-alertas { display: grid; gap: 10px; margin-top: 18px; max-width: 860px; }
+      .alerta { border-radius: 12px; padding: 14px 16px; display: grid; gap: 4px; border: 1px solid; }
+      .alerta strong { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: 1.15rem; }
+      .alerta small { opacity: .85; font-weight: 600; }
+      .alerta.grave { background: #fde8ec; border-color: var(--red); color: #6d0215; }
+      .alerta.moderada { background: #fff3e0; border-color: #e07b00; color: #6b3a00; }
+      .alerta.leve { background: #fff8e1; border-color: #c9a100; color: #5c4a00; }
+      @media (prefers-color-scheme: dark) {
+        .alerta.grave { background: #3d0a14; color: #ffb3c0; }
+        .alerta.moderada { background: #3a2703; color: #ffd9a3; }
+        .alerta.leve { background: #38300a; color: #ffe98a; }
+      }
+
+      .wx-actual {
+        margin-top: 18px; max-width: 860px; border-radius: 14px; padding: 22px;
+        background: var(--nav-bg); color: var(--nav-ink); box-shadow: var(--shadow);
+      }
+      .wx-actual .lugar { font-family: "Barlow Condensed", sans-serif; text-transform: uppercase; letter-spacing: .05em; font-size: 1.3rem; margin: 0; }
+      .wx-actual .cuando { color: rgba(255,255,255,.6); font-size: .85rem; margin: 2px 0 0; font-weight: 600; }
+      .wx-actual .grande { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 10px; }
+      .wx-actual .icono { font-size: 4.2rem; line-height: 1; }
+      .wx-actual .temp { font-family: "Barlow Condensed", sans-serif; font-weight: 800; font-size: clamp(4rem, 14vw, 6rem); line-height: .95; }
+      .wx-actual .cond { font-size: 1.25rem; font-weight: 700; margin: 0; }
+      .wx-actual .sens { color: rgba(255,255,255,.75); margin: 2px 0 0; font-weight: 600; }
+      .wx-datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-top: 18px; }
+      .wx-datos .dato { background: rgba(255,255,255,.08); border-radius: 10px; padding: 10px 12px; }
+      .wx-datos .dato span { display: block; font-size: .74rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+      .wx-datos .dato b { font-size: 1.08rem; }
+
+      .wx-horas { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 12px; max-width: 860px; -webkit-overflow-scrolling: touch; }
+      .wx-hora {
+        flex: 0 0 auto; width: 76px; text-align: center; background: var(--surface);
+        border: 1px solid var(--line); border-radius: 12px; padding: 10px 6px; box-shadow: var(--shadow);
+      }
+      .wx-hora .h { font-weight: 700; font-size: .85rem; }
+      .wx-hora .i { font-size: 1.6rem; line-height: 1.5; }
+      .wx-hora .t { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.25rem; }
+      .wx-hora .p { color: var(--muted); font-size: .78rem; font-weight: 700; }
+
+      .wx-dias { display: grid; gap: 8px; max-width: 860px; }
+      .wx-dia {
+        display: grid; grid-template-columns: 92px 34px 52px 1fr 92px; align-items: center; gap: 10px;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        padding: 10px 14px; box-shadow: var(--shadow);
+      }
+      .wx-dia .d { font-weight: 700; text-transform: capitalize; }
+      .wx-dia .i { font-size: 1.4rem; text-align: center; }
+      .wx-dia .p { color: var(--muted); font-size: .82rem; font-weight: 700; }
+      .wx-dia .min, .wx-dia .max { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.15rem; }
+      .wx-dia .min { color: var(--muted); text-align: right; }
+      .wx-dia .rango { position: relative; height: 8px; background: var(--line); border-radius: 99px; }
+      .wx-dia .rango i { position: absolute; top: 0; bottom: 0; border-radius: 99px; background: linear-gradient(90deg, #3a7bd5, #e8452c); }
+      .wx-dia .extremos { display: contents; }
+      @media (max-width: 560px) {
+        .wx-dia { grid-template-columns: 76px 30px 44px 1fr 78px; gap: 7px; padding: 10px; }
+      }
+
+      .wx-cargando, .wx-error {
+        max-width: 860px; margin-top: 18px; background: var(--surface); border: 1px solid var(--line);
+        border-radius: 12px; box-shadow: var(--shadow); padding: 20px 16px; font-weight: 600;
+      }
+      .wx-error { color: var(--red-dark); }
+      .wx-fuente { color: var(--muted); font-size: .85rem; max-width: 860px; margin: 20px 0 0; }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="wrap">
+        <span>BRECHEANDOT · Noticias en caliente</span>
+        <div class="socials">
+          <a href="https://www.facebook.com/Brecheandotnews" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+          <a href="https://www.instagram.com/brecheandot" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-1.7a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm6.3-.3a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0zM12 4.2c2.5 0 2.8 0 3.8.1 2.6.1 3.8 1.4 3.9 3.9 0 1 .1 1.3.1 3.8s0 2.8-.1 3.8c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.3.1-3.8.1s-2.8 0-3.8-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-3.8s0-2.8.1-3.8c.1-2.5 1.3-3.8 3.9-3.9 1-.1 1.3-.1 3.8-.1zM12 2.5c-2.6 0-2.9 0-3.9.1-3.3.2-5.3 2.2-5.4 5.4-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.3 2.1 5.3 5.4 5.4 1 .1 1.3.1 3.9.1s2.9 0 3.9-.1c3.3-.2 5.3-2.2 5.4-5.4.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.3-2.1-5.3-5.4-5.4-1-.1-1.3-.1-3.9-.1z"/></svg></a>
+          <a href="https://www.tiktok.com/@brecheandot" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2 1.8 3.6 3.9 3.9v3c-1.6 0-3-.5-3.9-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.3 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5 1.6 0 2.7-1.1 2.7-3V3h3.1z"/></svg></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <div class="wrap">
+        <a href="./"><img class="logo-img" src="assets/logo.png" alt="Logo de BRECHEANDOT" /></a>
+        <div>
+          <a class="wordmark" href="./">Brecheando<span class="t">T</span><span class="dot">.</span></a>
+          <p class="tagline">Noticias en caliente: lo que está pasando, cuando está pasando.</p>
+        </div>
+      </div>
+    </header>
+
+    <nav class="mainnav" aria-label="Secciones">
+      <div class="wrap">
+        <a href="./#ultimas">General</a>
+        <a href="./#ultimas">Nueva York</a>
+        <a href="./#ultimas">Rep. Dominicana</a>
+        <a href="./#ultimas">Deportes</a>
+        <a href="clima.html" class="activo" aria-current="page">Clima</a>
+        <a href="./#ultimas">Entretenimiento</a>
+        <a href="./#videos">Videos</a>
+        <a href="./#tendencias">Tendencias</a>
+      </div>
+    </nav>
+
+    <main class="wrap">
+      <div class="clima-intro">
+        <h1>El clima donde estás</h1>
+        <p>Al entrar, esta página busca tu ubicación y te enseña el tiempo de ahí: cómo está ahora, las próximas 24 horas y los próximos 7 días.</p>
+      </div>
+
+      <!-- Ubicación y búsqueda -->
+      <div class="wx-estado" id="wx-estado">
+        <p class="msg" id="wx-msg">📍 Buscando el clima de tu ubicación…</p>
+        <div class="wx-fila">
+          <button type="button" class="wx-btn" id="wx-btn-gps">📍 Usar mi ubicación exacta</button>
+          <form class="wx-buscar" id="wx-form" role="search">
+            <input type="search" id="wx-input" placeholder="O busca otra ciudad: Santo Domingo, Miami, Madrid…" aria-label="Buscar otra ciudad" autocomplete="off" />
+            <button type="submit" class="wx-btn secundario">Buscar</button>
+          </form>
+        </div>
+        <div class="wx-resultados" id="wx-resultados" hidden></div>
+        <p class="nota">Tu ubicación solo se usa para pedir tu pronóstico. No se envía a ningún servidor de BRECHEANDOT ni queda guardada fuera de tu propio navegador.</p>
+      </div>
+
+      <!-- Alertas oficiales (solo EE. UU., vía NWS) -->
+      <div class="wx-alertas" id="wx-alertas" aria-live="polite"></div>
+
+      <p class="wx-cargando" id="wx-cargando">Cargando el clima…</p>
+      <div class="wx-error" id="wx-error" hidden>
+        <p style="margin:0 0 10px">😕 No pudimos cargar el clima ahora mismo. Revisa tu conexión e inténtalo otra vez.</p>
+        <button type="button" class="wx-btn" id="wx-btn-reintentar">Reintentar</button>
+      </div>
+
+      <div id="wx-contenido" hidden>
+        <!-- Ahora -->
+        <section class="wx-actual" id="wx-actual" aria-label="Condiciones actuales"></section>
+
+        <!-- Próximas 24 horas -->
+        <div class="sec-head">
+          <h2><span class="barra"></span> Próximas 24 horas</h2>
+          <p>Hora por hora</p>
+        </div>
+        <div class="wx-horas" id="wx-horas"></div>
+
+        <!-- Próximos 7 días -->
+        <div class="sec-head">
+          <h2><span class="barra"></span> Próximos 7 días</h2>
+          <p>La semana de un vistazo</p>
+        </div>
+        <div class="wx-dias" id="wx-dias"></div>
+      </div>
+
+      <p class="wx-fuente">Datos del tiempo: Open-Meteo (pronóstico global). Alertas oficiales en Estados Unidos: National Weather Service (weather.gov), el servicio meteorológico del gobierno de EE. UU.</p>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <span class="wordmark">Brecheando<span class="t">T</span><span class="dot">.</span></span>
+            <p>Noticias en caliente de Nueva York, República Dominicana y el mundo.</p>
+          </div>
+          <ul>
+            <li><a href="./">Portada</a></li>
+            <li><a href="clima.html">Clima</a></li>
+            <li><a href="nosotros.html">Sobre nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+          </ul>
+        </div>
+        <div class="nota-diseno">© 2026 BRECHEANDOT · brecheandot.com</div>
+      </div>
+    </footer>
+
+    <script>
+      "use strict";
+      const $ = s => document.querySelector(s);
+      const LS = "brecheandot.clima.v1";
+      const NUEVA_YORK = { name: "Nueva York", admin1: "New York", country: "Estados Unidos", country_code: "US", lat: 40.7128, lon: -74.0062, origen: "defecto" };
+      let lugarActual = null;
+
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g,
+          c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+      }
+      function pedir(url, ms) {
+        const ctl = new AbortController();
+        const t = setTimeout(() => ctl.abort(), ms || 9000);
+        return fetch(url, { signal: ctl.signal }).then(r => {
+          clearTimeout(t);
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.json();
+        }).catch(e => { clearTimeout(t); throw e; });
+      }
+
+      /* ----- Códigos de tiempo WMO → texto e icono en español ----- */
+      const CODIGOS = {
+        0: ["Despejado", "☀️", "🌙"], 1: ["Mayormente despejado", "🌤️", "🌙"],
+        2: ["Parcialmente nublado", "⛅", "☁️"], 3: ["Nublado", "☁️", "☁️"],
+        45: ["Niebla", "🌫️", "🌫️"], 48: ["Niebla", "🌫️", "🌫️"],
+        51: ["Llovizna ligera", "🌦️", "🌦️"], 53: ["Llovizna", "🌦️", "🌦️"], 55: ["Llovizna", "🌦️", "🌦️"],
+        56: ["Llovizna helada", "🌧️", "🌧️"], 57: ["Llovizna helada", "🌧️", "🌧️"],
+        61: ["Lluvia ligera", "🌦️", "🌦️"], 63: ["Lluvia", "🌧️", "🌧️"], 65: ["Lluvia fuerte", "🌧️", "🌧️"],
+        66: ["Lluvia helada", "🌧️", "🌧️"], 67: ["Lluvia helada", "🌧️", "🌧️"],
+        71: ["Nieve ligera", "🌨️", "🌨️"], 73: ["Nieve", "🌨️", "🌨️"], 75: ["Nieve fuerte", "❄️", "❄️"],
+        77: ["Nieve granulada", "🌨️", "🌨️"],
+        80: ["Chubascos ligeros", "🌦️", "🌦️"], 81: ["Chubascos", "🌧️", "🌧️"], 82: ["Chubascos fuertes", "⛈️", "⛈️"],
+        85: ["Chubascos de nieve", "🌨️", "🌨️"], 86: ["Chubascos de nieve", "🌨️", "🌨️"],
+        95: ["Tormenta", "⛈️", "⛈️"], 96: ["Tormenta con granizo", "⛈️", "⛈️"], 99: ["Tormenta con granizo", "⛈️", "⛈️"]
+      };
+      function cond(codigo, esDia) {
+        const c = CODIGOS[codigo] || ["Sin datos", "🌡️", "🌡️"];
+        return { texto: c[0], icono: esDia ? c[1] : c[2] };
+      }
+      function rumbo(grados) {
+        const dirs = ["N", "NE", "E", "SE", "S", "SO", "O", "NO"];
+        return dirs[Math.round(((grados % 360) / 45)) % 8];
+      }
+      function horaCorta(iso, us) {
+        const h = parseInt(iso.slice(11, 13), 10);
+        if (!us) return String(h).padStart(2, "0") + ":00";
+        const ampm = h >= 12 ? "PM" : "AM";
+        const h12 = h % 12 === 0 ? 12 : h % 12;
+        return h12 + " " + ampm;
+      }
+      function nombreLugar(l) {
+        let s = l.name || "Tu ubicación";
+        if (l.admin1 && l.admin1 !== l.name) s += ", " + l.admin1;
+        else if (l.country && l.country !== l.name) s += ", " + l.country;
+        return s;
+      }
+
+      /* ----- Guardado local (solo en el navegador del visitante) ----- */
+      function guardar(l) { try { localStorage.setItem(LS, JSON.stringify(l)); } catch (e) { /* sin guardado */ } }
+      function guardado() {
+        try {
+          const l = JSON.parse(localStorage.getItem(LS));
+          return (l && isFinite(l.lat) && isFinite(l.lon)) ? l : null;
+        } catch (e) { return null; }
+      }
+
+      /* ----- Resolución de ubicación ----- */
+      function ubicacionGPS() {
+        return new Promise((res, rej) => {
+          if (!navigator.geolocation) return rej(new Error("sin geolocalización"));
+          navigator.geolocation.getCurrentPosition(res, rej, { timeout: 9000, maximumAge: 600000 });
+        });
+      }
+      async function nombreDe(lat, lon) {
+        try {
+          const d = await pedir("https://api.bigdatacloud.com/data/reverse-geocode-client?latitude=" + lat + "&longitude=" + lon + "&localityLanguage=es", 7000);
+          const n = d.city || d.locality || "";
+          if (n) return { name: n, admin1: d.principalSubdivision || "", country: d.countryName || "", country_code: (d.countryCode || "").toUpperCase() };
+        } catch (e) { /* prueba la siguiente */ }
+        try {
+          const d = await pedir("https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=" + lat + "&lon=" + lon + "&zoom=10&accept-language=es", 7000);
+          const a = d.address || {};
+          const n = a.city || a.town || a.village || a.suburb || a.county || "";
+          if (n) return { name: n, admin1: a.state || "", country: a.country || "", country_code: (a.country_code || "").toUpperCase() };
+        } catch (e) { /* sin nombre */ }
+        return { name: "Tu ubicación", admin1: "", country: "", country_code: "" };
+      }
+      async function ubicacionIP() {
+        try {
+          const d = await pedir("https://ipwho.is/", 7000);
+          if (d && d.success !== false && isFinite(d.latitude) && isFinite(d.longitude)) {
+            return { name: d.city || "Tu zona", admin1: d.region || "", country: d.country || "", country_code: (d.country_code || "").toUpperCase(), lat: +d.latitude, lon: +d.longitude, origen: "ip" };
+          }
+        } catch (e) { /* prueba la siguiente */ }
+        try {
+          const d = await pedir("https://ipapi.co/json/", 7000);
+          if (d && isFinite(d.latitude) && isFinite(d.longitude)) {
+            return { name: d.city || "Tu zona", admin1: d.region || "", country: d.country_name || "", country_code: (d.country_code || "").toUpperCase(), lat: +d.latitude, lon: +d.longitude, origen: "ip" };
+          }
+        } catch (e) { /* sin IP */ }
+        return null;
+      }
+      async function desdeGPS() {
+        const pos = await ubicacionGPS();
+        const n = await nombreDe(pos.coords.latitude, pos.coords.longitude);
+        const l = { name: n.name, admin1: n.admin1, country: n.country, country_code: n.country_code, lat: pos.coords.latitude, lon: pos.coords.longitude, origen: "gps" };
+        if (!l.country_code) {
+          // El geocodificador no dio el país: se toma solo el país de la conexión
+          // (para las unidades y las alertas), nunca sus coordenadas.
+          const ip = await ubicacionIP();
+          if (ip) { l.country_code = ip.country_code; if (!l.country) l.country = ip.country; }
+        }
+        return l;
+      }
+      async function resolverAutomatico() {
+        mensaje("📍 Buscando el clima de tu ubicación…");
+        let permiso = "";
+        try {
+          if (navigator.permissions) permiso = (await navigator.permissions.query({ name: "geolocation" })).state;
+        } catch (e) { /* sin API de permisos */ }
+        if (permiso !== "denied") {
+          try { const l = await desdeGPS(); guardar(l); return mostrar(l); } catch (e) { /* sigue con IP */ }
+        }
+        const ip = await ubicacionIP();
+        if (ip) { guardar(ip); return mostrar(ip); }
+        guardar(NUEVA_YORK); return mostrar(NUEVA_YORK);
+      }
+      async function forzarGPS() {
+        mensaje("📍 Pidiendo tu ubicación exacta… si el navegador te pregunta, toca «Permitir».");
+        try {
+          const l = await desdeGPS(); guardar(l); mostrar(l);
+        } catch (e) {
+          mensaje("😕 Tu navegador no compartió la ubicación (permiso denegado o sin señal). Te seguimos mostrando la ubicación aproximada — o busca tu ciudad en el buscador de arriba.");
+          if (!lugarActual) resolverAutomatico();
+        }
+      }
+
+      /* ----- Mensajes de estado ----- */
+      function mensaje(html) { $("#wx-msg").innerHTML = html; }
+      function mensajeLugar(l) {
+        const n = "<b>" + esc(nombreLugar(l)) + "</b>";
+        if (l.origen === "gps") mensaje("📍 Estás viendo el clima de " + n + " — tu ubicación.");
+        else if (l.origen === "ip") mensaje("📍 Estás viendo el clima de " + n + " — ubicación <b>aproximada</b> según tu conexión. Para la exacta, pulsa «Usar mi ubicación exacta».");
+        else if (l.origen === "busqueda") mensaje("📌 Estás viendo el clima de " + n + " — la ciudad que elegiste.");
+        else mensaje("📍 No pudimos detectar tu ubicación, así que te mostramos " + n + ". Busca tu ciudad arriba o activa la ubicación en tu navegador.");
+      }
+
+      /* ----- El pronóstico (Open-Meteo) ----- */
+      function mostrar(l) {
+        lugarActual = l;
+        mensajeLugar(l);
+        cargarClima(l);
+      }
+      function cargarClima(l) {
+        $("#wx-error").hidden = true;
+        $("#wx-contenido").hidden = true;
+        $("#wx-alertas").innerHTML = "";
+        $("#wx-cargando").hidden = false;
+        const us = l.country_code === "US";
+        const extra = us ? "&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch" : "";
+        const url = "https://api.open-meteo.com/v1/forecast?latitude=" + l.lat + "&longitude=" + l.lon
+          + "&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,weather_code,wind_speed_10m,wind_direction_10m,pressure_msl,precipitation"
+          + "&hourly=temperature_2m,weather_code,precipitation_probability,is_day"
+          + "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset"
+          + "&timezone=auto&forecast_days=8" + extra;
+        pedir(url, 12000).then(d => {
+          pintarActual(l, d, us);
+          pintarHoras(d, us);
+          pintarDias(d, us);
+          $("#wx-cargando").hidden = true;
+          $("#wx-contenido").hidden = false;
+          if (us) cargarAlertas(l);
+        }).catch(() => {
+          $("#wx-cargando").hidden = true;
+          $("#wx-error").hidden = false;
+        });
+      }
+      function pintarActual(l, d, us) {
+        const c = d.current;
+        const cc = cond(c.weather_code, c.is_day === 1);
+        const uT = us ? "°F" : "°C", uV = us ? "mph" : "km/h";
+        const presion = us ? (c.pressure_msl * 0.02953).toFixed(2) + " inHg" : Math.round(c.pressure_msl) + " hPa";
+        const hoy = d.daily;
+        const datos = [
+          ["Humedad", Math.round(c.relative_humidity_2m) + "%"],
+          ["Viento", Math.round(c.wind_speed_10m) + " " + uV + " " + rumbo(c.wind_direction_10m)],
+          ["Presión", presion],
+          ["Máx / Mín hoy", Math.round(hoy.temperature_2m_max[0]) + uT + " / " + Math.round(hoy.temperature_2m_min[0]) + uT],
+          ["Sale el sol", (hoy.sunrise[0] || "").slice(11, 16)],
+          ["Se pone el sol", (hoy.sunset[0] || "").slice(11, 16)]
+        ];
+        if (c.precipitation > 0) datos.splice(2, 0, ["Precipitación", c.precipitation + (us ? " in" : " mm")]);
+        $("#wx-actual").innerHTML =
+          '<p class="lugar">' + esc(nombreLugar(l)) + "</p>"
+          + '<p class="cuando">Actualizado: ' + esc((c.time || "").slice(11, 16)) + " · hora local del lugar</p>"
+          + '<div class="grande"><span class="icono" aria-hidden="true">' + cc.icono + '</span>'
+          + '<span class="temp">' + Math.round(c.temperature_2m) + uT + "</span>"
+          + '<div><p class="cond">' + esc(cc.texto) + '</p>'
+          + '<p class="sens">Sensación térmica: ' + Math.round(c.apparent_temperature) + uT + "</p></div></div>"
+          + '<div class="wx-datos">'
+          + datos.map(x => '<div class="dato"><span>' + esc(x[0]) + "</span><b>" + esc(x[1]) + "</b></div>").join("")
+          + "</div>";
+      }
+      function pintarHoras(d, us) {
+        const uT = us ? "°F" : "°C";
+        const H = d.hourly;
+        const suelo = (d.current.time || "").slice(0, 13) + ":00";
+        let idx = H.time.indexOf(suelo);
+        if (idx < 0) idx = 0;
+        let html = "";
+        for (let i = idx; i < Math.min(idx + 24, H.time.length); i++) {
+          const cc = cond(H.weather_code[i], H.is_day[i] === 1);
+          const prob = H.precipitation_probability ? H.precipitation_probability[i] : null;
+          html += '<div class="wx-hora"><div class="h">' + (i === idx ? "Ahora" : esc(horaCorta(H.time[i], us))) + "</div>"
+            + '<div class="i" aria-hidden="true">' + cc.icono + "</div>"
+            + '<div class="t">' + Math.round(H.temperature_2m[i]) + uT + "</div>"
+            + '<div class="p">' + (prob == null ? "" : "💧 " + prob + "%") + "</div></div>";
+        }
+        $("#wx-horas").innerHTML = html;
+      }
+      function pintarDias(d, us) {
+        const uT = us ? "°F" : "°C";
+        const D = d.daily;
+        const dias = Math.min(7, D.time.length);
+        let gmin = Infinity, gmax = -Infinity;
+        for (let i = 0; i < dias; i++) {
+          gmin = Math.min(gmin, D.temperature_2m_min[i]);
+          gmax = Math.max(gmax, D.temperature_2m_max[i]);
+        }
+        const span = (gmax - gmin) || 1;
+        let html = "";
+        for (let i = 0; i < dias; i++) {
+          const partes = D.time[i].split("-");
+          const fecha = new Date(+partes[0], +partes[1] - 1, +partes[2]);
+          let dia = fecha.toLocaleDateString("es", { weekday: "short" }).replace(".", "");
+          if (i === 0) dia = "Hoy";
+          const cc = cond(D.weather_code[i], true);
+          const prob = D.precipitation_probability_max ? D.precipitation_probability_max[i] : null;
+          const izq = ((D.temperature_2m_min[i] - gmin) / span) * 100;
+          const ancho = Math.max(6, ((D.temperature_2m_max[i] - D.temperature_2m_min[i]) / span) * 100);
+          html += '<div class="wx-dia"><span class="d">' + esc(dia) + '</span>'
+            + '<span class="i" aria-hidden="true">' + cc.icono + "</span>"
+            + '<span class="p">' + (prob == null ? "" : "💧 " + prob + "%") + "</span>"
+            + '<span class="rango"><i style="left:' + izq.toFixed(1) + "%;width:" + ancho.toFixed(1) + '%"></i></span>'
+            + '<span class="extremos"><span class="min">' + Math.round(D.temperature_2m_min[i]) + uT + '</span> <span class="max">' + Math.round(D.temperature_2m_max[i]) + uT + "</span></span></div>";
+        }
+        $("#wx-dias").innerHTML = html;
+      }
+
+      /* ----- Alertas oficiales de EE. UU. (NWS, api.weather.gov) ----- */
+      function cargarAlertas(l) {
+        pedir("https://api.weather.gov/alerts/active?point=" + (+l.lat).toFixed(4) + "," + (+l.lon).toFixed(4), 9000).then(d => {
+          const fs = d.features || [];
+          if (!fs.length) { $("#wx-alertas").innerHTML = ""; return; }
+          $("#wx-alertas").innerHTML = fs.map(f => {
+            const p = f.properties || {};
+            const sev = (p.severity || "").toLowerCase();
+            const clase = (sev === "extreme" || sev === "severe") ? "grave" : (sev === "moderate" ? "moderada" : "leve");
+            let hasta = "";
+            if (p.ends) { try { hasta = new Date(p.ends).toLocaleString("es", { weekday: "short", hour: "numeric", minute: "2-digit", day: "numeric", month: "short" }); } catch (e) { /* sin hora */ } }
+            return '<div class="alerta ' + clase + '" role="alert"><strong>⚠️ ' + esc(p.event || "Alerta oficial del tiempo") + "</strong>"
+              + (p.headline ? "<span>" + esc(p.headline) + "</span>" : "")
+              + (hasta ? "<small>Vigente hasta: " + esc(hasta) + "</small>" : "")
+              + "<small>Fuente oficial: National Weather Service (weather.gov)</small></div>";
+          }).join("");
+        }).catch(() => { /* si NWS no responde, la página sigue sin el aviso */ });
+      }
+
+      /* ----- Buscador de ciudades (Open-Meteo Geocoding) ----- */
+      $("#wx-form").addEventListener("submit", ev => {
+        ev.preventDefault();
+        const q = $("#wx-input").value.trim();
+        const box = $("#wx-resultados");
+        if (q.length < 2) { box.hidden = false; box.innerHTML = "<p class='nota' style='margin:0'>Escribe al menos 2 letras de la ciudad.</p>"; return; }
+        box.hidden = false;
+        box.innerHTML = "<p class='nota' style='margin:0'>Buscando «" + esc(q) + "»…</p>";
+        pedir("https://geocoding-api.open-meteo.com/v1/search?name=" + encodeURIComponent(q) + "&count=6&language=es&format=json", 9000).then(d => {
+          const rs = d.results || [];
+          if (!rs.length) { box.innerHTML = "<p class='nota' style='margin:0'>No encontramos esa ciudad. Prueba con otro nombre.</p>"; return; }
+          box.innerHTML = "";
+          rs.forEach(r => {
+            const b = document.createElement("button");
+            b.type = "button";
+            b.innerHTML = "<b>" + esc(r.name) + "</b><small>" + esc([r.admin1, r.country].filter(Boolean).join(", ")) + "</small>";
+            b.addEventListener("click", () => {
+              const l = { name: r.name, admin1: r.admin1 || "", country: r.country || "", country_code: (r.country_code || "").toUpperCase(), lat: r.latitude, lon: r.longitude, origen: "busqueda" };
+              guardar(l);
+              box.hidden = true;
+              mostrar(l);
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+            box.appendChild(b);
+          });
+        }).catch(() => {
+          box.innerHTML = "<p class='nota' style='margin:0'>La búsqueda falló. Revisa tu conexión e inténtalo otra vez.</p>";
+        });
+      });
+      $("#wx-btn-gps").addEventListener("click", forzarGPS);
+      $("#wx-btn-reintentar").addEventListener("click", () => { if (lugarActual) cargarClima(lugarActual); else resolverAutomatico(); });
+
+      /* ----- Arranque: la ciudad guardada manda; gps/ip se refrescan solos ----- */
+      const prev = guardado();
+      if (prev && prev.origen === "busqueda") mostrar(prev);
+      else resolverAutomatico();
+    </script>
+  </body>
+</html>
