@@ -1,6 +1,24 @@
 {
- "actualizado": 1797799311,
+ "actualizado": 1797800983,
  "items": [
+  {
+   "id": "cand-4934",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "That Iron Dome does NOT shoot at every rocket",
+   "texto": "That Iron Dome does NOT shoot at every rocket\n\nThe Iron Dome is Israel's short-range air defense system, in service since 2011, and it works like throwing one stone at another stone in the air. It has three parts: a giant radar, the EL/M-2084, that detects rockets tens of kilometers away as soon as they launch; a computer that calculates the trajectory of each rocket and predicts where it will land; and the Tamir interceptor, which only launches if the rocket threatens an area with people. If the rocket is going to land in an open field or in the sea, the system ignores it: each Tamir costs about 40,000 to 50,000 dollars, while a homemade rocket costs only a few hundred. Each launcher carries 20 Tamir interceptors, about 3 meters long and 90 kilos, with their own motor, fins and a small radar in the nose; they do not hit head-on, they explode near the rocket and destroy it in the air. The whole system rides on trailers and moves with the threat, and the full chain, detect, calculate, decide and fire, happens in seconds.\n\nDid you know the Iron Dome ignores rockets that fall in open fields? Follow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n#LearningWithBrecheandot #Brecheandot #IronDome #AirDefense #Radar #MilitaryTech #Missile #Tamir #LearnSomethingNew",
+   "foto": "media/cand-4934.jpg",
+   "video": "media/cand-4934.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/2085598052126231/",
+    "facebook_news": "https://www.facebook.com/reel/1639037854107360/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721494867834047757"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797800982
+  },
   {
    "id": "diario-5e074e354787",
    "tipo": "noticia",
