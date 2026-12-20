@@ -1,6 +1,21 @@
 {
- "actualizado": 1797800983,
+ "actualizado": 1797801519,
  "items": [
+  {
+   "id": "senal-219d72f73810",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "ny giants standings",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Inactives: Who's in, who's out for Giants vs. Browns",
+   "foto": "media/senal-219d72f73810.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.giants.com/news/inactives-who-s-in-who-s-out-for-giants-vs-browns",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797801519
+  },
   {
    "id": "cand-4934",
    "tipo": "noticia",
