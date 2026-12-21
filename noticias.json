@@ -1,6 +1,21 @@
 {
- "actualizado": 1797832090,
+ "actualizado": 1797833319,
  "items": [
+  {
+   "id": "senal-ac24cff05aa7",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nz vs aus",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Australia v New Zealand: second men’s Test, day five – live",
+   "foto": "media/senal-ac24cff05aa7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797833319
+  },
   {
    "id": "senal-cc9ccf961f1a",
    "tipo": "tendencia",
