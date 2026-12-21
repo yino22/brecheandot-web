@@ -1,6 +1,21 @@
 {
- "actualizado": 1797857448,
+ "actualizado": 1797860514,
  "items": [
+  {
+   "id": "diario-42bbffcac967",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Gobernadora de NY respalda a AOC en su campaña al Senado",
+   "texto": "La gobernadora de Nueva York, Kathy Hochul, ha respaldado oficialmente a la representante Alexandria Ocasio-Cortez para su campaña al Senado de EE. UU. Este apoyo muestra una alianza estratégica y explica qué significa esto para las próximas elecciones en Nueva York.",
+   "foto": "media/diario-42bbffcac967.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/politica/video/la-gobernadora-de-nueva-york-le-da-su-respaldo-a-aoc-en-su-campana-por-el-senado-tmvo13256549",
+   "seccion": "nueva-york",
+   "puntos": 45,
+   "fecha": 1797860514
+  },
   {
    "id": "diario-5b37e0881d4b",
    "tipo": "noticia",
