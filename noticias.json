@@ -1,6 +1,21 @@
 {
- "actualizado": 1797854848,
+ "actualizado": 1797857448,
  "items": [
+  {
+   "id": "diario-5b37e0881d4b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Enjambre de abejas interrumpe partido de fútbol profesional en Benín",
+   "texto": "Un enjambre de abejas obligó a los jugadores a tirarse al suelo en Benín; el juego se reanudó y terminó 2-2. Por qué las abejas interrumpen eventos deportivos suele explicarse por el ruido que altera colmenas cercanas.",
+   "foto": "media/diario-5b37e0881d4b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/virales/2026/12/21/enjambre-de-abejas-interrumpe-un-partido-en-benin-2192946/",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1797857448
+  },
   {
    "id": "cand-6005",
    "tipo": "noticia",
