@@ -1,6 +1,21 @@
 {
- "actualizado": 1797850568,
+ "actualizado": 1797851818,
  "items": [
+  {
+   "id": "diario-69d2098d8e68",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Wemby lidera victoria de Spurs y Tatum extiende racha de Celtics",
+   "texto": "Victor Wembanyama aseguro una victoria mas para los San Antonio Spurs mientras Jayson Tatum lidero a los Boston Celtics para extender su racha ganadora en la NBA. Te explicamos que significa esto para las aspiraciones de ambos equipos esta temporada.",
+   "foto": "media/diario-69d2098d8e68.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/baloncesto/20261221/wemby-afianza-spurs-tatum-prolonga-buena-racha-boston-nba_934501.html",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1797851818
+  },
   {
    "id": "diario-cb938c0593be",
    "tipo": "noticia",
