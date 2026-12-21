@@ -1,6 +1,21 @@
 {
- "actualizado": 1797843148,
+ "actualizado": 1797844534,
  "items": [
+  {
+   "id": "diario-b325437a032b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Lily Collins influyó en el final de la temporada 6 de Emily in Paris",
+   "texto": "Lily Collins compartió su aporte creativo para la temporada final de Emily in Paris en Netflix, que estrena el 24 de diciembre. Esto explica cómo la actriz moldeó el cierre de la serie y qué significa esto para el futuro de Emily Cooper.",
+   "foto": "media/diario-b325437a032b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438951/lily-collins-influenced-emily-in-paris-season-6-finale-ending?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "deportes",
+   "puntos": 65,
+   "fecha": 1797844534
+  },
   {
    "id": "senal-4ff20a4aec17",
    "tipo": "tendencia",
