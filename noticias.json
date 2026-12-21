@@ -1,6 +1,21 @@
 {
- "actualizado": 1797894483,
+ "actualizado": 1797895714,
  "items": [
+  {
+   "id": "senal-46c67780ccb3",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "knicks vs cavaliers",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~10000+ busquedas. Relacionado: Cavs score, live updates vs. Knicks, injury news, starters, highlights",
+   "foto": "media/senal-46c67780ccb3.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/nba/articles/cavs-score-live-updates-vs-230052877.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797895714
+  },
   {
    "id": "senal-1898abf30ef9",
    "tipo": "tendencia",
