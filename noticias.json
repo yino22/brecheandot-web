@@ -1,6 +1,21 @@
 {
- "actualizado": 1797827116,
+ "actualizado": 1797828426,
  "items": [
+  {
+   "id": "diario-1405964fb956",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Gobiernos de NY demandan a Trump por renombrar el lago Ontario",
+   "texto": "Autoridades locales del norte de Nueva York han iniciado acciones legales contra Donald Trump por la designación oficial del lago Ontario. Esta demanda explica por qué el cambio de nombre se está disputando en una corte federal.",
+   "foto": "media/diario-1405964fb956.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/noticias/eeuu/dos-gobiernos-del-norte-del-estado-de-nueva-york-demandan-a-trump-por-renombrar-el-lago-ontario-b3106106.html",
+   "seccion": "nueva-york",
+   "puntos": 42,
+   "fecha": 1797828426
+  },
   {
    "id": "diario-137e3d217093",
    "tipo": "noticia",
