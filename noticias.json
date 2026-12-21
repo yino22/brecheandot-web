@@ -1,6 +1,21 @@
 {
- "actualizado": 1797815032,
+ "actualizado": 1797817999,
  "items": [
+  {
+   "id": "diario-49bdeeb39d89",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Deuda comercial de PDVSA debería ir tras los bonistas, según economista",
+   "texto": "El economista Daniel Cadenas propone cinco niveles para renegociar los pasivos de Venezuela. Entiende qué significa esto para la deuda de PDVSA y los acreedores internacionales.",
+   "foto": "media/diario-49bdeeb39d89.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/venezuela/la-deuda-comercial-de-pdvsa-deberia-quedar-detras-de-los-bonistas-en-una-reestructuracion-economista/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1797817999
+  },
   {
    "id": "senal-74f864653d2f",
    "tipo": "tendencia",
