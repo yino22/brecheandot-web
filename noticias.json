@@ -1,6 +1,21 @@
 {
- "actualizado": 1797813801,
+ "actualizado": 1797815032,
  "items": [
+  {
+   "id": "senal-74f864653d2f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nfl standings rams",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~5000+ busquedas. Relacionado: Where are the Rams in the NFC Wild Card standings after Week 15?",
+   "foto": "media/senal-74f864653d2f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/nfl/articles/where-rams-nfc-wild-card-003117457.html",
+   "seccion": "deportes",
+   "puntos": null,
+   "fecha": 1797815032
+  },
   {
    "id": "senal-3f166c333764",
    "tipo": "tendencia",
