@@ -1,6 +1,21 @@
 {
- "actualizado": 1797882920,
+ "actualizado": 1797883918,
  "items": [
+  {
+   "id": "senal-2fabf7cf3a58",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "gj kinne",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Ole Miss Coach Hiring Could Bring Transfer QB, Too",
+   "foto": "media/senal-2fabf7cf3a58.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/college-football/articles/ole-miss-coach-hiring-could-192713467.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797883918
+  },
   {
    "id": "senal-3b67d0e64814",
    "tipo": "tendencia",
