@@ -1,6 +1,26 @@
 {
- "actualizado": 1797846910,
+ "actualizado": 1797847687,
  "items": [
+  {
+   "id": "cand-6001",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Auto choca contra banco de nieve junto a otro sedán",
+   "texto": "🚨 A winter driving mishap resulted in two cars sharing the exact same snowbank. A driver lost control on an icy road and slid directly into a snowbank where a blue sedan was already parked. The incident highlights the hazards of severe winter conditions and why slow driving on icy roads is critical to avoid crashes.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 No especificado — Dec 20, 2026\n\n🚨 Un percance invernal provocó que dos autos terminaran atrapados en el mismo banco de nieve. Un conductor perdió el control en una carretera helada y terminó dentro de un banco de nieve donde ya había un sedán azul atrapado. El incidente muestra los riesgos del clima invernal severo y qué significa esto para la seguridad al conducir sobre hielo.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#WinterDriving #Snowbank #RoadSafety #brecheandot",
+   "foto": "media/cand-6001.jpg",
+   "video": "",
+   "youtube": "Bh7w0LKi8N4",
+   "redes": {
+    "facebook": "https://www.facebook.com/watch/?v=1191918423253340",
+    "facebook_news": "https://www.facebook.com/reel/1658636888604086/",
+    "instagram": "https://www.instagram.com/reel/DhNOZYUBOT8/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721695838828809485",
+    "youtube": "https://www.youtube.com/shorts/Bh7w0LKi8N4"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1797847686
+  },
   {
    "id": "diario-3ae6787cc9da",
    "tipo": "noticia",
