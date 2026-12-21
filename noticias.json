@@ -1,6 +1,21 @@
 {
- "actualizado": 1797893251,
+ "actualizado": 1797894483,
  "items": [
+  {
+   "id": "senal-1898abf30ef9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "daniel radcliffe",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Daniel Radcliffe Shuts Down Harry Potter Return in ‘Cursed Child’: “I Don’t Want to Be Harry Again”",
+   "foto": "media/senal-1898abf30ef9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.hollywoodreporter.com/lifestyle/arts/daniel-radcliffe-return-harry-potter-cursed-child-1236781650/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797894483
+  },
   {
    "id": "senal-0c7fcc71013e",
    "tipo": "tendencia",
