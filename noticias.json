@@ -1,6 +1,21 @@
 {
- "actualizado": 1797848149,
+ "actualizado": 1797850568,
  "items": [
+  {
+   "id": "diario-cb938c0593be",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Inversiones en Argentina: Brokers ven oportunidad en bonos provinciales",
+   "texto": "Las firmas Facimex y Cohen Aliados priorizan bonos de Mendoza y Córdoba por sus fundamentos fiscales. Descubre por qué la deuda de Argentina es tendencia y qué significa esto para tu cartera.",
+   "foto": "media/diario-cb938c0593be.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/inversiones-en-argentina-brokers-locales-ven-atractivo-en-bonos-provinciales/",
+   "seccion": "economia",
+   "puntos": 15,
+   "fecha": 1797850568
+  },
   {
    "id": "diario-f3f095936d3b",
    "tipo": "noticia",
