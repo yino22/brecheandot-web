@@ -1,6 +1,21 @@
 {
- "actualizado": 1797841916,
+ "actualizado": 1797843148,
  "items": [
+  {
+   "id": "senal-4ff20a4aec17",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "trump immigration",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Nation's Net International Migration Hits Historic Low",
+   "foto": "media/senal-4ff20a4aec17.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797843148
+  },
   {
    "id": "senal-3af3f7967af8",
    "tipo": "tendencia",
