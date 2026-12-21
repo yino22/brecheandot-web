@@ -1,6 +1,21 @@
 {
- "actualizado": 1797885151,
+ "actualizado": 1797886384,
  "items": [
+  {
+   "id": "senal-17b9be41d9b1",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "kanye west",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Kanye West & Bianca Censori: Inside Lavish Vow Renewal Ceremony",
+   "foto": "media/senal-17b9be41d9b1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.tmz.com/2026/12/21/kanye-west-and-bianca-censori-inside-vow-renewal-ceremony/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797886384
+  },
   {
    "id": "senal-b719ff475b3b",
    "tipo": "tendencia",
