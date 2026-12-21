@@ -1,6 +1,21 @@
 {
- "actualizado": 1797887613,
+ "actualizado": 1797888846,
  "items": [
+  {
+   "id": "senal-2a013892f5a9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "porto fc",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Arsenal scouts impressed by Porto star’s performances vs Liverpool & Feyenoord",
+   "foto": "media/senal-2a013892f5a9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://dailycannon.com/2026/12/arsenal-scout-froholdt-porto-liverpool/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797888846
+  },
   {
    "id": "senal-c3f7b966487b",
    "tipo": "tendencia",
