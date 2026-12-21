@@ -1,6 +1,21 @@
 {
- "actualizado": 1797823271,
+ "actualizado": 1797823535,
  "items": [
+  {
+   "id": "diario-07f41552ac70",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Senador: Trump necesita permiso del Congreso para acción militar en Cuba",
+   "texto": "El senador Jack Reed advierte que cualquier intervención militar en Cuba requiere autorización del Congreso para evitar un desastre humanitario. Descubre por qué se debate una acción militar de EE. UU. en Cuba y qué significa esto para las relaciones internacionales.",
+   "foto": "media/diario-07f41552ac70.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/20/senador-democrata-dice-que-trump-necesita-permiso-del-congreso/3754990",
+   "seccion": "dominicana",
+   "puntos": 38,
+   "fecha": 1797823535
+  },
   {
    "id": "cand-6010",
    "tipo": "noticia",
