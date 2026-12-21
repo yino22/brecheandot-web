@@ -1,6 +1,21 @@
 {
- "actualizado": 1797812573,
+ "actualizado": 1797813801,
  "items": [
+  {
+   "id": "senal-3f166c333764",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "russo brothers",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: ‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+   "foto": "media/senal-3f166c333764.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797813801
+  },
   {
    "id": "senal-4bd65e592836",
    "tipo": "tendencia",
