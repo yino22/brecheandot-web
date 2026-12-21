@@ -1,6 +1,21 @@
 {
- "actualizado": 1797840689,
+ "actualizado": 1797841916,
  "items": [
+  {
+   "id": "senal-3af3f7967af8",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "christian bale",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: 6 Elite Thriller Movies That Defined the 2000s",
+   "foto": "media/senal-3af3f7967af8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/thriller-movies-defined-2000s/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797841916
+  },
   {
    "id": "senal-cadba9918c39",
    "tipo": "tendencia",
