@@ -1,6 +1,21 @@
 {
- "actualizado": 1797890077,
+ "actualizado": 1797892018,
  "items": [
+  {
+   "id": "senal-536a813477b4",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nascar",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: NASCAR fans are angry because a driver threw on a checkered bikini and did her best Danica Patrick? Come on.",
+   "foto": "media/senal-536a813477b4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/outkick-sports/nascar-fans-angry-driver-threw-checkered-bikini-danica-patrick",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797892018
+  },
   {
    "id": "senal-1b7ddab8f102",
    "tipo": "tendencia",
