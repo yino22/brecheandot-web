@@ -1,6 +1,21 @@
 {
- "actualizado": 1797819893,
+ "actualizado": 1797821777,
  "items": [
+  {
+   "id": "diario-34a3391dbfc1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Ejecutivo de Goldman Sachs anticipa alza de acciones y caída del petróleo en 2027",
+   "texto": "Ashok Varadhan de Goldman Sachs prevé un dólar fuerte y el crudo volviendo a niveles previos al conflicto. Entiende por qué bajaría el petróleo y qué significa esto para la economía global y tus inversiones.",
+   "foto": "media/diario-34a3391dbfc1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1797821777
+  },
   {
    "id": "diario-023dcb342fc8",
    "tipo": "noticia",
