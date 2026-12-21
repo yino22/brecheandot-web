@@ -1,6 +1,25 @@
 {
- "actualizado": 1797862701,
+ "actualizado": 1797869354,
  "items": [
+  {
+   "id": "cand-4929",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Si tu coche cae al agua, tienes un minuto",
+   "texto": "Si tu coche cae al agua, tienes un minuto\n\nSi tu coche cae a un río o a un lago, tienes alrededor de un minuto para salir. En pruebas de la Universidad de Manitoba, el agua llegó a la parte baja de las ventanas laterales en solo 15 a 63 segundos. Esperar a que el coche se llene para igualar la presión es un mito peligroso. El orden correcto es: cinturón fuera, ventana lateral abajo, niños primero (del mayor al menor) y todos fuera por la ventana. No pelees con la puerta, porque la presión del agua la mantiene cerrada, y no llames a emergencias antes de salir. Si la ventana no baja, rompe una ventana lateral templada con una herramienta de escape: el parabrisas es laminado y no se rompe así, y según pruebas de la AAA ninguna herramienta logró romper el cristal laminado. Revisa la etiqueta de tus ventanas y guarda la herramienta al alcance de tu mano. Ya en la orilla, llama al 911 o al número de emergencias de tu país.\n\n¿Sabías que hay que salir por la ventana y no esperar a que el coche se llene? Sigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#AprendiendoConBrecheandot #Brecheandot #SeguridadVial #CocheEnElAgua #Emergencia #ConsejosDeManejo #Seguridad #AprendeAlgoNuevo",
+   "foto": "media/cand-4929.jpg",
+   "video": "",
+   "youtube": "2DidjuqytgA",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1193745766799848/",
+    "facebook_news": "https://www.facebook.com/reel/4634807099999443/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721788655878016269",
+    "youtube": "https://www.youtube.com/shorts/2DidjuqytgA"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797869353
+  },
   {
    "id": "cand-6004",
    "tipo": "noticia",
