@@ -1,6 +1,22 @@
 {
- "actualizado": 1797881819,
+ "actualizado": 1797881825,
  "items": [
+  {
+   "id": "cand-6015",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "EE. UU. se prepara para una tormenta que amenaza los viajes de Navidad",
+   "texto": "🚨 Your holiday travel plans could be at risk as a massive storm approaches. A severe winter storm is moving across the United States, potentially causing widespread flight cancellations and dangerous road conditions. Learn how it affects your holiday schedule and why this weather pattern is hitting during peak travel season.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 21, 2026\n\n🚨 Tus planes de viaje para Navidad podrían estar en riesgo por una gran tormenta. Una severa tormenta invernal avanza por Estados Unidos, amenazando con cancelaciones masivas de vuelos y condiciones peligrosas en carretera. Descubre qué significa esto para tu itinerario y cómo te afecta el clima extremo en los aeropuertos.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#WinterStorm #ChristmasTravel #USWeather #FlightDelays #brecheandot",
+   "foto": "media/cand-6015.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "instagram": "https://www.instagram.com/p/DhOPjnejHLT/"
+   },
+   "seccion": "clima",
+   "puntos": 78,
+   "fecha": 1797881670
+  },
   {
    "id": "cand-6016",
    "tipo": "noticia",
@@ -31,23 +47,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797881685
-  },
-  {
-   "id": "cand-6015",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "EE. UU. se prepara para una tormenta que amenaza los viajes de Navidad",
-   "texto": "🚨 Your holiday travel plans could be at risk as a massive storm approaches. A severe winter storm is moving across the United States, potentially causing widespread flight cancellations and dangerous road conditions. Learn how it affects your holiday schedule and why this weather pattern is hitting during peak travel season.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 21, 2026\n\n🚨 Tus planes de viaje para Navidad podrían estar en riesgo por una gran tormenta. Una severa tormenta invernal avanza por Estados Unidos, amenazando con cancelaciones masivas de vuelos y condiciones peligrosas en carretera. Descubre qué significa esto para tu itinerario y cómo te afecta el clima extremo en los aeropuertos.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#WinterStorm #ChristmasTravel #USWeather #FlightDelays #brecheandot",
-   "foto": "media/cand-6015.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/935239359665460_122153155053142846",
-    "facebook_news": "https://www.facebook.com/1538690892652132_122112914025569228"
-   },
-   "seccion": "clima",
-   "puntos": 78,
-   "fecha": 1797881670
   },
   {
    "id": "cand-6006",
