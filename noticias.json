@@ -1,6 +1,21 @@
 {
- "actualizado": 1797887349,
+ "actualizado": 1797887613,
  "items": [
+  {
+   "id": "senal-c3f7b966487b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "edoardo mapelli mozzi",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Princess Beatrice’s Husband Leaves Sweet Comment on Kate Middleton and Prince William’s Christmas Card",
+   "foto": "media/senal-c3f7b966487b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://people.com/princess-beatrice-husband-leaves-sweet-comment-kate-middleton-prince-william-christmas-card-12403205",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797887613
+  },
   {
    "id": "cand-4928",
    "tipo": "noticia",
