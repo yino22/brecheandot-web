@@ -1,6 +1,21 @@
 {
- "actualizado": 1797834548,
+ "actualizado": 1797835775,
  "items": [
+  {
+   "id": "senal-b4f9995feb64",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "doomsday explained",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~1000+ busquedas. Relacionado: Theater Re-Creates Avengers Doomsday Post-Credits Amid Disney Backlash",
+   "foto": "media/senal-b4f9995feb64.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797835775
+  },
   {
    "id": "senal-e4d9fb3de3ed",
    "tipo": "tendencia",
