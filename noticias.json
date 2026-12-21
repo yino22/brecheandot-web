@@ -1,6 +1,21 @@
 {
- "actualizado": 1797851818,
+ "actualizado": 1797853124,
  "items": [
+  {
+   "id": "diario-9c91bd5889d8",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Solsticio de invierno: llega el día más corto y la noche más larga del año",
+   "texto": "El Instituto Dominicano de Meteorología (Indomet) anunció el inicio del solsticio de invierno, que marca el período con menos luz solar del año. Te contamos qué significa esto para las horas de sol y las temperaturas de la temporada.",
+   "foto": "media/diario-9c91bd5889d8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/pais/clima/2026/12/21/solsticio-de-invierno-este-lunes-sera-el-dia-mas-corto-del-ano-2192927/",
+   "seccion": "dominicana",
+   "puntos": 32,
+   "fecha": 1797853124
+  },
   {
    "id": "diario-69d2098d8e68",
    "tipo": "noticia",
