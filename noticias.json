@@ -1,6 +1,21 @@
 {
- "actualizado": 1797835775,
+ "actualizado": 1797837003,
  "items": [
+  {
+   "id": "senal-5c8677fada96",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "mcu movies in order",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: All 39 Marvel Cinematic Universe Movies, Ranked",
+   "foto": "media/senal-5c8677fada96.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.esquire.com/entertainment/movies/a74709681/marvel-cinematic-universe-movies-ranked/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797837003
+  },
   {
    "id": "senal-b4f9995feb64",
    "tipo": "tendencia",
