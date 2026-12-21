@@ -1,6 +1,21 @@
 {
- "actualizado": 1797810116,
+ "actualizado": 1797811346,
  "items": [
+  {
+   "id": "senal-74a8294da885",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "courtland sutton",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Broncos WR Courtland Sutton has been listed as a potential surprise cut/trade candidate this offseason",
+   "foto": "media/senal-74a8294da885.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.milehighreport.com/denver-broncos-news/196164/broncos-courtland-sutton-cut-trade-rumor-news",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797811346
+  },
   {
    "id": "senal-ef468ee41e13",
    "tipo": "tendencia",
