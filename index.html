@@ -522,6 +522,8 @@
       function pintarTodo(datos) {
         window.__datosBRECHE = datos;
         const items = (datos.items || []).slice().sort((a, b) => (b.fecha || 0) - (a.fecha || 0));
+              // Las señales en caliente llegan con origen "senal": se tratan como tendencia en toda la página
+        items.forEach(e => { if (e.origen === "senal") e.origen = "tendencia"; });
         // Los videos SOLO salen en su sección: fuera de portada, ticker, tendencias y Últimas
         const noticias = items.filter(e => !e.video && !e.youtube);
         // Fecha de hoy y última actualización
