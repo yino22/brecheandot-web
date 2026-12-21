@@ -1,6 +1,21 @@
 {
- "actualizado": 1797853124,
+ "actualizado": 1797854450,
  "items": [
+  {
+   "id": "diario-28855d93334c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Sube a 19 la cifra de muertos en Ecuador por lluvias de El Niño",
+   "texto": "Las inundaciones y deslaves provocados por el fenómeno de El Niño han causado víctimas mortales y daños materiales en varias provincias. Descubre por qué El Niño afecta así a la región.",
+   "foto": "media/diario-28855d93334c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Acento",
+   "url_fuente": "https://acento.com.do/rfi/aumenta-a-19-el-numero-de-muertos-en-el-oeste-de-ecuador-por-las-lluvias-asociadas-a-el-nino-9811509.html",
+   "seccion": "clima",
+   "puntos": 65,
+   "fecha": 1797854450
+  },
   {
    "id": "diario-9c91bd5889d8",
    "tipo": "noticia",
