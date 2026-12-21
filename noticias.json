@@ -1,6 +1,21 @@
 {
- "actualizado": 1797883918,
+ "actualizado": 1797885151,
  "items": [
+  {
+   "id": "senal-b719ff475b3b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "country music",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~1000+ busquedas. Relacionado: Country music and deer hunting collide as singer HARDY lands a monster buck this season",
+   "foto": "media/senal-b719ff475b3b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797885151
+  },
   {
    "id": "senal-2fabf7cf3a58",
    "tipo": "tendencia",
