@@ -1,6 +1,21 @@
 {
- "actualizado": 1797837003,
+ "actualizado": 1797838231,
  "items": [
+  {
+   "id": "senal-680da675fbe2",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "is thor really dead in doomsday",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Who dies in 'Avengers: Doomsday'? All the major character deaths explained.",
+   "foto": "media/senal-680da675fbe2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/movies/article/who-dies-in-avengers-doomsday-all-the-major-character-deaths-explained-083559403.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797838231
+  },
   {
    "id": "senal-5c8677fada96",
    "tipo": "tendencia",
