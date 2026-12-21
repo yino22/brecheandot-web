@@ -1,6 +1,21 @@
 {
- "actualizado": 1797828426,
+ "actualizado": 1797829631,
  "items": [
+  {
+   "id": "senal-5a639750289f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "meg ryan",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Meg Ryan Haircuts That Just Didn't Work For The Icon",
+   "foto": "media/senal-5a639750289f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.glam.com/2334275/meg-ryan-haircuts-didnt-work-for-icon/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797829631
+  },
   {
    "id": "diario-1405964fb956",
    "tipo": "noticia",
