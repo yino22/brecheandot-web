@@ -1,6 +1,21 @@
 {
- "actualizado": 1797829631,
+ "actualizado": 1797830860,
  "items": [
+  {
+   "id": "senal-417185fb6bc8",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "pge power outage",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Power outage affects several PG&E customers in San Francisco",
+   "foto": "media/senal-417185fb6bc8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.nbcbayarea.com/news/local/power-outage-san-francisco-pge/4193824/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797830860
+  },
   {
    "id": "senal-5a639750289f",
    "tipo": "tendencia",
