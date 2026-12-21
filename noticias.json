@@ -1,6 +1,21 @@
 {
- "actualizado": 1797823535,
+ "actualizado": 1797825358,
  "items": [
+  {
+   "id": "diario-325e162bfc82",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Al menos 12 muertos por fuertes lluvias y deslaves en Ecuador",
+   "texto": "Equipos de emergencia buscan sobrevivientes tras las intensas lluvias que causaron inundaciones en varias provincias. Entiende por qué estos deslaves en Ecuador son cada vez más frecuentes en temporada de lluvias.",
+   "foto": "media/diario-325e162bfc82.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/internacional/video/las-lluvias-torrenciales-provocan-inundaciones-y-deslaves-que-dejan-al-menos-12-muertos-en-ecuador-tmvo13256447",
+   "seccion": "clima",
+   "puntos": 82,
+   "fecha": 1797825358
+  },
   {
    "id": "diario-07f41552ac70",
    "tipo": "noticia",
