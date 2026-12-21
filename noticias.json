@@ -1,6 +1,21 @@
 {
- "actualizado": 1797881670,
+ "actualizado": 1797881685,
  "items": [
+  {
+   "id": "senal-2f3e993b1abd",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "toddler",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: William Tyrrell: Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+   "foto": "media/senal-2f3e993b1abd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/news/articles/cmd99d7pvz74o",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797881685
+  },
   {
    "id": "cand-6015",
    "tipo": "noticia",
