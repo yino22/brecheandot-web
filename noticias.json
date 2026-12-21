@@ -1,6 +1,21 @@
 {
- "actualizado": 1797817999,
+ "actualizado": 1797819893,
  "items": [
+  {
+   "id": "diario-023dcb342fc8",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Despiden a médico de NY por dar fármacos a embarazadas sin permiso",
+   "texto": "Autoridades de Nueva York despidieron a un médico tras descubrirse que administró fármacos no autorizados a mujeres embarazadas. Qué significa esto para la seguridad del paciente y los derechos de las embarazadas.",
+   "foto": "media/diario-023dcb342fc8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/medico-nueva-york-despedido-administrar-farmacos-pacientes-embarazadas-rcna615677",
+   "seccion": "nueva-york",
+   "puntos": 65,
+   "fecha": 1797819893
+  },
   {
    "id": "diario-49bdeeb39d89",
    "tipo": "noticia",
