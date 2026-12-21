@@ -1,6 +1,21 @@
 {
- "actualizado": 1797838231,
+ "actualizado": 1797839460,
  "items": [
+  {
+   "id": "senal-a92a02a4b1f1",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "galactus",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Marvel Just Gave Galactus' Boss His Own Silver Surfer",
+   "foto": "media/senal-a92a02a4b1f1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797839460
+  },
   {
    "id": "senal-680da675fbe2",
    "tipo": "tendencia",
