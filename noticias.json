@@ -1,6 +1,21 @@
 {
- "actualizado": 1797927565,
+ "actualizado": 1797928792,
  "items": [
+  {
+   "id": "senal-32170b507b95",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "paul atreides",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Review: With Dune Part III , we have a sci-fi trilogy for the ages",
+   "foto": "media/senal-32170b507b95.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797928792
+  },
   {
    "id": "senal-e96c0d916335",
    "tipo": "tendencia",
