@@ -1,6 +1,21 @@
 {
- "actualizado": 1797921402,
+ "actualizado": 1797922633,
  "items": [
+  {
+   "id": "senal-d7fd7128af74",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "elijah wood",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~1000+ busquedas. Relacionado: Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
+   "foto": "media/senal-d7fd7128af74.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797922633
+  },
   {
    "id": "senal-b5c2dfdc7bcc",
    "tipo": "tendencia",
