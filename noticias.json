@@ -1,6 +1,21 @@
 {
- "actualizado": 1797975888,
+ "actualizado": 1797976045,
  "items": [
+  {
+   "id": "diario-ebb860efd8e4",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Fondo de Asistencia Laboral: plazos y asignacion de oficio de la CNV",
+   "texto": "Cómo funciona el fondo de asistencia laboral en ARCA cuando las empresas no informan su ID FAL, y cómo la CNV realiza una asignación de oficio. Esto explica qué significa esto para los empleadores y los plazos de cumplimiento.",
+   "foto": "media/diario-ebb860efd8e4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/fondo-de-asistencia-laboral-hasta-cuando-tienen-plazo-las-empresas-para-elegir-su-fal-y-cuantas-ya-lo-hicieron/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1797976045
+  },
   {
    "id": "cand-6094",
    "tipo": "noticia",
@@ -11,7 +26,8 @@
    "video": "media/cand-6094.mp4",
    "youtube": "",
    "redes": {
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722247409987833101"
+    "facebook": "https://www.facebook.com/reel/1158934727138041/",
+    "facebook_news": "https://www.facebook.com/reel/4461873330693101/"
    },
    "seccion": "general",
    "puntos": null,
@@ -1853,25 +1869,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797810116
-  },
-  {
-   "id": "cand-6000",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Helicóptero vuelca en el mar tras perder potencia e intentar despegar",
-   "texto": "🚨 A dramatic emergency ditching took a disastrous turn in rough waters. A helicopter was forced to ditch into rough seas following a sudden loss of engine power. Instead of initiating an immediate evacuation, the pilot attempted to power the aircraft back out of the water, which caused it to violently flip over into the sea. Experts review why emergency ditching protocols require crews to shut down systems and evacuate immediately to prevent dynamic rollover caused by sea swells.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 En el mar (ubicación no especificada) — Dec 20, 2026\n\n🚨 Un amerizaje de emergencia dio un giro peligroso en medio del oleaje. Un helicóptero realizó un amerizaje forzoso en aguas agitadas tras perder repentinamente la potencia del motor. En lugar de iniciar la evacuación inmediata, el piloto intentó acelerar para sacar la aeronave del agua, lo que provocó que volcara violentamente sobre las olas. Especialistas en seguridad aérea analizan por qué los protocolos de emergencia exigen cortar motores y evacuar sin demora para evitar el vuelco dinámico por el oleaje.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#AviationSafety #HelicopterCrash #AviationNews #brecheandot",
-   "foto": "media/cand-6000.jpg",
-   "video": "media/cand-6000.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/3093627720984412/",
-    "facebook_news": "https://www.facebook.com/reel/1898196594527034/",
-    "instagram": "https://www.instagram.com/reel/DhMGTXTM7jD/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721533261473664269"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797809905
   }
  ]
 }
