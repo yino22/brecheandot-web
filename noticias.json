@@ -1,6 +1,21 @@
 {
- "actualizado": 1797966924,
+ "actualizado": 1797968157,
  "items": [
+  {
+   "id": "diario-0b2d56efb366",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Mamdani presume resultados de su primer año en Nueva York",
+   "texto": "La administración de Nueva York reportó avances en transporte, limpieza y espacios públicos durante 2026, explicando cómo funciona la gestión urbana.",
+   "foto": "media/diario-0b2d56efb366.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/22/mamdani-presume-resultados-de-su-primer-ano-baches-basura-y-parques-renovados-en-nueva-york/",
+   "seccion": "nueva-york",
+   "puntos": 25,
+   "fecha": 1797968157
+  },
   {
    "id": "diario-712f8194cc00",
    "tipo": "noticia",
@@ -1860,21 +1875,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797803975
-  },
-  {
-   "id": "senal-0cf0113ea342",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "panthers nfl standings",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~10000+ busquedas. Relacionado: Week 15 Inactives vs. Cincinnati: Darren Waller out again this week",
-   "foto": "media/senal-0cf0113ea342.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week",
-   "seccion": "deportes",
-   "puntos": null,
-   "fecha": 1797802748
   }
  ]
 }
