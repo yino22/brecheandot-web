@@ -1,6 +1,21 @@
 {
- "actualizado": 1797917719,
+ "actualizado": 1797918946,
  "items": [
+  {
+   "id": "senal-a356b12ddc38",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "jake laravia",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Jake LaRavia stepped up again in the clutch for Lakers against Nuggets",
+   "foto": "media/senal-a356b12ddc38.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.silverscreenandroll.com/lakers-news/130441/lakers-jake-laravia-nuggets-recap-highlights-stats-jj-redick-walker-kessler",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797918946
+  },
   {
    "id": "senal-6aa122e9314e",
    "tipo": "tendencia",
