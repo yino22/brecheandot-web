@@ -1,6 +1,22 @@
 {
- "actualizado": 1797979767,
+ "actualizado": 1797980825,
  "items": [
+  {
+   "id": "cand-6095",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Desinfectan a pasajeros de un avión en Indonesia para prevenir ingreso de virus",
+   "texto": "🚨 Strict disinfection measures are implemented for travelers arriving in Indonesia. Footage captured passengers at an airport in Indonesia being thoroughly disinfected immediately after disembarking from their plane. This protocol aims to prevent the entry of viruses into the country amid growing health security concerns. How this disinfection process works involves targeted spraying procedures applied to arriving travelers.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Indonesia — Dec 22, 2026\n\n🚨 Implementan estrictas medidas de desinfección a viajeros que llegan a Indonesia. Imágenes captaron el momento en que pasajeros en un aeropuerto de Indonesia fueron desinfectados inmediatamente después de bajar de su avión. Este protocolo tiene como objetivo prevenir la entrada de virus al país en medio de crecientes controles de seguridad sanitaria. Cómo funciona este proceso de desinfección incluye procedimientos de aspersión aplicados a los viajeros a su llegada.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Indonesia #HealthSecurity #brecheandot",
+   "foto": "media/cand-6095.jpg",
+   "video": "",
+   "youtube": "8rXMzdtTzQQ",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/8rXMzdtTzQQ"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797980825
+  },
   {
    "id": "diario-7c907a8a1bc9",
    "tipo": "noticia",
@@ -1855,21 +1871,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1797817999
-  },
-  {
-   "id": "senal-74f864653d2f",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nfl standings rams",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~5000+ busquedas. Relacionado: Where are the Rams in the NFC Wild Card standings after Week 15?",
-   "foto": "media/senal-74f864653d2f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nfl/articles/where-rams-nfc-wild-card-003117457.html",
-   "seccion": "deportes",
-   "puntos": null,
-   "fecha": 1797815032
   }
  ]
 }
