@@ -1,6 +1,21 @@
 {
- "actualizado": 1797909641,
+ "actualizado": 1797910970,
  "items": [
+  {
+   "id": "diario-d5f6f0c0c567",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere Richard Portnow, actor de Los Soprano, a los 79 años",
+   "texto": "Richard Portnow, conocido por su papel en The Soprano, falleció a los 79 años, según confirmó su familia a E! News.",
+   "foto": "media/diario-d5f6f0c0c567.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439004/the-sopranos-actor-richard-portnow-dead-at-79?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1797910970
+  },
   {
    "id": "diario-96ade24bb75b",
    "tipo": "noticia",
