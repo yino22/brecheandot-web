@@ -1,22 +1,20 @@
 {
- "actualizado": 1797955959,
+ "actualizado": 1797956006,
  "items": [
   {
-   "id": "cand-6092",
+   "id": "diario-0892a14acffc",
    "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Rusia y Ucrania intensifican ataques a puentes",
-   "texto": "🚨 Bridges targeted in heavy strikes ahead of Christmas. Russia and Ukraine escalated bridge attacks near the front lines. Why this happens as both sides position themselves ahead of the first Christmas ceasefire.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Ukraine — Dec 22, 2026\n\n🚨 Puentes atacados en intensos bombardeos antes de Navidad. Rusia y Ucrania intensificaron los ataques a puentes cerca de las líneas del frente. Por qué ocurre esto mientras ambas partes se posicionan ante un alto el fuego navideño.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ukraine #Russia #brecheandot",
-   "foto": "media/cand-6092.jpg",
+   "origen": "diario",
+   "titular": "El actor Dacre Montgomery de Stranger Things se casa con Liv Pollock",
+   "texto": "El actor Dacre Montgomery, conocido por interpretar a Billy Hargrove en Stranger Things, se casó con su pareja Liv Pollock en Australia. Descubre qué significa esto para los seguidores del actor y su trayectoria.",
+   "foto": "media/diario-0892a14acffc.jpg",
    "video": "",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/935239359665460_122153278095142846",
-    "facebook_news": "https://www.facebook.com/1538690892652132_122113260297569228"
-   },
-   "seccion": "general",
-   "puntos": 75,
-   "fecha": 1797955959
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439011/stranger-things-dacre-montgomery-marries-liv-pollock-in-australia-wedding?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 38,
+   "fecha": 1797956005
   },
   {
    "id": "diario-f784e9f54e9e",
