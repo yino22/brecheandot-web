@@ -1,6 +1,22 @@
 {
- "actualizado": 1797944780,
+ "actualizado": 1797944784,
  "items": [
+  {
+   "id": "cand-6013",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Pasajero disruptivo sacado de avion en Phoenix tras negarse a colgar llamada",
+   "texto": "🚨 Refusing to end a phone call gets a passenger booted from a flight in Phoenix. A disruptive passenger was removed from an airplane in Phoenix after reportedly refusing to end a phone call. During the incident, the individual occupied an empty seat while being escorted out, arguing with Phoenix police officers as they ordered him off the aircraft. Why passenger compliance rules are enforced highlights how airline security protocols operate.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Phoenix, Estados Unidos — Dec 20, 2026\n\n🚨 Negarse a terminar una llamada hace que expulsen a un pasajero de un vuelo en Phoenix. Un pasajero disruptivo fue sacado de un avion en Phoenix tras negarse presuntamente a terminar una llamada telefonica. Durante el incidente, ocupo un asiento vacio mientras era escoltado fuera, discutiendo con agentes de la policia de Phoenix cuando le ordenaron bajar del aparato. Por que se aplican las reglas de cumplimiento de los pasajeros explica como operan los protocolos de seguridad aerea.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Phoenix #AviationNews #brecheandot",
+   "foto": "media/cand-6013.jpg",
+   "video": "",
+   "youtube": "0PefXr0HGDk",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/0PefXr0HGDk"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797944783
+  },
   {
    "id": "senal-8c6c0484030b",
    "tipo": "tendencia",
@@ -1868,25 +1884,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797785222
-  },
-  {
-   "id": "cand-5992",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Residentes expulsan a agentes de ICE de un AutoZone en El Paso",
-   "texto": "🚨 Residents in El Paso refused to back down when masked agents entered a local store. Community members documented the encounter and successfully chased masked ICE agents out of an AutoZone empty-handed. This incident in El Paso, Texas, highlights why community documentation matters during immigration enforcement actions. Understanding how ICE operations work in public spaces is crucial for local residents.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 El Paso, Texas, Estados Unidos — Dec 20, 2026\n\n🚨 Residentes en El Paso se negaron a retroceder cuando agentes enmascarados entraron a una tienda. Miembros de la comunidad documentaron el encuentro y lograron expulsar a agentes de ICE enmascarados de un AutoZone sin realizar detenciones. Este incidente en El Paso, Texas, muestra por qué la documentación comunitaria es clave durante operativos de inmigración. Es importante saber cómo funcionan los operativos de ICE en espacios públicos y qué significa esto para los derechos civiles.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#ElPaso #ICE #CivilRights #brecheandot",
-   "foto": "media/cand-5992.jpg",
-   "video": "media/cand-5992.mp4",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1653913795929329/",
-    "facebook_news": "https://www.facebook.com/reel/1497714712510510/",
-    "instagram": "https://www.instagram.com/reel/DhLUEuqhHiI/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721420350117956878",
-    "youtube": "https://www.youtube.com/shorts/ayfRN-jOlEw"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797783579
   }
  ]
 }
