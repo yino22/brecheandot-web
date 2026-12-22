@@ -1,6 +1,21 @@
 {
- "actualizado": 1797966608,
+ "actualizado": 1797966924,
  "items": [
+  {
+   "id": "diario-712f8194cc00",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Hallan sin vida al influencer brasileño Matheus Mendes en hotel",
+   "texto": "El influencer brasileño Matheus Mendes fue hallado sin vida en una habitación de hotel, y las autoridades locales iniciaron una investigación formal para esclarecer los hechos.",
+   "foto": "media/diario-712f8194cc00.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/entretenimiento/redes-sociales/20261222/hallan-vida-influencer-brasileno-matheus-mendes-hotel-policia-investiga-caso_934664.html",
+   "seccion": "deportes",
+   "puntos": 75,
+   "fecha": 1797966924
+  },
   {
    "id": "cand-6091",
    "tipo": "noticia",
@@ -1860,24 +1875,6 @@
    "seccion": "deportes",
    "puntos": null,
    "fecha": 1797802748
-  },
-  {
-   "id": "cand-5996",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "China: Llega ayuda masiva a Gansu tras un terremoto de magnitud 5,8",
-   "texto": "🚨 Emergency relief is reaching victims in China despite severe winter weather and blocked roads. Following a 5.8 magnitude earthquake in Huining, Gansu, relief supplies are arriving rapidly to support affected residents. Emergency teams are navigating heavy snow, sub-zero temperatures, and damaged roads to deliver vital aid. Here is how emergency response operations work in extreme weather conditions.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Huining, Gansu, China — Dec 20, 2026\n\n🚨 La ayuda de emergencia llega a las víctimas en China pese al frío extremo y los caminos bloqueados. Tras un terremoto de magnitud 5,8 en Huining, Gansu, la ayuda humanitaria comenzó a llegar rápidamente a la zona afectada. Los equipos de rescate enfrentan nieve, temperaturas bajo cero y caminos bloqueados para distribuir los suministros necesarios. Así es cómo funciona la respuesta de emergencia en condiciones climáticas extremas.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Gansu #ChinaEarthquake #brecheandot",
-   "foto": "media/cand-5996.jpg",
-   "video": "media/cand-5996.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1248359607742369/",
-    "facebook_news": "https://www.facebook.com/reel/1910997436560369/",
-    "instagram": "https://www.instagram.com/reel/DhL4fGmzhYB/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797802648
   }
  ]
 }
