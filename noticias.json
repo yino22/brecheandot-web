@@ -1,6 +1,21 @@
 {
- "actualizado": 1797928792,
+ "actualizado": 1797930023,
  "items": [
+  {
+   "id": "senal-23f32ca04d90",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "selena gomez",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: ‘Not Alone’ Trailer: Timothée Chalamet & Selena Gomez Lead Animated Caper",
+   "foto": "media/senal-23f32ca04d90.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://deadline.com/2026/12/not-alone-trailer-timothee-chalamet-selena-gomez-1237255794/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797930023
+  },
   {
    "id": "senal-32170b507b95",
    "tipo": "tendencia",
