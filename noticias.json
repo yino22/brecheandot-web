@@ -1,6 +1,21 @@
 {
- "actualizado": 1797964284,
+ "actualizado": 1797965690,
  "items": [
+  {
+   "id": "diario-2a06d55029bf",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Diputados aprueba de forma definitiva el presupuesto de Javier Milei",
+   "texto": "Según informó Bloomberg Línea, la Cámara de Diputados de Argentina aprobó el presupuesto con 144 votos a favor, 6 en contra y 85 abstenciones tras avalar los cambios del Senado. Qué significa esto para el plan económico del gobierno.",
+   "foto": "media/diario-2a06d55029bf.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/diputados-da-aprobacion-definitiva-al-presupuesto-2027-de-javier-milei/",
+   "seccion": "economia",
+   "puntos": 28,
+   "fecha": 1797965690
+  },
   {
    "id": "diario-7f2039d6e330",
    "tipo": "noticia",
@@ -1859,21 +1874,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797801623
-  },
-  {
-   "id": "senal-219d72f73810",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "ny giants standings",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Inactives: Who's in, who's out for Giants vs. Browns",
-   "foto": "media/senal-219d72f73810.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.giants.com/news/inactives-who-s-in-who-s-out-for-giants-vs-browns",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797801519
   }
  ]
 }
