@@ -1,6 +1,21 @@
 {
- "actualizado": 1797968157,
+ "actualizado": 1797969562,
  "items": [
+  {
+   "id": "diario-e332552b3c55",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Kelvin Cruz premia a campeones del torneo interbarrial de béisbol en Santo Domingo",
+   "texto": "El ministro Kelvin Cruz entregó los trofeos a los tres primeros lugares del Primer Torneo Interbarrial de Béisbol Santo Domingo 2026. Conoce cómo funciona el apoyo al deporte comunitario en República Dominicana.",
+   "foto": "media/diario-e332552b3c55.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/mas-deportes/2026/12/22/kelvin-cruz-premia-al-campeon-del-torneo-interbarrial-2026-2194148/",
+   "seccion": "deportes",
+   "puntos": 10,
+   "fecha": 1797969562
+  },
   {
    "id": "diario-0b2d56efb366",
    "tipo": "noticia",
@@ -1860,21 +1875,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797805203
-  },
-  {
-   "id": "senal-717bfdab03f9",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "davante adams",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Davante Adams Injury Update: Return Possible For Christmas Day vs. Seahawks",
-   "foto": "media/senal-717bfdab03f9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxsports.com/stories/nfl/davante-adams-injury-update-return-possible-christmas-day-vs-seahawks",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797803975
   }
  ]
 }
