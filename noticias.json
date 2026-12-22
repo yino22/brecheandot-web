@@ -1,6 +1,21 @@
 {
- "actualizado": 1797914040,
+ "actualizado": 1797915281,
  "items": [
+  {
+   "id": "diario-bd464cff91d7",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Pemex admite retrasos en distribución de combustibles pero niega desabasto",
+   "texto": "Pemex reportó retrasos en la distribución de combustibles en México debido a mantenimientos en refinerías y mal clima en puertos. Esto es por qué ocurren los problemas de suministro y cómo te afecta.",
+   "foto": "media/diario-bd464cff91d7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-admite-retrasos-en-distribucion-de-combustibles-pero-niega-desabasto/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1797915281
+  },
   {
    "id": "diario-aaa6eaed5fa9",
    "tipo": "noticia",
