@@ -1,6 +1,21 @@
 {
- "actualizado": 1797931255,
+ "actualizado": 1797932484,
  "items": [
+  {
+   "id": "senal-3fcbd9b2fbea",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "margot robbie",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Margot Robbie Is Bringing This Summery Shoe Trend Into Winter 2027",
+   "foto": "media/senal-3fcbd9b2fbea.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797932484
+  },
   {
    "id": "senal-51ebe9f495f0",
    "tipo": "tendencia",
