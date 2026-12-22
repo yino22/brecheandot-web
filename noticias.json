@@ -1,6 +1,26 @@
 {
- "actualizado": 1797946598,
+ "actualizado": 1797948665,
  "items": [
+  {
+   "id": "cand-4572",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "¿Cómo se forma el arcoíris? 🌈 Necesitas sol y lluvia al mismo tiempo, con el sol detrás de ti y bajo en el cielo. La luz",
+   "texto": "¿Cómo se forma el arcoíris? 🌈 Necesitas sol y lluvia al mismo tiempo, con el sol detrás de ti y bajo en el cielo. La luz del sol entra en una gota de lluvia, se dobla y se separa en colores, se refleja dentro de la gota y se dobla otra vez al salir. Millones de gotas hacen esto a la vez, y los colores aparecen siempre en el mismo orden: rojo, naranja, amarillo, verde, azul, índigo y violeta. El arcoíris es en realidad un círculo completo, y nunca puedes llegar a su final, porque se mueve contigo. 📚 Aprendiendo con Brecheandot\n\n#AprendiendoConBrecheandot #Arcoiris #Colores #Ciencia #Naturaleza #Lluvia #BRECHEANDOT\n\n¿Has visto un arcoíris después de la lluvia? ¡Cuéntame en los comentarios!\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.",
+   "foto": "media/cand-4572.jpg",
+   "video": "",
+   "youtube": "0Dg9unwlUCI",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1167472559211002/",
+    "facebook_news": "https://www.facebook.com/reel/1199550015855927/",
+    "instagram": "https://www.instagram.com/reel/DhQOzTaK1zk/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722128936003456269",
+    "youtube": "https://www.youtube.com/shorts/0Dg9unwlUCI"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1797948665
+  },
   {
    "id": "diario-57c48acada7f",
    "tipo": "noticia",
@@ -1866,21 +1886,6 @@
    "seccion": "entretenimiento",
    "puntos": 48,
    "fecha": 1797787968
-  },
-  {
-   "id": "diario-00a1f6bc5c26",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Andrew Garfield y Jude Law se hicieron amigos tomando el sol desnudos",
-   "texto": "El actor Andrew Garfield contó que entabló una gran amistad con Jude Law al tomar el sol desnudos juntos durante un rodaje. Te contamos por qué los actores comparten estas anécdotas de sus películas.",
-   "foto": "media/diario-00a1f6bc5c26.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438968/andrew-garfield-says-he-jude-law-bonded-while-tanning-naked-together?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1797786646
   }
  ]
 }
