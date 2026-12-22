@@ -1,6 +1,21 @@
 {
- "actualizado": 1797972025,
+ "actualizado": 1797973272,
  "items": [
+  {
+   "id": "diario-14496376e805",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Miles de vuelos retrasados y cancelados por tormentas complican viajes navideños",
+   "texto": "Tormentas severas en todo el país provocaron miles de retrasos y cancelaciones de vuelos, complicando los viajes navideños de los pasajeros. Cómo te afecta en tu itinerario depende de las actualizaciones de las aerolíneas y alertas meteorológicas.",
+   "foto": "media/diario-14496376e805.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/clima/video/miles-de-vuelos-retrasados-y-cancelados-por-las-tormentas-complican-los-viajes-navidenos-tmvo13256873",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1797973272
+  },
   {
    "id": "diario-d4940a36d7bb",
    "tipo": "noticia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797807660
-  },
-  {
-   "id": "senal-fafaecbdd163",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "afc standings",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~2000+ busquedas. Relacionado: Patriots Week 15 rooting guide: Best results for playoff odds",
-   "foto": "media/senal-fafaecbdd163.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.patspulpit.com/new-england-patriots-opinion/147634/week-15-rooting-guide-best-outcome-playoff-odds",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797806433
   }
  ]
 }
