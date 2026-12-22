@@ -1,6 +1,21 @@
 {
- "actualizado": 1797956118,
+ "actualizado": 1797957238,
  "items": [
+  {
+   "id": "diario-289938177b23",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Jennie Garth reaparece con sus tres hijas",
+   "texto": "Jennie Garth y sus hijas Luca, Lola y Fiona hicieron su primera aparición pública conjunta en más de 10 años, explicando por qué este raro momento familiar llamó la atención.",
+   "foto": "media/diario-289938177b23.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439014/jennie-garth-daughters-luca-lola-fiona-have-rare-red-carpet-moment?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1797957237
+  },
   {
    "id": "cand-6092",
    "tipo": "noticia",
@@ -1867,21 +1882,6 @@
    "seccion": "nueva-york",
    "puntos": 35,
    "fecha": 1797796798
-  },
-  {
-   "id": "diario-b9c90cbe610a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Copa Cap Cana premiada como Torneo del Año 2026 por la ATP",
-   "texto": "La ATP reconoció al República Dominicana Open Copa Cap Cana como Torneo del Año 2026 en Challenger 175. Conoce qué significa esto para el deporte en la región.",
-   "foto": "media/diario-b9c90cbe610a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/mas-deportes/2026/12/20/copa-cap-cana-torneo-del-ano-2026-en-atp-challenger-175-2192768/",
-   "seccion": "deportes",
-   "puntos": 15,
-   "fecha": 1797795516
   }
  ]
 }
