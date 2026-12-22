@@ -1,6 +1,21 @@
 {
- "actualizado": 1797977299,
+ "actualizado": 1797978529,
  "items": [
+  {
+   "id": "diario-253357ff425e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Gobernadora de Nueva York indulta al rapero 50 Cent por delitos de 1994",
+   "texto": "La gobernadora de Nueva York, Kathy Hochul, indultó al rapero 50 Cent por dos condenas por drogas de 1994 cuando era adolescente, explicando por qué se otorgó este perdón estatal.",
+   "foto": "media/diario-253357ff425e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/mundo/2026/12/22/hochul-indulta-a-50-cent-por-delitos-de-drogas-de-1994-2194339/",
+   "seccion": "nueva-york",
+   "puntos": 45,
+   "fecha": 1797978529
+  },
   {
    "id": "diario-e37857b77e65",
    "tipo": "noticia",
@@ -1855,21 +1870,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797813801
-  },
-  {
-   "id": "senal-4bd65e592836",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "harrison wallace iii",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~2000+ busquedas. Relacionado: Can't-Miss Play: Carson Beck dials launch codes to Harrison Wallace III for 42-yard TD",
-   "foto": "media/senal-4bd65e592836.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.nfl.com/videos/can-t-miss-play-carson-beck-dials-launch-codes-to-harrison-wallace-iii-for-42-yard-td",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797812573
   }
  ]
 }
