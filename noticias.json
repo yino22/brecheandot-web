@@ -1,6 +1,21 @@
 {
- "actualizado": 1797908401,
+ "actualizado": 1797909641,
  "items": [
+  {
+   "id": "diario-96ade24bb75b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Declaran culpable de delitos de odio a supremacista en NY",
+   "texto": "Un supremacista blanco fue declarado culpable de delitos de odio federales con resultado de muerte por el tiroteo masivo de 2022 en un supermercado de Buffalo, Nueva York, donde 10 personas murieron.",
+   "foto": "media/diario-96ade24bb75b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/crimen-y-violencia/un-hombre-que-en-2022-mato-a-10-personas-negras-en-un-supermercado-de-rcna615864",
+   "seccion": "nueva-york",
+   "puntos": 75,
+   "fecha": 1797909641
+  },
   {
    "id": "diario-4c9b48cd1b7c",
    "tipo": "noticia",
