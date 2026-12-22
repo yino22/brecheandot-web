@@ -1,6 +1,21 @@
 {
- "actualizado": 1797930023,
+ "actualizado": 1797931255,
  "items": [
+  {
+   "id": "senal-51ebe9f495f0",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "is",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: 5 Green Days In A Row: Twist Bioscience Stock Is Up 41%",
+   "foto": "media/senal-51ebe9f495f0.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.trefis.com/stock/twst/articles/637459/5-green-days-in-a-row-twist-bioscience-stock-is-up-41/2026-12-22",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797931255
+  },
   {
    "id": "senal-23f32ca04d90",
    "tipo": "tendencia",
