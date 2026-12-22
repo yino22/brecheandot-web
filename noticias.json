@@ -1,6 +1,22 @@
 {
- "actualizado": 1797974652,
+ "actualizado": 1797975831,
  "items": [
+  {
+   "id": "cand-6094",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Sujeto intenta bloquear agentes federales durante arresto de pedófilo",
+   "texto": "🚨 Imagine being this stupid: a man tries to block federal agents arresting a pedophile. During a federal operation in the United States, law enforcement agents attempted to apprehend a suspected pedophile when a bystander physically interfered with their work. Why people interfere with federal operations is a growing concern for law authorities. The suspect faces obstruction charges for trying to stop the arrest.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 22, 2026\n\n🚨 Imagina ser así de tonto: un hombre intenta bloquear a agentes federales arrestando a un pedófilo. Durante un operativo federal en Estados Unidos, agentes del orden intentaron detener a un sospechoso de pedofilia cuando un civil interfirió físicamente en su labor. Por qué ocurre la obstrucción a la justicia en estos casos es analizado por las autoridades. El individuo ahora enfrenta cargos por obstaculizar el arresto.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #LawEnforcement #USNews #brecheandot",
+   "foto": "media/cand-6094.jpg",
+   "video": "",
+   "youtube": "3d-eo1ksauY",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/3d-eo1ksauY"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797975831
+  },
   {
    "id": "diario-0264feb85b72",
    "tipo": "noticia",
@@ -1856,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797809905
-  },
-  {
-   "id": "senal-b4df2eed9a19",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "carson beck",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~5000+ busquedas. Relacionado: Carson Beck Active For Cardinals As Backup QB Against Jets",
-   "foto": "media/senal-b4df2eed9a19.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.azcardinals.com/news/carson-beck-active-for-cardinals-as-backup-qb-against-jets",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797808889
   }
  ]
 }
