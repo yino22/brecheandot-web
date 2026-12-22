@@ -1,6 +1,21 @@
 {
- "actualizado": 1797949303,
+ "actualizado": 1797950538,
  "items": [
+  {
+   "id": "diario-803edaaef8cb",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Andy Cohen comparte detalles sobre la salud de Bozoma Saint John tras su caída",
+   "texto": "Andy Cohen dio detalles sobre la recuperación de Bozoma Saint John días después de que la estrella de Real Housewives of Beverly Hills resultó herida en una caída desde un tercer piso.",
+   "foto": "media/diario-803edaaef8cb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439009/andy-cohen-shares-update-on-rhobhs-bozoma-saint-john-after-honeymoon-fall?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1797950538
+  },
   {
    "id": "diario-7cd567d27c2f",
    "tipo": "noticia",
@@ -1866,21 +1881,6 @@
    "seccion": "entretenimiento",
    "puntos": 30,
    "fecha": 1797789225
-  },
-  {
-   "id": "diario-aadcba08bd9e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Timothée Chalamet aclara sus polémicos comentarios sobre el ballet y la ópera",
-   "texto": "En su reciente aparición en Saturday Night Live, Timothée Chalamet abordó la controversia por sus comentarios pasados sobre el ballet y la ópera. Descubre por qué Timothée Chalamet decidió aclarar su postura sobre las artes clásicas.",
-   "foto": "media/diario-aadcba08bd9e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438967/timothee-chalamet-speaks-out-about-ballet-opera-comments-on-snl?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 48,
-   "fecha": 1797787968
   }
  ]
 }
