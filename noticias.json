@@ -1,6 +1,21 @@
 {
- "actualizado": 1797977192,
+ "actualizado": 1797977299,
  "items": [
+  {
+   "id": "diario-e37857b77e65",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Revelados los tres nominados al MVP de la MLB 2026",
+   "texto": "Las Grandes Ligas anunciaron a los tres candidatos finales al premio MVP 2026, desatando debates entre los fanáticos del béisbol.",
+   "foto": "media/diario-e37857b77e65.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/beisbol/20261222/tres-nominados-mvp-grandes-ligas-2026_934688.html",
+   "seccion": "deportes",
+   "puntos": 45,
+   "fecha": 1797977299
+  },
   {
    "id": "cand-6093",
    "tipo": "noticia",
@@ -1855,21 +1870,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797812573
-  },
-  {
-   "id": "senal-74a8294da885",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "courtland sutton",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Broncos WR Courtland Sutton has been listed as a potential surprise cut/trade candidate this offseason",
-   "foto": "media/senal-74a8294da885.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.milehighreport.com/denver-broncos-news/196164/broncos-courtland-sutton-cut-trade-rumor-news",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797811346
   }
  ]
 }
