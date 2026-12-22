@@ -1,6 +1,21 @@
 {
- "actualizado": 1797961390,
+ "actualizado": 1797962751,
  "items": [
+  {
+   "id": "diario-1f00a6c7fb2f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Miles sin luz por tormentas invernales que complican los viajes",
+   "texto": "El clima invernal severo ha dejado a miles sin electricidad y provocado retrasos masivos en aeropuertos y carreteras. Descubre cómo afecta esto a los planes de viaje en Estados Unidos durante esta temporada alta.",
+   "foto": "media/diario-1f00a6c7fb2f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/clima/tormentas-miles-sin-electricidad-invierno-viajes-navidad-rcna615944",
+   "seccion": "clima",
+   "puntos": 65,
+   "fecha": 1797962751
+  },
   {
    "id": "diario-ca3cca3e2729",
    "tipo": "noticia",
@@ -1857,26 +1872,6 @@
    "seccion": "dominicana",
    "puntos": 32,
    "fecha": 1797799311
-  },
-  {
-   "id": "cand-5998",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Muelle en Costa Maya genera alarma por fuertes sacudidas",
-   "texto": "🚨 A floating dock in Costa Maya turned into a turbulent, water-blasted ordeal for tourists. A video shared by user ivyboricuagirl captured visitors struggling on a floating dock in Costa Maya, Mexico, as strong waves and water surges repeatedly battered the walkway. The footage quickly went viral on social media, prompting questions about the disclaimers and safety standards of cruise port facilities in the area. Why this happens on modular platforms during high swells explained the easy way: intense ocean currents can force water through dock joints and compromise pedestrian balance.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Costa Maya, México — Dec 19, 2026\n\n🚨 Un muelle flotante en Costa Maya se convirtió en una agitada y empapada odisea para los turistas. Un video compartido por la usuaria ivyboricuagirl captó a visitantes enfrentando dificultades en un muelle flotante en Costa Maya, México, mientras el fuerte oleaje y las corrientes de agua golpeaban con fuerza la pasarela. La grabación se volvió viral en redes sociales y despertó dudas sobre las advertencias y protocolos de seguridad en las instalaciones portuarias de cruceros. Por qué ocurre esto en plataformas modulares durante marejadas explicado fácil: el oleaje oceánico intenso presiona las uniones del muelle y desestabiliza el paso peatonal.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#CostaMaya #Mexico #CruiseTravel #brecheandot",
-   "foto": "media/cand-5998.jpg",
-   "video": "",
-   "youtube": "FQgcX3p7nu8",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1211938291161098/",
-    "facebook_news": "https://www.facebook.com/reel/4414603632125981/",
-    "instagram": "https://www.instagram.com/reel/DhLxuJ2hHJA/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721487095885270285",
-    "youtube": "https://www.youtube.com/shorts/FQgcX3p7nu8"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797799100
   }
  ]
 }
