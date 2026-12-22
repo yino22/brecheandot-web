@@ -1,6 +1,21 @@
 {
- "actualizado": 1797936178,
+ "actualizado": 1797937406,
  "items": [
+  {
+   "id": "senal-3a26406a3b9b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "togo",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: PPP : le Togo prépare des outils d’évaluation et une révision du cadre juridique",
+   "foto": "media/senal-3a26406a3b9b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.togofirst.com/fr/gouvernance-economique/2212-21035-ppp-le-togo-prepare-des-outils-d-evaluation-et-une-revision-du-cadre-juridique",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797937406
+  },
   {
    "id": "senal-769476db14e1",
    "tipo": "tendencia",
