@@ -1,6 +1,23 @@
 {
- "actualizado": 1797953775,
+ "actualizado": 1797955959,
  "items": [
+  {
+   "id": "cand-6092",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Rusia y Ucrania intensifican ataques a puentes",
+   "texto": "🚨 Bridges targeted in heavy strikes ahead of Christmas. Russia and Ukraine escalated bridge attacks near the front lines. Why this happens as both sides position themselves ahead of the first Christmas ceasefire.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Ukraine — Dec 22, 2026\n\n🚨 Puentes atacados en intensos bombardeos antes de Navidad. Rusia y Ucrania intensificaron los ataques a puentes cerca de las líneas del frente. Por qué ocurre esto mientras ambas partes se posicionan ante un alto el fuego navideño.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ukraine #Russia #brecheandot",
+   "foto": "media/cand-6092.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122153278095142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122113260297569228"
+   },
+   "seccion": "general",
+   "puntos": 75,
+   "fecha": 1797955959
+  },
   {
    "id": "diario-f784e9f54e9e",
    "tipo": "noticia",
@@ -1866,21 +1883,6 @@
    "seccion": "entretenimiento",
    "puntos": 20,
    "fecha": 1797793799
-  },
-  {
-   "id": "diario-fbe36ea12174",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Fallece Rafael Antonio Romero, director regional del Indrhi",
-   "texto": "Rafael Antonio Romero, quien ejercía como director regional Norte del Instituto Nacional de Recursos Hidráulicos (Indrhi), falleció en República Dominicana. Autoridades y allegados lamentaron la partida del funcionario.",
-   "foto": "media/diario-fbe36ea12174.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/20261220/fallece-rafael-antonio-romero-director-regional-norte-indrhi_934430.html",
-   "seccion": "dominicana",
-   "puntos": 12,
-   "fecha": 1797792415
   }
  ]
 }
