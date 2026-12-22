@@ -1,6 +1,21 @@
 {
- "actualizado": 1797959742,
+ "actualizado": 1797961390,
  "items": [
+  {
+   "id": "diario-ca3cca3e2729",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Imponen Medidas a Acusados de Trata Sexual en Puerto Plata",
+   "texto": "Tres imputados por trata sexual en Puerto Plata recibieron medidas de coerción luego de que el proceso fuera declarado complejo por las autoridades.",
+   "foto": "media/diario-ca3cca3e2729.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/pais/justicia/2026/12/22/imponen-coercion-a-tres-acusados-de-trata-sexual-en-puerto-plata-2193975/",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1797961390
+  },
   {
    "id": "diario-de387c3c0138",
    "tipo": "noticia",
@@ -1862,21 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797799100
-  },
-  {
-   "id": "diario-e8a067cad390",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Devastadoras inundaciones en Ecuador dejan decenas de muertos",
-   "texto": "Equipos de auxilio en Ecuador continúan la búsqueda de personas desaparecidas tras fuertes lluvias e inundaciones que han dejado decenas de muertos. Qué significa esto para las labores de rescate y la gestión de emergencias en las áreas afectadas.",
-   "foto": "media/diario-e8a067cad390.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/desaparecidos-tormentas-ecuador-rcna615628",
-   "seccion": "clima",
-   "puntos": 70,
-   "fecha": 1797798073
   }
  ]
 }
