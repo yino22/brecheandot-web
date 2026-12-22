@@ -1,6 +1,21 @@
 {
- "actualizado": 1797918946,
+ "actualizado": 1797920174,
  "items": [
+  {
+   "id": "senal-e905576b7f14",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "invincible",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Invincible Unleashes a Massive Wave of Action-Packed Team-Up Variant Covers",
+   "foto": "media/senal-e905576b7f14.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cbr.com/invincible-team-up-variants-image-comics/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797920174
+  },
   {
    "id": "senal-a356b12ddc38",
    "tipo": "tendencia",
