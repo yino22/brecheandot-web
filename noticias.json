@@ -1,6 +1,21 @@
 {
- "actualizado": 1797978529,
+ "actualizado": 1797979767,
  "items": [
+  {
+   "id": "diario-7c907a8a1bc9",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Aerolíneas de EE. UU. flexibilizan cambios por tormenta",
+   "texto": "Aerolíneas como JetBlue, American Airlines, Delta y Southwest emitieron alertas por tormenta en la Costa Este. Cómo te afecta: los pasajeros pueden modificar sus itinerarios sin penalidades debido al mal tiempo.",
+   "foto": "media/diario-7c907a8a1bc9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/22/aerolineas-flexibilizan-cambios-ante-tormenta-de-nieve-en-ee-uu/3756303",
+   "seccion": "clima",
+   "puntos": 65,
+   "fecha": 1797979767
+  },
   {
    "id": "diario-253357ff425e",
    "tipo": "noticia",
@@ -1855,21 +1870,6 @@
    "seccion": "deportes",
    "puntos": null,
    "fecha": 1797815032
-  },
-  {
-   "id": "senal-3f166c333764",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "russo brothers",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: ‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
-   "foto": "media/senal-3f166c333764.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797813801
   }
  ]
 }
