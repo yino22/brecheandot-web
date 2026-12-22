@@ -1,6 +1,21 @@
 {
- "actualizado": 1797937406,
+ "actualizado": 1797938636,
  "items": [
+  {
+   "id": "senal-0ff724ad7f08",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "flood watch",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~10000+ busquedas. Relacionado: Sheriff's Office Issues King Salmon Evacuation Warning Ahead of This Week's King Tides, Lays Out Rules For Getting In and Out of the Area This Week",
+   "foto": "media/senal-0ff724ad7f08.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://lostcoastoutpost.com/2026/dec/21/sheriffs-office-issues-king-salmon-evacuation-warn/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797938636
+  },
   {
    "id": "senal-3a26406a3b9b",
    "tipo": "tendencia",
