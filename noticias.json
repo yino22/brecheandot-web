@@ -1,6 +1,26 @@
 {
- "actualizado": 1797948665,
+ "actualizado": 1797949101,
  "items": [
+  {
+   "id": "cand-6011",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Agentes de ICE rocían gas pimienta a hombre tras altercado en Oregón",
+   "texto": "🚨 A confrontation with ICE agents in Oregon escalates quickly. ICE agents in Oregon used pepper spray on a man who attempted to sit on their vehicles and fight with them. The incident took place during a field operation, illustrating why law enforcement uses non-lethal tools during physical altercations. This footage shows how ICE works when facing direct resistance in public spaces.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Oregón, Estados Unidos — Dec 20, 2026\n\n🚨 Un enfrentamiento con agentes de ICE en Oregón escala rápidamente. Agentes de ICE en Oregón usaron gas pimienta contra un hombre que intentó sentarse en sus vehículos y pelear con ellos. El incidente ocurrió durante un operativo de campo, ilustrando por qué las autoridades usan herramientas no letales en altercados físicos. Estas imágenes muestran cómo funciona ICE ante la resistencia directa en espacios públicos.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#ICE #Oregon #LawEnforcement #BreakingNews #brecheandot",
+   "foto": "media/cand-6011.jpg",
+   "video": "",
+   "youtube": "yTBwRjD17a8",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1486549053589782/",
+    "facebook_news": "https://www.facebook.com/reel/4890077484612384/",
+    "instagram": "https://www.instagram.com/reel/DhQPyvls2_3/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722131221001555214",
+    "youtube": "https://www.youtube.com/shorts/yTBwRjD17a8"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797949101
+  },
   {
    "id": "cand-4572",
    "tipo": "noticia",
@@ -1871,21 +1891,6 @@
    "seccion": "entretenimiento",
    "puntos": 30,
    "fecha": 1797789225
-  },
-  {
-   "id": "diario-aadcba08bd9e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Timothée Chalamet aclara sus polémicos comentarios sobre el ballet y la ópera",
-   "texto": "En su reciente aparición en Saturday Night Live, Timothée Chalamet abordó la controversia por sus comentarios pasados sobre el ballet y la ópera. Descubre por qué Timothée Chalamet decidió aclarar su postura sobre las artes clásicas.",
-   "foto": "media/diario-aadcba08bd9e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438967/timothee-chalamet-speaks-out-about-ballet-opera-comments-on-snl?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 48,
-   "fecha": 1797787968
   }
  ]
 }
