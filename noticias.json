@@ -1,6 +1,21 @@
 {
- "actualizado": 1797916486,
+ "actualizado": 1797917719,
  "items": [
+  {
+   "id": "senal-6aa122e9314e",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "los angeles lakers",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Austin Reaves, Jayson Tatum named Week 9 NBA Players of the Week",
+   "foto": "media/senal-6aa122e9314e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.nba.com/news/nba-players-of-the-week-austin-reaves-jayson-tatum-week-9",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797917719
+  },
   {
    "id": "senal-0f56b0aa4e67",
    "tipo": "tendencia",
