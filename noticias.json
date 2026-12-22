@@ -1,6 +1,21 @@
 {
- "actualizado": 1797906994,
+ "actualizado": 1797908401,
  "items": [
+  {
+   "id": "diario-4c9b48cd1b7c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Ley de Rescate no salvaría finanzas de Colombia",
+   "texto": "Corficolombiana advierte que la reforma fiscal y el ajuste en Colombia son insuficientes, explicando por qué la deuda pública podría alcanzar el 86,9% del PIB en 2035.",
+   "foto": "media/diario-4c9b48cd1b7c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/ley-de-rescate-no-salvaria-las-finanzas-de-colombia-y-el-pais-necesitaria-nuevas-reformas/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1797908401
+  },
   {
    "id": "cand-6038",
    "tipo": "noticia",
