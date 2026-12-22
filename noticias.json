@@ -1,6 +1,21 @@
 {
- "actualizado": 1797910970,
+ "actualizado": 1797912451,
  "items": [
+  {
+   "id": "diario-7d047fdd611c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Congreso analizará Ley Mirabal y violencia vicaria",
+   "texto": "Una comisión bicameral en República Dominicana revisará artículo por artículo el proyecto de Ley Mirabal para garantizar que no viole la constitución o el código penal. Qué significa esto para la legislación sobre violencia vicaria.",
+   "foto": "media/diario-7d047fdd611c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/22/camara-de-diputados-analizara-ley-mirabal-y-violencia-vicaria/3755623",
+   "seccion": "dominicana",
+   "puntos": 25,
+   "fecha": 1797912451
+  },
   {
    "id": "diario-d5f6f0c0c567",
    "tipo": "noticia",
