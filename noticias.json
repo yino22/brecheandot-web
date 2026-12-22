@@ -1,6 +1,22 @@
 {
- "actualizado": 1797956006,
+ "actualizado": 1797956118,
  "items": [
+  {
+   "id": "cand-6092",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Rusia y Ucrania intensifican ataques a puentes",
+   "texto": "🚨 Bridges targeted in heavy strikes ahead of Christmas. Russia and Ukraine escalated bridge attacks near the front lines. Why this happens as both sides position themselves ahead of the first Christmas ceasefire.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Ukraine — Dec 22, 2026\n\n🚨 Puentes atacados en intensos bombardeos antes de Navidad. Rusia y Ucrania intensificaron los ataques a puentes cerca de las líneas del frente. Por qué ocurre esto mientras ambas partes se posicionan ante un alto el fuego navideño.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ukraine #Russia #brecheandot",
+   "foto": "media/cand-6092.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "instagram": "https://www.instagram.com/p/DhQdQKEDMBQ/"
+   },
+   "seccion": "general",
+   "puntos": 75,
+   "fecha": 1797956118
+  },
   {
    "id": "diario-0892a14acffc",
    "tipo": "noticia",
@@ -1866,21 +1882,6 @@
    "seccion": "deportes",
    "puntos": 15,
    "fecha": 1797795516
-  },
-  {
-   "id": "diario-4d1abc875174",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Katherine Schwarzenegger aclara si tendrá un cuarto hijo con Chris Pratt",
-   "texto": "La escritora Katherine Schwarzenegger respondió sobre la posibilidad de tener un cuarto hijo con Chris Pratt, afirmando que no tiene prisa. Descubre por qué las noticias de la familia de Chris Pratt generan conversación.",
-   "foto": "media/diario-4d1abc875174.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438970/katherine-schwarzenegger-reacts-to-questions-about-baby-no-4?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 20,
-   "fecha": 1797793799
   }
  ]
 }
