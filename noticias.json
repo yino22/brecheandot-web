@@ -1,6 +1,21 @@
 {
- "actualizado": 1797957238,
+ "actualizado": 1797958470,
  "items": [
+  {
+   "id": "diario-627409e3f94d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Condenan a prisión a médicos de Maradona",
+   "texto": "Un tribunal en Argentina condenó al médico, la psiquiatra y la coordinadora de Diego Maradona por su muerte en 2020. Por qué la justicia determinó responsabilidad penal en el fallecimiento de la estrella del Mundial 1986.",
+   "foto": "media/diario-627409e3f94d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/22/muerte-diego-maradona-y-condena-a-medicos-implicados/3756224",
+   "seccion": "deportes",
+   "puntos": 85,
+   "fecha": 1797958470
+  },
   {
    "id": "diario-289938177b23",
    "tipo": "noticia",
@@ -1867,21 +1882,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797797258
-  },
-  {
-   "id": "diario-54ec1690de45",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Demandan a Trump en Nueva York por el nombre del lago Ontario",
-   "texto": "Dos gobiernos locales del norte de Nueva York presentaron una demanda contra Donald Trump por el intento de cambiar el nombre del lago Ontario. Descubre por qué esta disputa legal genera debate en el país.",
-   "foto": "media/diario-54ec1690de45.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/demandan-a-trump-por-lago-ontario-rcna615620",
-   "seccion": "nueva-york",
-   "puntos": 35,
-   "fecha": 1797796798
   }
  ]
 }
