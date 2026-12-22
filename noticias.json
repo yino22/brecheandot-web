@@ -1,6 +1,21 @@
 {
- "actualizado": 1797941090,
+ "actualizado": 1797942318,
  "items": [
+  {
+   "id": "senal-042b80f9fb49",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "adamari lópez",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Muere Daniel Betancourth, cantante ecuatoriano, a los 46 años",
+   "foto": "media/senal-042b80f9fb49.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.billboard.com/espanol/noticias/muere-daniel-betancourth-cantante-ecuatoriano-46-anos-1236411335/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797942318
+  },
   {
    "id": "senal-eec31481a0c7",
    "tipo": "tendencia",
