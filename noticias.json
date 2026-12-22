@@ -1,6 +1,21 @@
 {
- "actualizado": 1797934948,
+ "actualizado": 1797936178,
  "items": [
+  {
+   "id": "senal-769476db14e1",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "madison brooks",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
+   "foto": "media/senal-769476db14e1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797936178
+  },
   {
    "id": "senal-26a5200bffac",
    "tipo": "tendencia",
