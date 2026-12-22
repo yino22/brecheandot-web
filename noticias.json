@@ -1,6 +1,21 @@
 {
- "actualizado": 1797945017,
+ "actualizado": 1797946598,
  "items": [
+  {
+   "id": "diario-57c48acada7f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Rumi, hija de Jay-Z y Beyonce, narra promocional del Super Bowl",
+   "texto": "Rumi Carter, hija de Jay-Z y Beyonce, narra el nuevo video promocional del Super Bowl halftime show, explicando qué significa esto para el evento.",
+   "foto": "media/diario-57c48acada7f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439007/jay-z-beyonces-daughter-rumi-narrates-super-bowl-halftime-show-teaser?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1797946598
+  },
   {
    "id": "cand-6013",
    "tipo": "noticia",
@@ -1866,24 +1881,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1797786646
-  },
-  {
-   "id": "cand-5997",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Enormes olas irrumpen en una playa de Nazaré, Portugal",
-   "texto": "🚨 Massive ocean swells swept onto the shore in Nazaré, catching beachgoers completely off guard. On December 20, 2026, visitors at a beach in Nazaré, Portugal, had to scramble for safety when sudden giant waves surged far beyond the shoreline. The coastal event highlights why Nazaré ocean swells can turn deadly in seconds due to the region's deep underwater canyon.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Nazaré, Portugal — Dec 20, 2026\n\n🚨 Olas gigantes irrumpieron repentinamente en la playa de Nazaré, sorprendiendo a los visitantes. El 20 de diciembre de 2026, los visitantes de una playa en Nazaré, Portugal, tuvieron que correr a un lugar seguro cuando marejadas gigantes alcanzaron la orilla de forma imprevista. El suceso explica por qué las olas de Nazaré pueden ser tan peligrosas debido a la presencia de un cañón submarino profundo.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Nazare #Portugal #AtlanticOcean #brecheandot",
-   "foto": "media/cand-5997.jpg",
-   "video": "media/cand-5997.mp4",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/2662079080962415/",
-    "facebook_news": "https://www.facebook.com/reel/1798234721277584/",
-    "instagram": "https://www.instagram.com/reel/DhLXN43vZyN/",
-    "youtube": "https://www.youtube.com/shorts/-4GwXuHMhLQ"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797785222
   }
  ]
 }
