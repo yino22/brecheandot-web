@@ -1,6 +1,21 @@
 {
- "actualizado": 1797920174,
+ "actualizado": 1797921402,
  "items": [
+  {
+   "id": "senal-b5c2dfdc7bcc",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "brisbane bullets",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Bullets to focus on things they can control",
+   "foto": "media/senal-b5c2dfdc7bcc.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.brisbanebullets.com.au/news/bullets-to-focus-on-things-they-can-control",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797921402
+  },
   {
    "id": "senal-e905576b7f14",
    "tipo": "tendencia",
