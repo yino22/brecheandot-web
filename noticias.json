@@ -1,6 +1,25 @@
 {
- "actualizado": 1797973272,
+ "actualizado": 1797973859,
  "items": [
+  {
+   "id": "cand-4574",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "How the automobile was born | Aprendiendo con BRECHEANDOT",
+   "texto": "How the automobile was born | Aprendiendo con BRECHEANDOT\n\nBefore cars, people moved by horse, by train, or on foot. In 1769, Cugnot built a steam cart; in 1885, Karl Benz created the first practical gasoline car, and in 1913 Henry Ford changed the world with the moving assembly line: from more than 12 hours to just 93 minutes per car, and the price fell from 850 to 260 dollars. Today there are more than 1.4 billion vehicles in the world. What would you do without cars?\n\n#AprendiendoConBrecheandot #TheAutomobile #KarlBenz #HenryFord #BerthaBenz #History #Inventions #Science #BRECHEANDOT\nWhat would you do without cars: walk, ride a horse, or take the train?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.",
+   "foto": "media/cand-4574.jpg",
+   "video": "",
+   "youtube": "9NnGuuyyJuQ",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1153362997679257/",
+    "facebook_news": "https://www.facebook.com/watch/?v=1887445072266727",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722237351145032973",
+    "youtube": "https://www.youtube.com/shorts/9NnGuuyyJuQ"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797973859
+  },
   {
    "id": "diario-14496376e805",
    "tipo": "noticia",
@@ -1856,21 +1875,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797808160
-  },
-  {
-   "id": "senal-3cccb0228964",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "ashton jeanty",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~2000+ busquedas. Relacionado: Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?",
-   "foto": "media/senal-3cccb0228964.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797807660
   }
  ]
 }
