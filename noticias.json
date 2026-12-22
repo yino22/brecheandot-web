@@ -1,6 +1,21 @@
 {
- "actualizado": 1797942318,
+ "actualizado": 1797943548,
  "items": [
+  {
+   "id": "senal-a041d8e6f9c9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "clima",
+   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~20000+ busquedas. Relacionado: Triple impacto meteorológico: Tormenta traerá lluvia, mareas vivas y nieve en las montañas",
+   "foto": "media/senal-a041d8e6f9c9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.telemundo52.com/el-tiempo/noticias-del-tiempo/tormenta-lluvia-mareas-vivas-nieve-sur-de-california/2928511/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1797943548
+  },
   {
    "id": "senal-042b80f9fb49",
    "tipo": "tendencia",
@@ -1876,21 +1891,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797783020
-  },
-  {
-   "id": "cand-5989",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Secretos de supervivencia: nueva investigación sobre el accidente del Chapecoense",
-   "texto": "🚨 How did six people survive the tragedy that shocked the football world? A journalist investigates the 2016 LaMia flight crash in Colombia involving the Chapecoense football team. The report details the factors behind the survival of 6 passengers and why 71 others died, providing a deep look into aviation safety.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 La Unión, Colombia — Dec 20, 2026\n\n🚨 ¿Cómo lograron sobrevivir seis personas a la tragedia que conmocionó al fútbol mundial? Un periodista investiga el accidente del vuelo de LaMia en Colombia que transportaba al equipo Chapecoense en 2016. El reporte detalla los factores que permitieron la supervivencia de 6 pasajeros y por qué fallecieron otras 71 personas, explicando cómo funciona la seguridad aérea en casos críticos.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Chapecoense #AviationSafety #Colombia #brecheandot",
-   "foto": "media/cand-5989.jpg",
-   "video": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/DhLQGP9lPsa/"
-   },
-   "seccion": "general",
-   "puntos": 55,
-   "fecha": 1797781302
   }
  ]
 }
