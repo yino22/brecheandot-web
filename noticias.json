@@ -1,6 +1,21 @@
 {
- "actualizado": 1797969562,
+ "actualizado": 1797970794,
  "items": [
+  {
+   "id": "diario-23a57880a45c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Tormentas y nieve amenazan viajes de Navidad en EEUU",
+   "texto": "Importantes tormentas invernales y fuertes nevadas amenazan los viajes de vacaciones en todo Estados Unidos. Cómo te afecta en tus vuelos y trayectos de Navidad depende de tu ruta.",
+   "foto": "media/diario-23a57880a45c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/noticias/medio-ambiente/fuertes-tormentas-y-nevadas-amenazan-con-afectar-los-viajes-en-la-semana-de-navidad-en-eeuu-b3107296.html",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1797970794
+  },
   {
    "id": "diario-e332552b3c55",
    "tipo": "noticia",
@@ -1860,21 +1875,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1797806247
-  },
-  {
-   "id": "senal-db21200c8b17",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "deportivo de la coruna vs real madrid standings",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~20000+ busquedas. Relacionado: Deportivo-Real Madrid: aiming to close the year with a victory",
-   "foto": "media/senal-db21200c8b17.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/deportivo-real-madrid-a-por-la-victoria-en-el-ultimo-partido-del-ano-20-12-2026",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797805203
   }
  ]
 }
