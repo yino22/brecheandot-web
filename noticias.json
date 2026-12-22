@@ -1,6 +1,21 @@
 {
- "actualizado": 1797896482,
+ "actualizado": 1797906531,
  "items": [
+  {
+   "id": "diario-5dc2cbc27e5d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "EEUU restringe entrada a caribeños vinculados al Partido Comunista Chino",
+   "texto": "Restricciones de visado de EEUU afectan a ciudadanos caribeños con vínculos al Partido Comunista Chino. Por qué esto importa para la diplomacia regional.",
+   "foto": "media/diario-5dc2cbc27e5d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/las-mundiales/ee-uu/20261221/eeuu-restringe-entrada-ciudadanos-caribenos-relaciona-partido-comunista-chino_934607.html",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1797906531
+  },
   {
    "id": "cand-6009",
    "tipo": "noticia",
