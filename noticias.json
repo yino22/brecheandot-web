@@ -1,6 +1,26 @@
 {
- "actualizado": 1798060027,
+ "actualizado": 1798060582,
  "items": [
+  {
+   "id": "cand-4580",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Why do the seasons change? | Aprendiendo con BRECHEANDOT",
+   "texto": "Why do the seasons change? | Aprendiendo con BRECHEANDOT\n\nEarth spins tilted about 23.5 degrees, and that tilt is what decides the seasons: when one hemisphere leans toward the Sun, it is summer; when it leans away, it is winter. That is why, when it is summer in New York, it is winter in Buenos Aires. And no, it is not about distance from the Sun: Earth is closest to the Sun in January, in the middle of northern winter. At the poles, the Sun does not set for six months: the midnight sun. What season are you in right now?\n\n#AprendiendoConBrecheandot #Seasons #Summer #Winter #Solstice #Equinox #Science #BRECHEANDOT\nWhat season are you in right now? Tell me in the comments!\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.",
+   "foto": "media/cand-4580.jpg",
+   "video": "",
+   "youtube": "IWLa_i822C0",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1958555085327029/",
+    "facebook_news": "https://www.facebook.com/reel/1526088106403945/",
+    "instagram": "https://www.instagram.com/reel/DhTkVcXirsh/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722609886718135566",
+    "youtube": "https://www.youtube.com/shorts/IWLa_i822C0"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798060581
+  },
   {
    "id": "diario-d4e60cb8cc5a",
    "tipo": "noticia",
@@ -1849,21 +1869,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797895714
-  },
-  {
-   "id": "senal-1898abf30ef9",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "daniel radcliffe",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Daniel Radcliffe Shuts Down Harry Potter Return in ‘Cursed Child’: “I Don’t Want to Be Harry Again”",
-   "foto": "media/senal-1898abf30ef9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.hollywoodreporter.com/lifestyle/arts/daniel-radcliffe-return-harry-potter-cursed-child-1236781650/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797894483
   }
  ]
 }
