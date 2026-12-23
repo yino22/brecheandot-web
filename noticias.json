@@ -1,6 +1,21 @@
 {
- "actualizado": 1798050919,
+ "actualizado": 1798052264,
  "items": [
+  {
+   "id": "diario-71f60839db1e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "MLB asegura que perdió dinero siete temporadas seguidas",
+   "texto": "Las Grandes Ligas de Béisbol enviaron una carta al Congreso de los Estados Unidos sobre el tope salarial, explicando pérdidas financieras durante siete temporadas y cómo esto afecta a la industria del deporte.",
+   "foto": "media/diario-71f60839db1e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/20261223/mlb-dice-perdio-dinero-7-campanas-seguidas-carta-congreso-sobre-tope-salarial_934807.html",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1798052264
+  },
   {
    "id": "diario-118ff8138dcf",
    "tipo": "noticia",
@@ -1851,21 +1866,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797888846
-  },
-  {
-   "id": "senal-c3f7b966487b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "edoardo mapelli mozzi",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Princess Beatrice’s Husband Leaves Sweet Comment on Kate Middleton and Prince William’s Christmas Card",
-   "foto": "media/senal-c3f7b966487b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://people.com/princess-beatrice-husband-leaves-sweet-comment-kate-middleton-prince-william-christmas-card-12403205",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797887613
   }
  ]
 }
