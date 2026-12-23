@@ -1,6 +1,21 @@
 {
- "actualizado": 1798031716,
+ "actualizado": 1798033113,
  "items": [
+  {
+   "id": "diario-e124f425ed63",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Latinoamérica supera a Wall Street en el rally navideño",
+   "texto": "Las bolsas de América Latina superaron el rendimiento de Wall Street durante el rally navideño, impulsadas por los mercados emergentes. Qué significa esto para los inversionistas es clave en las noticias financieras de la temporada.",
+   "foto": "media/diario-e124f425ed63.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/el-rally-de-santa-claus-ha-sido-tres-veces-mas-generoso-con-america-latina-que-con-wall-street/",
+   "seccion": "economia",
+   "puntos": 45,
+   "fecha": 1798033113
+  },
   {
    "id": "senal-93d21f659511",
    "tipo": "tendencia",
@@ -1861,21 +1876,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1797854848
-  },
-  {
-   "id": "diario-28855d93334c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Sube a 19 la cifra de muertos en Ecuador por lluvias de El Niño",
-   "texto": "Las inundaciones y deslaves provocados por el fenómeno de El Niño han causado víctimas mortales y daños materiales en varias provincias. Descubre por qué El Niño afecta así a la región.",
-   "foto": "media/diario-28855d93334c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Acento",
-   "url_fuente": "https://acento.com.do/rfi/aumenta-a-19-el-numero-de-muertos-en-el-oeste-de-ecuador-por-las-lluvias-asociadas-a-el-nino-9811509.html",
-   "seccion": "clima",
-   "puntos": 65,
-   "fecha": 1797854450
   }
  ]
 }
