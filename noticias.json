@@ -1,6 +1,21 @@
 {
- "actualizado": 1798042286,
+ "actualizado": 1798043571,
  "items": [
+  {
+   "id": "diario-f896eb5c8abd",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Republica Dominicana despliega 50,000 rescatistas en fiestas",
+   "texto": "El Centro de Operaciones de Emergencias puso en marcha el operativo Prevencion por la Vida en Republica Dominicana, desplegando 50376 voluntarios, 1389 puestos y 627 ambulancias por Navidad y Ano Nuevo.",
+   "foto": "media/diario-f896eb5c8abd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/nacional/2026/12/23/coe-despliega-operativo-prevencion-por-la-vida-en-festividades/3757187",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798043571
+  },
   {
    "id": "cand-6100",
    "tipo": "noticia",
@@ -1852,22 +1867,6 @@
    "seccion": "clima",
    "puntos": 78,
    "fecha": 1797881670
-  },
-  {
-   "id": "cand-6016",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "19 muertos, entre ellos 5 niños, por inundación repentina en la costa de Ecuador",
-   "texto": "🚨 A devastating flash flood has claimed 19 lives in coastal Ecuador. Emergency services are responding to the disaster in the Ecuadorean coastal region after heavy rains triggered the flood. This event shows why climate resilience is critical for vulnerable communities.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Costa de Ecuador, Ecuador — Dec 21, 2026\n\n🚨 Una devastadora inundación repentina cobra la vida de 19 personas en Ecuador. Los servicios de emergencia responden al desastre en la costa de Ecuador tras las intensas lluvias. Este suceso explica por qué la infraestructura ante desastres naturales es vital en zonas costeras.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Ecuador #FlashFlood #BreakingNews #brecheandot",
-   "foto": "media/cand-6016.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/DhOPiO1jAJO/"
-   },
-   "seccion": "clima",
-   "puntos": 85,
-   "fecha": 1797881661
   }
  ]
 }
