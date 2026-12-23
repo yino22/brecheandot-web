@@ -1,6 +1,21 @@
 {
- "actualizado": 1798046650,
+ "actualizado": 1798047881,
  "items": [
+  {
+   "id": "diario-bf2865edd2a9",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Clubes Savica y Antonio Guzman avanzan a la final del TBS Higuey",
+   "texto": "Jonathan Bello logró un triple-doble y Luis Morel anotó 38 puntos en el torneo de baloncesto superior TBS Higüey, donde los clubes Savica y Antonio Guzmán avanzaron a la serie final que inicia el 3 de enero.",
+   "foto": "media/diario-bf2865edd2a9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/23/savica-y-antonio-guzman-avanzan-a-la-final-del-tbs-higuey-2194847/",
+   "seccion": "deportes",
+   "puntos": 15,
+   "fecha": 1798047881
+  },
   {
    "id": "diario-afafb5b89902",
    "tipo": "noticia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797886384
-  },
-  {
-   "id": "senal-b719ff475b3b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "country music",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~1000+ busquedas. Relacionado: Country music and deer hunting collide as singer HARDY lands a monster buck this season",
-   "foto": "media/senal-b719ff475b3b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797885151
   }
  ]
 }
