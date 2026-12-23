@@ -1,6 +1,26 @@
 {
- "actualizado": 1798037143,
+ "actualizado": 1798038596,
  "items": [
+  {
+   "id": "cand-6101",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "ICE realiza redada en almacén de Nueva Jersey",
+   "texto": "🚨 Over two dozen undocumented workers were arrested in a massive ICE workplace raid in New Jersey. Immigration and Customs Enforcement carried out a large-scale enforcement operation at a liquor warehouse in New Jersey, resulting in more than twenty-five arrests. The operation highlights ongoing federal sweeps targeting businesses that hire undocumented labor. Why employers are the main focus of these recent workplace actions remains a key point in current immigration enforcement.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New Jersey, United States — Dec 23, 2026\n\n🚨 Más de dos docenas de indocumentados fueron arrestados en una masiva redada de ICE en Nueva Jersey. El Servicio de Inmigración y Control de Aduanas ejecutó una operación a gran escala en un almacén de bebidas en Nueva Jersey, resultando en más de veinticinco arrestos. La redada destaca los operativos federales dirigidos contra empresas que contratan mano de obra indocumentada. Por qué los empleadores son el blanco principal de estas acciones recientes es clave en la actual política migratoria.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #ICE #NewJersey #Immigration #brecheandot",
+   "foto": "media/cand-6101.jpg",
+   "video": "",
+   "youtube": "fhs28VqZyL4",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/30242088082076551/",
+    "facebook_news": "https://www.facebook.com/reel/1221149113918635/",
+    "instagram": "https://www.instagram.com/reel/DhS6eVvhGAO/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722515651306212621",
+    "youtube": "https://www.youtube.com/shorts/fhs28VqZyL4"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798038596
+  },
   {
    "id": "diario-af91b240835f",
    "tipo": "noticia",
@@ -1858,21 +1878,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797872959
-  },
-  {
-   "id": "diario-29135ec6bb40",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Carrie Ann Inaba abierta a nuevos jueces en Dancing with the Stars",
-   "texto": "La jueza Carrie Ann Inaba reveló que le encantaría recibir a nuevos panelistas en la competencia. Esto explica qué significa esto para el futuro del elenco de DWTS y la evolución del programa.",
-   "foto": "media/diario-29135ec6bb40.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438980/dwts-carrie-ann-inaba-welcomes-possibility-of-judges-table-changes?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 22,
-   "fecha": 1797870969
   }
  ]
 }
