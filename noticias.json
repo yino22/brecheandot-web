@@ -1,6 +1,21 @@
 {
- "actualizado": 1798053509,
+ "actualizado": 1798054816,
  "items": [
+  {
+   "id": "diario-f444e39e7fba",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Alerta por inundaciones en NYC en Navidad",
+   "texto": "Fuertes lluvias y riesgos de inundaciones afectan a la ciudad de Nueva York durante las celebraciones de Navidad, generando preocupación urgente para residentes en sótanos y viajeros.",
+   "foto": "media/diario-f444e39e7fba.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/23/nyc-en-alerta-por-fuertes-lluvias-e-inundaciones-durante-las-celebraciones-de-navidad/",
+   "seccion": "clima",
+   "puntos": 75,
+   "fecha": 1798054816
+  },
   {
    "id": "diario-a3a3d6002b1e",
    "tipo": "noticia",
@@ -1850,22 +1865,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797889539
-  },
-  {
-   "id": "cand-6041",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "BREAKING: An Indiana appeals court has overturned the convictions of Richard Allen, two years after he was found guilty in the 2017 killings of two eighth-grade Indiana girls. https://t.co/4xQC5SdEFJ",
-   "texto": "🚨 BREAKING: An Indiana appeals court has overturned the convictions of Richard Allen, two years after he was found guilty in the 2017 killings of two eighth-grade Indiana girls. https://t.co/4xQC5SdEFJ\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Dec 21, 2026",
-   "foto": "media/cand-6041.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/DhOeHXYjLUe/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797889362
   }
  ]
 }
