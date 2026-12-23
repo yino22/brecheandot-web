@@ -1,6 +1,21 @@
 {
- "actualizado": 1798049368,
+ "actualizado": 1798050919,
  "items": [
+  {
+   "id": "diario-118ff8138dcf",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "República Dominicana destinará 10.000 millones a obras locales en 2027",
+   "texto": "El presidente Luis Abinader anunció 10.000 millones de pesos adicionales para los gobiernos locales en 2027, destinados a aceras y camiones de basura. Entérate de qué significa esto para los servicios de los municipios dominicanos.",
+   "foto": "media/diario-118ff8138dcf.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/politica/gobierno/2026/12/23/fondos-del-gobierno-dominicano-para-mejoras-en-2027/3757298",
+   "seccion": "dominicana",
+   "puntos": 20,
+   "fecha": 1798050919
+  },
   {
    "id": "diario-e32fd1effd02",
    "tipo": "noticia",
@@ -1851,26 +1866,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797887613
-  },
-  {
-   "id": "cand-4928",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "If your car falls into water, you have one minute",
-   "texto": "If your car falls into water, you have one minute\n\nIf your car falls into a river or a lake, you have about one minute to get out. In University of Manitoba tests, the water reached the bottom of the side windows in only 15 to 63 seconds. Waiting for the car to fill up to equalize the pressure is a dangerous myth. The right order is: seat belts off, side window down, children first (oldest to youngest), and everyone out through the window. Do not fight the door, because water pressure holds it shut, and do not call emergency services before you get out. If the window will not roll down, break a tempered side window with an escape tool: the windshield is laminated and does not break that way, and in AAA testing no tool could break laminated glass. Check the label on your windows and keep the tool within reach. Once you reach shore, call 911 or your country's emergency number.\n\nDid you know you have to get out through the window and not wait for the car to fill up? Follow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n#LearningWithBrecheandot #Brecheandot #RoadSafety #CarInWater #Emergency #DrivingTips #Safety #LearnSomethingNew",
-   "foto": "media/cand-4928.jpg",
-   "video": "",
-   "youtube": "45wU4KdRZrg",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1223917973922370/",
-    "facebook_news": "https://www.facebook.com/reel/28450784884597696/",
-    "instagram": "https://www.instagram.com/reel/DhOZ6aRqy9F/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721865897102675213",
-    "youtube": "https://www.youtube.com/shorts/45wU4KdRZrg"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797887349
   }
  ]
 }
