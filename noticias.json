@@ -1,6 +1,21 @@
 {
- "actualizado": 1798010594,
+ "actualizado": 1798011826,
  "items": [
+  {
+   "id": "senal-d51576523141",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "letitia wright",
+   "texto": "La actriz Letitia Wright reveló que sus escenas de lucha para la próxima película Avengers: Doomsday fueron eliminadas del corte final.",
+   "foto": "media/senal-d51576523141.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://variety.com/2026/film/news/letitia-wright-avengers-doomsday-fight-scenes-cut-1236978417/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798011826
+  },
   {
    "id": "senal-c529e3c96521",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797830860
-  },
-  {
-   "id": "senal-5a639750289f",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "meg ryan",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Meg Ryan Haircuts That Just Didn't Work For The Icon",
-   "foto": "media/senal-5a639750289f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.glam.com/2334275/meg-ryan-haircuts-didnt-work-for-icon/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797829631
   }
  ]
 }
