@@ -1,6 +1,23 @@
 {
- "actualizado": 1797981051,
+ "actualizado": 1797988174,
  "items": [
+  {
+   "id": "cand-6096",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Reincidente detenido por la NYPD tras ataque en el metro de Harlem",
+   "texto": "🚨 Raw footage shows the moment NYPD officers rush to stop a violent subway assault in Harlem. On Monday night, NYPD officers rushed onto a Harlem subway platform to pull a violent repeat offender off a 29-year-old woman after a brutal assault. The suspect, who had been previously freed without bail, was quickly tackled and secured by police at the scene. This incident highlights ongoing concerns regarding repeat offenders in the New York City subway system.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, United States — Dec 22, 2026\n\n🚨 Imágenes muestran el momento en que agentes de la NYPD detienen un violento ataque en el metro de Harlem. El lunes por la noche, agentes de la NYPD irrumpieron en un andén del metro de Harlem para apartar a un violento delincuente reincidente de una mujer de 29 años tras un brutal ataque. El sospechoso, que había sido liberado previamente sin fianza, fue interceptado y sometido rápidamente por la policía en el lugar. Este incidente resalta las crecientes preocupaciones sobre la seguridad y el manejo de reincidentes en el sistema de transporte de Nueva York.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#HarlemSubway #NYPD #NewYorkNews #brecheandot",
+   "foto": "media/cand-6096.jpg",
+   "video": "media/cand-6096.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1557215349628279/",
+    "facebook_news": "https://www.facebook.com/reel/1851513926060911/"
+   },
+   "seccion": "nueva-york",
+   "puntos": null,
+   "fecha": 1797988173
+  },
   {
    "id": "cand-6095",
    "tipo": "noticia",
@@ -1856,21 +1873,6 @@
    "seccion": "nueva-york",
    "puntos": 65,
    "fecha": 1797819893
-  },
-  {
-   "id": "diario-49bdeeb39d89",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Deuda comercial de PDVSA debería ir tras los bonistas, según economista",
-   "texto": "El economista Daniel Cadenas propone cinco niveles para renegociar los pasivos de Venezuela. Entiende qué significa esto para la deuda de PDVSA y los acreedores internacionales.",
-   "foto": "media/diario-49bdeeb39d89.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/venezuela/la-deuda-comercial-de-pdvsa-deberia-quedar-detras-de-los-bonistas-en-una-reestructuracion-economista/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1797817999
   }
  ]
 }
