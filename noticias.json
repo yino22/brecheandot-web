@@ -1,6 +1,21 @@
 {
- "actualizado": 1798006806,
+ "actualizado": 1798008037,
  "items": [
+  {
+   "id": "senal-860d91e6b69b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "silksong steelslayer",
+   "texto": "Se ha anunciado un segundo contenido descargable gratuito para Hollow Knight: Silksong, cuyo lanzamiento está previsto para el año 2027.",
+   "foto": "media/senal-860d91e6b69b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798008037
+  },
   {
    "id": "senal-039a0eb7a226",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "economia",
    "puntos": 68,
    "fecha": 1797827116
-  },
-  {
-   "id": "diario-325e162bfc82",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Al menos 12 muertos por fuertes lluvias y deslaves en Ecuador",
-   "texto": "Equipos de emergencia buscan sobrevivientes tras las intensas lluvias que causaron inundaciones en varias provincias. Entiende por qué estos deslaves en Ecuador son cada vez más frecuentes en temporada de lluvias.",
-   "foto": "media/diario-325e162bfc82.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/internacional/video/las-lluvias-torrenciales-provocan-inundaciones-y-deslaves-que-dejan-al-menos-12-muertos-en-ecuador-tmvo13256447",
-   "seccion": "clima",
-   "puntos": 82,
-   "fecha": 1797825358
   }
  ]
 }
