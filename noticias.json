@@ -1,6 +1,26 @@
 {
- "actualizado": 1798056163,
+ "actualizado": 1798056673,
  "items": [
+  {
+   "id": "cand-6104",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Ventisca atrapa vehículos en carretera de Iowa",
+   "texto": "🚨 Over 20 vehicles were left stranded after a massive winter storm hit Iowa. A severe blizzard on Highway 92 near Winterset, Iowa, trapped more than 20 cars and trucks in deep snow accumulation. Storm chasers on the scene intervened to assist stranded drivers and help them escape the snowdrifts. This winter storm in Iowa highlights how extreme weather impacts road safety during severe blizzard conditions.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Winterset, Iowa, Estados Unidos — Dec 23, 2026\n\n🚨 Más de 20 vehículos quedaron varados tras una fuerte tormenta invernal en Iowa. Una fuerte ventisca en la carretera 92, cerca de Winterset, Iowa, atrapó a más de 20 automóviles y camiones entre la acumulación de nieve. Cazadores de tormentas intervinieron en el lugar para socorrer a los conductores atrapados y ayudarlos a salir. Esta tormenta invernal en Iowa muestra cómo el clima extremo afecta la seguridad vial durante condiciones de ventisca severa.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Iowa #Blizzard #WinterStorm #brecheandot",
+   "foto": "media/cand-6104.jpg",
+   "video": "",
+   "youtube": "rJm5UxEsOB8",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/2652283688528951/",
+    "facebook_news": "https://www.facebook.com/watch/?v=1192589823694930",
+    "instagram": "https://www.instagram.com/reel/DhTc89ux-Yp/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722593453875399950",
+    "youtube": "https://www.youtube.com/shorts/rJm5UxEsOB8"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798056673
+  },
   {
    "id": "diario-669a199e3247",
    "tipo": "noticia",
@@ -1849,21 +1869,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797892018
-  },
-  {
-   "id": "senal-1b7ddab8f102",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "kevin durant",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~5000+ busquedas. Relacionado: Kevin Durant Wants The Whole Game On The Table After Toronto Loss",
-   "foto": "media/senal-1b7ddab8f102.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nba/articles/kevin-durant-wants-whole-game-210511534.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797890077
   }
  ]
 }
