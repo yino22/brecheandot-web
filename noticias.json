@@ -1,6 +1,21 @@
 {
- "actualizado": 1798027717,
+ "actualizado": 1798027938,
  "items": [
+  {
+   "id": "senal-e29ca6120c9b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "jamie raskin",
+   "texto": "El representante demócrata Jamie Raskin instó a figuras del movimiento MAGA a preservar pruebas ante las inminentes investigaciones por corrupción que planea lanzar su partido.",
+   "foto": "media/senal-e29ca6120c9b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798027938
+  },
   {
    "id": "cand-6098",
    "tipo": "noticia",
@@ -1861,21 +1876,6 @@
    "seccion": "economia",
    "puntos": 15,
    "fecha": 1797850568
-  },
-  {
-   "id": "diario-f3f095936d3b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Macron visita tropas en Líbano ante creciente tensión con Hezbolá",
-   "texto": "Emmanuel Macron supervisa la misión de paz de la ONU (FINUL) en la frontera sur. Descubre qué significa esto para la estabilidad en Medio Oriente y el papel de Francia en el conflicto.",
-   "foto": "media/diario-f3f095936d3b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Acento",
-   "url_fuente": "https://acento.com.do/rfi/macron-visita-a-los-soldados-franceses-en-libano-en-plena-tension-por-las-movilizaciones-de-hezbola-9811512.html",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1797848149
   }
  ]
 }
