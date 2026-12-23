@@ -1,6 +1,21 @@
 {
- "actualizado": 1798008037,
+ "actualizado": 1798009272,
  "items": [
+  {
+   "id": "senal-c904d6414cea",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "namor",
+   "texto": "El actor Tenoch Huerta abordó la conexión de su personaje Namor con los X-Men de cara a su participación en la película 'Avengers: Doomsday'.",
+   "foto": "media/senal-c904d6414cea.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://movieweb.com/mcu-namor-x-men/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798009272
+  },
   {
    "id": "senal-860d91e6b69b",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "nueva-york",
    "puntos": 42,
    "fecha": 1797828426
-  },
-  {
-   "id": "diario-137e3d217093",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Ucrania ataca la refinería de Ilsky en el sur de Rusia",
-   "texto": "Ucrania atacó la refinería de Ilsky por tercera vez en un mes, impactando la infraestructura energética rusa. Descubre qué significa esto para los precios del diésel y el suministro global de combustible.",
-   "foto": "media/diario-137e3d217093.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/actualidad/ucrania-afirma-haber-atacado-la-refineria-de-ilsky-en-el-sur-de-rusia/",
-   "seccion": "economia",
-   "puntos": 68,
-   "fecha": 1797827116
   }
  ]
 }
