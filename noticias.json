@@ -1,6 +1,21 @@
 {
- "actualizado": 1798033113,
+ "actualizado": 1798034407,
  "items": [
+  {
+   "id": "diario-bc8dbea3fcc9",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Milei posterga el aumento de impuestos a los combustibles hasta 2027",
+   "texto": "El gobierno de Argentina postergó los impuestos a los combustibles hasta febrero de 2027 para frenar la inflación. Entérate qué significa esto para el precio de la nafta y por qué Milei tomó esta medida.",
+   "foto": "media/diario-bc8dbea3fcc9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-vuelve-a-postergar-el-aumento-de-impuestos-a-los-combustibles-para-contener-la-inflacion/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798034407
+  },
   {
    "id": "diario-e124f425ed63",
    "tipo": "noticia",
@@ -1856,26 +1871,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1797857448
-  },
-  {
-   "id": "cand-6005",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Hombres enmascarados saltan los tornos en el metro de Nueva York",
-   "texto": "🚨 A group of masked individuals was caught on camera jumping turnstiles inside an NYC subway station. More than half a dozen individuals wearing face coverings bypassed payment gates at an NYC subway station in New York City. The footage has heightened concerns over commuter safety and MTA fare evasion enforcement. What this means for subway security is renewed scrutiny over policing and surveillance across the city's transit network.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Nueva York, Estados Unidos — Dec 20, 2026\n\n🚨 Un grupo de hombres enmascarados fue captado saltando los tornos en una estación del metro de Nueva York. Más de media docena de personas con el rostro cubierto evadieron el pasaje al saltar al unísono los tornos de una estación del metro de Nueva York. El incidente ha despertado inquietud sobre el control del transporte público y la seguridad de los usuarios. Qué significa esto para la seguridad en el metro es una mayor atención al debate sobre la vigilancia y la evasión de tarifas en la red de NYC.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#NYCSubway #NewYork #FareEvasion #brecheandot",
-   "foto": "media/cand-6005.jpg",
-   "video": "",
-   "youtube": "nApk0OQ0MCU",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1716402036636592/",
-    "facebook_news": "https://www.facebook.com/reel/1096895190031703/",
-    "instagram": "https://www.instagram.com/reel/DhNcC-chizv/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721726479716879629",
-    "youtube": "https://www.youtube.com/shorts/nApk0OQ0MCU"
-   },
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1797854848
   }
  ]
 }
