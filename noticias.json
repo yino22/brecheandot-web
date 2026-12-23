@@ -1,6 +1,21 @@
 {
- "actualizado": 1798020560,
+ "actualizado": 1798021790,
  "items": [
+  {
+   "id": "senal-c5aacc8bf427",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "grindr",
+   "texto": "Las líneas de ayuda para víctimas de violación se han visto inundadas de llamadas tras el caso de Joanne Young vinculado a la aplicación Grindr.",
+   "foto": "media/senal-c5aacc8bf427.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798021790
+  },
   {
    "id": "senal-53a44d1bc421",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797840689
-  },
-  {
-   "id": "senal-a92a02a4b1f1",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "galactus",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Marvel Just Gave Galactus' Boss His Own Silver Surfer",
-   "foto": "media/senal-a92a02a4b1f1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797839460
   }
  ]
 }
