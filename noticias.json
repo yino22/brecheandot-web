@@ -1,6 +1,21 @@
 {
- "actualizado": 1798061288,
+ "actualizado": 1798062614,
  "items": [
+  {
+   "id": "diario-2abf66209a2a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York autoriza la venta de gas pimienta en más tiendas",
+   "texto": "Una reforma amplía la venta legal de gas pimienta en más comercios de Nueva York, estableciendo requisitos de edad, verificación de antecedentes penales y topes de compra. Te contamos cómo funciona la nueva ley para la defensa personal.",
+   "foto": "media/diario-2abf66209a2a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/23/nueva-york-permite-comprar-gas-pimienta-en-mas-tiendas-que-cambia-con-la-nueva-ley/",
+   "seccion": "nueva-york",
+   "puntos": 32,
+   "fecha": 1798062614
+  },
   {
    "id": "diario-9b044f28e0dd",
    "tipo": "noticia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797906888
-  },
-  {
-   "id": "diario-5dc2cbc27e5d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "EEUU restringe entrada a caribeños vinculados al Partido Comunista Chino",
-   "texto": "Restricciones de visado de EEUU afectan a ciudadanos caribeños con vínculos al Partido Comunista Chino. Por qué esto importa para la diplomacia regional.",
-   "foto": "media/diario-5dc2cbc27e5d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/las-mundiales/ee-uu/20261221/eeuu-restringe-entrada-ciudadanos-caribenos-relaciona-partido-comunista-chino_934607.html",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1797906531
   }
  ]
 }
