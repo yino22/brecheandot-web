@@ -1,6 +1,26 @@
 {
- "actualizado": 1798035634,
+ "actualizado": 1798035651,
  "items": [
+  {
+   "id": "cand-6099",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Auto volcado con las luces encendidas",
+   "texto": "🚨 How do you miss a car flipped upside down right in front of you? A vehicle was captured flipped upside down on the road while its headlights remained brightly illuminated. The alarming traffic incident has sparked widespread discussion online about road visibility and potential driver distraction. Why distracted driving leads to severe accidents remains a critical concern for road safety experts.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Unknown location — Dec 23, 2026\n\n🚨 ¿Cómo no vas a ver un auto volcado justo enfrente de ti? Un vehículo fue captado volcado en medio de la vía mientras sus luces delanteras permanecían encendidas. El alarmante incidente de tránsito ha generado debate en línea sobre la visibilidad en las vías y la posible distracción al volante. Por qué la distracción al conducir provoca accidentes graves sigue siendo una preocupación central para los expertos en seguridad vial.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #CarAccident #TrafficSafety #brecheandot",
+   "foto": "media/cand-6099.jpg",
+   "video": "",
+   "youtube": "MVKZh9LW3Bo",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1201747115532245/",
+    "facebook_news": "https://www.facebook.com/reel/1719433632865243/",
+    "instagram": "https://www.instagram.com/reel/DhS020ghl6V/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722502947644427533",
+    "youtube": "https://www.youtube.com/shorts/MVKZh9LW3Bo"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798035650
+  },
   {
    "id": "diario-7b0a6139bdc9",
    "tipo": "noticia",
@@ -1857,25 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797862701
-  },
-  {
-   "id": "cand-4585",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "¿Cómo nació la radio? 📻 En 1887, Heinrich Hertz demostró que existían las ondas invisibles que Maxwell había predicho. E",
-   "texto": "¿Cómo nació la radio? 📻 En 1887, Heinrich Hertz demostró que existían las ondas invisibles que Maxwell había predicho. En 1895, Guglielmo Marconi las convirtió en mensajes sin cables, y el 12 de diciembre de 1901 envió la letra S en código Morse a través del Atlántico, desde Cornualles hasta Terranova. En 1906, Reginald Fessenden transmitió la primera voz y música por radio, y en 1920 la radio entró en todas las casas. Hoy, esas mismas ondas llevan la música, las noticias y las voces a todos los rincones del mundo. 📚 Aprendiendo con Brecheandot\n\n#AprendiendoConBrecheandot #LaRadio #GuglielmoMarconi #Historia #Inventos #Ciencia #BRECHEANDOT\n\n¿Te imaginas un mundo sin radio? ¡Déjame tu opinión en los comentarios!\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.",
-   "foto": "media/cand-4585.jpg",
-   "video": "",
-   "youtube": "ALj4GKmD5Dg",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1722668965937919/",
-    "facebook_news": "https://www.facebook.com/reel/2412941779517066/",
-    "instagram": "https://www.instagram.com/reel/DhNp5xbRUjc/",
-    "youtube": "https://www.youtube.com/shorts/ALj4GKmD5Dg"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797862209
   }
  ]
 }
