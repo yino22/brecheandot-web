@@ -1,6 +1,21 @@
 {
- "actualizado": 1798026691,
+ "actualizado": 1798026710,
  "items": [
+  {
+   "id": "senal-d897c4773501",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "날씨",
+   "texto": "Se pronostica precaución en los traslados matutinos de Nochebuena debido a la presencia de densa niebla, mientras que se esperan lluvias en la región de Jeju y en el sur del país.",
+   "foto": "media/senal-d897c4773501.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://biz.chosun.com/topics/topics_social/2026/12/23/GL57E4F4F5EYHL5XSXSUNO2PJQ/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798026710
+  },
   {
    "id": "cand-6097",
    "tipo": "noticia",
@@ -1861,21 +1876,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1797847686
-  },
-  {
-   "id": "diario-3ae6787cc9da",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Argentina activa swap con China por US$1.800 millones para pagar deuda",
-   "texto": "El ministro Luis Caputo confirmó que el Banco Central de China desembolsó 1.800 millones de dólares. Esta medida explica por qué Argentina utiliza el swap de divisas para sus reservas y qué significa esto para el programa financiero 2027.",
-   "foto": "media/diario-3ae6787cc9da.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/caputo-suma-dolares-para-enero-y-apela-al-swap-con-china-para-cerrar-el-programa-financiero-2027/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1797846910
   }
  ]
 }
