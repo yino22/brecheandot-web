@@ -1,6 +1,26 @@
 {
- "actualizado": 1798060582,
+ "actualizado": 1798061223,
  "items": [
+  {
+   "id": "cand-6103",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Rusia golpea a Ucrania con mortales ataques antes del alto el fuego",
+   "texto": "🚨 At least 14 people are dead after massive strikes hit Ukraine just hours before a Christmas ceasefire. Russia launched a massive wave of missiles and drones targeting Kyiv, Zaporizhzhia, and other Ukrainian regions, resulting in at least 14 deaths and severe infrastructure damage. Moscow stated that the targets included military, energy, and port sites. This escalation occurred just hours before a planned Christmas ceasefire.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Kyiv and Zaporizhzhia, Ukraine — Dec 23, 2026\n\n🚨 Al menos 14 muertos tras fuertes ataques en Ucrania horas antes del alto el fuego navideño. Rusia lanzó una masiva oleada de misiles y drones contra Kiev, Zaporiyia y otras regiones ucranianas, dejando al menos 14 muertos y graves daños en infraestructuras. Moscú afirmó que los objetivos incluyeron instalaciones militares, energéticas y portuarias. Esta escalada ocurrió pocas horas antes de un alto el fuego navideño previsto.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ukraine #Russia #brecheandot",
+   "foto": "media/cand-6103.jpg",
+   "video": "",
+   "youtube": "EJAHr00B2TU",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1182715590840763/",
+    "facebook_news": "https://www.facebook.com/reel/4561476704166239/",
+    "instagram": "https://www.instagram.com/reel/DhTlpeFMfKA/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722612871615548686",
+    "youtube": "https://www.youtube.com/shorts/EJAHr00B2TU"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798061223
+  },
   {
    "id": "cand-4580",
    "tipo": "noticia",
@@ -1854,21 +1874,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797896482
-  },
-  {
-   "id": "senal-46c67780ccb3",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "knicks vs cavaliers",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~10000+ busquedas. Relacionado: Cavs score, live updates vs. Knicks, injury news, starters, highlights",
-   "foto": "media/senal-46c67780ccb3.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nba/articles/cavs-score-live-updates-vs-230052877.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797895714
   }
  ]
 }
