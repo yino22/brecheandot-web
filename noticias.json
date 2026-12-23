@@ -1,6 +1,21 @@
 {
- "actualizado": 1797988417,
+ "actualizado": 1798003026,
  "items": [
+  {
+   "id": "senal-6c691e7b8b9b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "david letterman",
+   "texto": "El legendario presentador de televisión David Letterman ha acaparado la atención del público tras conocerse nuevos detalles sobre su único hijo, Harry Letterman.",
+   "foto": "media/senal-6c691e7b8b9b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.instyle.com/david-letterman-son-harry-12402509",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798003026
+  },
   {
    "id": "cand-6096",
    "tipo": "noticia",
@@ -1857,21 +1872,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1797821777
-  },
-  {
-   "id": "diario-023dcb342fc8",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Despiden a médico de NY por dar fármacos a embarazadas sin permiso",
-   "texto": "Autoridades de Nueva York despidieron a un médico tras descubrirse que administró fármacos no autorizados a mujeres embarazadas. Qué significa esto para la seguridad del paciente y los derechos de las embarazadas.",
-   "foto": "media/diario-023dcb342fc8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/medico-nueva-york-despedido-administrar-farmacos-pacientes-embarazadas-rcna615677",
-   "seccion": "nueva-york",
-   "puntos": 65,
-   "fecha": 1797819893
   }
  ]
 }
