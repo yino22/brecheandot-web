@@ -1,6 +1,21 @@
 {
- "actualizado": 1798009272,
+ "actualizado": 1798010594,
  "items": [
+  {
+   "id": "senal-c529e3c96521",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "pregnancy",
+   "texto": "El coreógrafo de Taylor Swift respondió de manera evasiva a los rumores sobre un presunto embarazo de la cantante, señalando que no puede dar declaraciones al respecto.",
+   "foto": "media/senal-c529e3c96521.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://ew.com/taylor-swift-choreographer-addresses-pregnancy-rumors-12407658",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798010594
+  },
   {
    "id": "senal-c904d6414cea",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797829631
-  },
-  {
-   "id": "diario-1405964fb956",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Gobiernos de NY demandan a Trump por renombrar el lago Ontario",
-   "texto": "Autoridades locales del norte de Nueva York han iniciado acciones legales contra Donald Trump por la designación oficial del lago Ontario. Esta demanda explica por qué el cambio de nombre se está disputando en una corte federal.",
-   "foto": "media/diario-1405964fb956.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/noticias/eeuu/dos-gobiernos-del-norte-del-estado-de-nueva-york-demandan-a-trump-por-renombrar-el-lago-ontario-b3106106.html",
-   "seccion": "nueva-york",
-   "puntos": 42,
-   "fecha": 1797828426
   }
  ]
 }
