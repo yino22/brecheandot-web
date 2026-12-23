@@ -1,6 +1,21 @@
 {
- "actualizado": 1798057419,
+ "actualizado": 1798058671,
  "items": [
+  {
+   "id": "diario-de0b90c0d088",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Médicos con libertad pasarán la Navidad en prisión",
+   "texto": "Médicos en República Dominicana como Isabel Heredia Vallejo seguirán en prisión esta Navidad porque el Ministerio Público no procesó su liberación el 23 de diciembre. Por qué los trámites judiciales retrasan las libertades.",
+   "foto": "media/diario-de0b90c0d088.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/justicia/2026/12/23/medicos-favorecidos-con-libertad-pasaran-la-navidad-en-prision/3757399",
+   "seccion": "dominicana",
+   "puntos": 25,
+   "fecha": 1798058668
+  },
   {
    "id": "diario-da54f13bb912",
    "tipo": "noticia",
@@ -1849,26 +1864,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797893251
-  },
-  {
-   "id": "cand-6007",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Osos y avionetas comparten una playa en una escena típica de Alaska",
-   "texto": "🚨 Just another routine day in Alaska: wild bears and bush planes sharing the same beach. Footage shared by Brooke Little Bear captures bears casually wandering along a coastal shoreline right next to parked bush planes in Alaska. Coastal tidal flats frequently serve as natural runways for backcountry pilots and tour groups, showing why wildlife encounters are a routine part of wilderness travel in the state.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Alaska, Estados Unidos — Dec 20, 2026\n\n🚨 Un día cualquiera en Alaska: enormes osos y avionetas conviviendo en la misma orilla. Un video grabado por Brooke Little Bear muestra a varios osos paseando tranquilamente por la playa junto a avionetas utilitarias estacionadas en Alaska. Las orillas de marea baja suelen utilizarse habitualmente como pistas de aterrizaje en zonas remotas, lo que explica por qué la aviación rural y la fauna salvaje conviven de manera tan cotidiana en la región.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Alaska #BushPlane #Wildlife #brecheandot",
-   "foto": "media/cand-6007.jpg",
-   "video": "",
-   "youtube": "DDfhBa6C9-Y",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/2247336089528502/",
-    "facebook_news": "https://www.facebook.com/reel/1513281770752521/",
-    "instagram": "https://www.instagram.com/reel/DhOkThIucMh/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721889079968795917",
-    "youtube": "https://www.youtube.com/shorts/DDfhBa6C9-Y"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797892732
   }
  ]
 }
