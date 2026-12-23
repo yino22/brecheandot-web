@@ -1,6 +1,21 @@
 {
- "actualizado": 1798004254,
+ "actualizado": 1798005578,
  "items": [
+  {
+   "id": "senal-232cde5c6f7d",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "rosalia",
+   "texto": "Se ha revelado la compleja campaña promocional detrás de 'Lux', el álbum orquestal de Rosalía que se perfila como un fuerte contendiente para los premios Grammy.",
+   "foto": "media/senal-232cde5c6f7d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798005578
+  },
   {
    "id": "senal-3bbc475e5ec8",
    "tipo": "tendencia",
@@ -1856,22 +1871,6 @@
    "seccion": "dominicana",
    "puntos": 38,
    "fecha": 1797823535
-  },
-  {
-   "id": "cand-6010",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Niño de 13 años huye de la policía en auto robado con 3 llantas ponchadas",
-   "texto": "🚨 A 13-year-old led police on a dangerous chase through Connecticut in a stolen car. The young driver performed donuts on the New Haven Green and drove the wrong way while fleeing local police. Officers deployed spike strips that blew out three tires, but the juvenile continued driving the stolen vehicle. Here is why juvenile car theft and dangerous police chases are raising concern in New Haven.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New Haven, Estados Unidos — Dec 21, 2026\n\n🚨 Un menor de 13 años protagonizó una peligrosa persecución policial a bordo de un auto robado. El menor realizó maniobras peligrosas en el parque New Haven Green y condujo en sentido contrario para evadir a las autoridades. La policía utilizó tiras de clavos que destruyeron tres neumáticos, pero el joven continuó su marcha. Te explicamos por qué el robo de autos por parte de menores preocupa a la policía de Connecticut.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#NewHaven #PoliceChase #USNews #brecheandot",
-   "foto": "media/cand-6010.jpg",
-   "video": "media/cand-6010.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhMfylrBg9X/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797822999
   }
  ]
 }
