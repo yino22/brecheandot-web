@@ -1,6 +1,21 @@
 {
- "actualizado": 1798021790,
+ "actualizado": 1798023020,
  "items": [
+  {
+   "id": "senal-53266e552a45",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "melbourne united",
+   "texto": "La emisora JOY se trasladó a Bendigo para cubrir la jornada especial de la Pride Round del equipo de baloncesto Melbourne United.",
+   "foto": "media/senal-53266e552a45.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://joy.org.au/blog/2026/12/joy-heads-to-bendigo-for-melbourne-uniteds-pride-round/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798023020
+  },
   {
    "id": "senal-c5aacc8bf427",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797841916
-  },
-  {
-   "id": "senal-cadba9918c39",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nvidia stock unusual market trend",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
-   "foto": "media/senal-cadba9918c39.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797840689
   }
  ]
 }
