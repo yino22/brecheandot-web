@@ -1,6 +1,21 @@
 {
- "actualizado": 1798047881,
+ "actualizado": 1798049368,
  "items": [
+  {
+   "id": "diario-e32fd1effd02",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "50 Cent recibe el perdón oficial en NY por delitos de 1994",
+   "texto": "La gobernadora de Nueva York, Kathy Hochul, otorgó un perdón al rapero Curtis Jackson, conocido como 50 Cent, por sus delitos de drogas de 1994. Te contamos qué significa esto para el artista y sus antecedentes.",
+   "foto": "media/diario-e32fd1effd02.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439047/50-cent-reacts-to-kathy-hochul-pardoning-him-for-past-drug-conviction?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 48,
+   "fecha": 1798049367
+  },
   {
    "id": "diario-bf2865edd2a9",
    "tipo": "noticia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797887349
-  },
-  {
-   "id": "senal-17b9be41d9b1",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "kanye west",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Kanye West & Bianca Censori: Inside Lavish Vow Renewal Ceremony",
-   "foto": "media/senal-17b9be41d9b1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.tmz.com/2026/12/21/kanye-west-and-bianca-censori-inside-vow-renewal-ceremony/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797886384
   }
  ]
 }
