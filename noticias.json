@@ -1,6 +1,21 @@
 {
- "actualizado": 1798038954,
+ "actualizado": 1798040620,
  "items": [
+  {
+   "id": "diario-c7b0ab82ec8a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Horarios de Wall Street en Navidad: asi operaran S&P 500 y Nasdaq",
+   "texto": "La Bolsa de Nueva York y el Nasdaq redujeron su jornada en Nochebuena, afectando opciones y sesiones extendidas. Aqui te explicamos como funciona el mercado en dias festivos.",
+   "foto": "media/diario-c7b0ab82ec8a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/como-operara-wall-street-el-24-y-25-de-diciembre-asi-funcionaran-el-sp-500-nasdaq-y-dow-jones/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798040620
+  },
   {
    "id": "diario-8ad10a9a0413",
    "tipo": "noticia",
@@ -1853,26 +1868,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797876652
-  },
-  {
-   "id": "cand-6002",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Se rompe de repente atasco de hielo en el río Kargaly de Almaty",
-   "texto": "🚨 A sudden ice jam rupture unleashed a powerful surge of frozen debris down a river in Kazakhstan. In the Nauryzbay district of Almaty, Kazakhstan, a sudden break in an ice jam along the Kargaly River sent massive blocks of ice and slush rushing down the riverbed. The incident caused rapid ice movement through the channel, drawing widespread attention to the natural event. Understanding why river ice jams break is essential for mountain communities monitoring sudden changes in river flow and potential overflow risks.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Distrito de Nauryzbay, Almaty, Kazajistán — Dec 20, 2026\n\n🚨 La ruptura repentina de un atasco de hielo provocó una violenta corriente congelada en Kazajistán. En el distrito de Nauryzbay de Almaty, Kazajistán, una acumulación congelada en el río Kargaly cedió de forma repentina, arrastrando grandes bloques de hielo y aguanieve a gran velocidad por el cauce. Las impresionantes imágenes registraron el violento desplazamiento de la masa gélida a lo largo de la cuenca. Explicado fácil, por qué se rompen estos atascos de hielo responde a la presión acumulada del caudal, un fenómeno que obliga a monitorear el cauce para prevenir inundaciones en zonas bajas.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Kazajistan #Almaty #IceJam #Naturaleza #brecheandot",
-   "foto": "media/cand-6002.jpg",
-   "video": "",
-   "youtube": "VrXze2wszWI",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1489715646615622/",
-    "facebook_news": "https://www.facebook.com/reel/1217490027896313/",
-    "instagram": "https://www.instagram.com/reel/DhN-ldDhy-N/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7721804365547293966",
-    "youtube": "https://www.youtube.com/shorts/VrXze2wszWI"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797872959
   }
  ]
 }
