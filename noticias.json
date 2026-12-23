@@ -1,6 +1,21 @@
 {
- "actualizado": 1798024248,
+ "actualizado": 1798025478,
  "items": [
+  {
+   "id": "senal-8d1fc656c3d4",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "flightaware",
+   "texto": "Se registraron decenas de retrasos en los vuelos del Aeropuerto Internacional de Reno-Tahoe este lunes, como consecuencia de los fuertes vientos registrados durante el domingo.",
+   "foto": "media/senal-8d1fc656c3d4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://mynews4.com/news/local/dozens-of-flight-delays-reported-monday-after-sundays-high-winds-at-reno-tahoe-airport",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798025478
+  },
   {
    "id": "senal-958cd2b83aeb",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "deportes",
    "puntos": 65,
    "fecha": 1797844534
-  },
-  {
-   "id": "senal-4ff20a4aec17",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "trump immigration",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Nation's Net International Migration Hits Historic Low",
-   "foto": "media/senal-4ff20a4aec17.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797843148
   }
  ]
 }
