@@ -1,6 +1,21 @@
 {
- "actualizado": 1798058671,
+ "actualizado": 1798060027,
  "items": [
+  {
+   "id": "diario-d4e60cb8cc5a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Wall Street repunta antes de Navidad gracias a las tecnológicas",
+   "texto": "El repunte de las acciones tecnológicas y el consumo en Estados Unidos impulsaron los índices de Wall Street antes de las fiestas. Qué significa esto para la economía es un respiro alcista pese a las expectativas de tasas de la Reserva Federal.",
+   "foto": "media/diario-d4e60cb8cc5a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798060027
+  },
   {
    "id": "diario-de0b90c0d088",
    "tipo": "noticia",
@@ -1849,21 +1864,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797894483
-  },
-  {
-   "id": "senal-0c7fcc71013e",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "court",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~2000+ busquedas. Relacionado: Supreme Court’s treatment of Carroll and commandments cases reveals its priorities",
-   "foto": "media/senal-0c7fcc71013e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.ms.now/deadline-white-house/deadline-legal-blog/supreme-court-e-jean-carroll-ten-commandments-priorities",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797893251
   }
  ]
 }
