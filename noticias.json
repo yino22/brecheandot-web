@@ -1,6 +1,21 @@
 {
- "actualizado": 1798003026,
+ "actualizado": 1798004254,
  "items": [
+  {
+   "id": "senal-3bbc475e5ec8",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "usc basketball",
+   "texto": "Jalen Cox encestó una difícil bandeja para ampliar la ventaja de USC sobre Western Michigan en el partido de baloncesto universitario.",
+   "foto": "media/senal-3bbc475e5ec8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/video/6410076563112",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798004254
+  },
   {
    "id": "senal-6c691e7b8b9b",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797822999
-  },
-  {
-   "id": "diario-34a3391dbfc1",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Ejecutivo de Goldman Sachs anticipa alza de acciones y caída del petróleo en 2027",
-   "texto": "Ashok Varadhan de Goldman Sachs prevé un dólar fuerte y el crudo volviendo a niveles previos al conflicto. Entiende por qué bajaría el petróleo y qué significa esto para la economía global y tus inversiones.",
-   "foto": "media/diario-34a3391dbfc1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/ejecutivo-clave-de-goldman-sachs-anticipa-un-alza-de-bonos-y-acciones-y-una-caida-del-petroleo-en-2027/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1797821777
   }
  ]
 }
