@@ -1,6 +1,21 @@
 {
- "actualizado": 1798011826,
+ "actualizado": 1798013056,
  "items": [
+  {
+   "id": "senal-a1c1c2cbb0f8",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "covid test",
+   "texto": "Un residente de Cape Coral lleva dos meses enfermo a pesar de haber dado negativo en las pruebas de gripe y COVID, mientras el sistema de salud Lee Health registra la circulación de varios virus.",
+   "foto": "media/senal-a1c1c2cbb0f8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.gulfcoastnewsnow.com/article/cape-coral-mystery-cold-negative-flu-covid-tests/74746594",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798013056
+  },
   {
    "id": "senal-d51576523141",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797832090
-  },
-  {
-   "id": "senal-417185fb6bc8",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "pge power outage",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Power outage affects several PG&E customers in San Francisco",
-   "foto": "media/senal-417185fb6bc8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.nbcbayarea.com/news/local/power-outage-san-francisco-pge/4193824/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797830860
   }
  ]
 }
