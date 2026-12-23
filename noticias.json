@@ -1,6 +1,21 @@
 {
- "actualizado": 1798014287,
+ "actualizado": 1798015515,
  "items": [
+  {
+   "id": "senal-a4b5ceae4b1f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "centerpoint outage",
+   "texto": "CenterPoint activó su Centro de Operaciones de Emergencia y desplegó a casi 1.400 cuadrillas para atender el corte de servicio.",
+   "foto": "media/senal-a4b5ceae4b1f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.fox26houston.com/news/centerpoint-emergency-operations-center-severe-weather-12-22-2026",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798015515
+  },
   {
    "id": "senal-4c494c7da7a9",
    "tipo": "tendencia",
@@ -1856,21 +1871,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797834548
-  },
-  {
-   "id": "senal-ac24cff05aa7",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nz vs aus",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Australia v New Zealand: second men’s Test, day five – live",
-   "foto": "media/senal-ac24cff05aa7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797833319
   }
  ]
 }
