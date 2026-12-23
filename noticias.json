@@ -1,6 +1,21 @@
 {
- "actualizado": 1798061223,
+ "actualizado": 1798061288,
  "items": [
+  {
+   "id": "diario-9b044f28e0dd",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cruz Roja entrega tanques de agua en Cuba tras el huracán Melissa",
+   "texto": "La Cruz Roja Internacional entregó tanques de agua a residentes de Holguín afectados por el huracán Melissa. Conoce qué significa esto para la recuperación de Cuba tras el desastre.",
+   "foto": "media/diario-9b044f28e0dd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/mundo/mundo-general/2026/12/23/cruz-roja-entrega-tanques-de-agua-a-damnificados-por-melissa-en-holguin-2195127/",
+   "seccion": "clima",
+   "puntos": 45,
+   "fecha": 1798061288
+  },
   {
    "id": "cand-6103",
    "tipo": "noticia",
@@ -1857,23 +1872,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1797906531
-  },
-  {
-   "id": "cand-6009",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Aeropuerto de Lukla: Despegando desde la pista más peligrosa del mundo",
-   "texto": "🚨 Experience the adrenaline of a takeoff at the edge of a mountain. Tenzing-Hillary Airport in Lukla, Nepal, is famous for its extremely short runway that ends in a steep mountain drop. Only a select group of highly trained pilots are authorized to land and take off here due to the unpredictable weather and high altitude. Understanding why Lukla Airport is dangerous highlights the precision required for Himalayan aviation.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Lukla, Nepal — Dec 20, 2026\n\n🚨 Siente la adrenalina de un despegue al borde de una montaña. El Aeropuerto Tenzing-Hillary en Lukla, Nepal, es famoso por su pista extremadamente corta que termina en un precipicio montañoso. Solo un grupo selecto de pilotos altamente capacitados tiene autorización para operar aquí debido al clima impredecible y la gran altitud. Entender por qué el Aeropuerto de Lukla es peligroso resalta la precisión requerida para la aviación en el Himalaya.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#LuklaAirport #Nepal #Aviation #brecheandot",
-   "foto": "media/cand-6009.jpg",
-   "video": "media/cand-6009.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1579780987261825/",
-    "facebook_news": "https://www.facebook.com/reel/1150166971356797/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797896482
   }
  ]
 }
