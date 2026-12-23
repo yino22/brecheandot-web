@@ -1,6 +1,21 @@
 {
- "actualizado": 1798062614,
+ "actualizado": 1798063879,
  "items": [
+  {
+   "id": "diario-7c6174f05f54",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Ronny Simon elegido primer pick del Draft de Reingreso de LIDOM",
+   "texto": "El jardinero Ronny Simon resulto elegido como la primera seleccion en el Draft de Reingreso de la Liga Dominicana de Beisbol Profesional (LIDOM). Fanaticos analizan que significa esto para la fase de todos contra todos.",
+   "foto": "media/diario-7c6174f05f54.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/20261223/ronny-simon-primer-seleccionado-draft-reingreso-nlidom-tornbeo-2026-27_934828.html",
+   "seccion": "deportes",
+   "puntos": 20,
+   "fecha": 1798063878
+  },
   {
    "id": "diario-2abf66209a2a",
    "tipo": "noticia",
@@ -1856,22 +1871,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1797908401
-  },
-  {
-   "id": "cand-6038",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Ciberataques con IA golpean a importantes universidades",
-   "texto": "🚨 Are university networks safe from AI attacks? ABC News reports new AI-powered cyberattacks at Duke University and Carnegie Mellon University, showing how cybercriminals use advanced technology.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Duke University and Carnegie Mellon University, USA — Dec 21, 2026\n\n🚨 Están seguras las redes universitarias ante ataques de IA? ABC News informa de nuevos ciberataques con inteligencia artificial en Duke University y Carnegie Mellon University, explicando cómo la tecnología afecta la ciberseguridad.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#CyberSecurity #ArtificialIntelligence #DukeUniversity #CarnegieMellon #brecheandot",
-   "foto": "media/cand-6038.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/DhO_i2WjAj1/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797906888
   }
  ]
 }
