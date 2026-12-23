@@ -1,6 +1,21 @@
 {
- "actualizado": 1798035135,
+ "actualizado": 1798035634,
  "items": [
+  {
+   "id": "diario-7b0a6139bdc9",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Ronny Simón y Wily Peralta lideran draft de Lidom",
+   "texto": "Ronny Simón y Wily Peralta lideran el draft de reingreso de Lidom tras la eliminación de los Toros del Este y Gigantes del Cibao en la temporada 2026-2027 del béisbol invernal dominicano, explicando qué significa esto para los equipos clasificados en las semifinales.",
+   "foto": "media/diario-7b0a6139bdc9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/ronny-simon-y-wily-peralta-lideran-el-draft-de-reingreso-de-lidom/3757054",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1798035633
+  },
   {
    "id": "cand-5005",
    "tipo": "noticia",
@@ -1861,21 +1876,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797862209
-  },
-  {
-   "id": "diario-42bbffcac967",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Gobernadora de NY respalda a AOC en su campaña al Senado",
-   "texto": "La gobernadora de Nueva York, Kathy Hochul, ha respaldado oficialmente a la representante Alexandria Ocasio-Cortez para su campaña al Senado de EE. UU. Este apoyo muestra una alianza estratégica y explica qué significa esto para las próximas elecciones en Nueva York.",
-   "foto": "media/diario-42bbffcac967.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/politica/video/la-gobernadora-de-nueva-york-le-da-su-respaldo-a-aoc-en-su-campana-por-el-senado-tmvo13256549",
-   "seccion": "nueva-york",
-   "puntos": 45,
-   "fecha": 1797860514
   }
  ]
 }
