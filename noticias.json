@@ -1,6 +1,22 @@
 {
- "actualizado": 1798138086,
+ "actualizado": 1798138201,
  "items": [
+  {
+   "id": "cand-6115",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Tormentas en Nochebuena causan caos en los viajes de millones en EE. UU.",
+   "texto": "🚨 Holiday travel plans are being ruined by severe weather across the country. Severe winter storms and heavy rain are impacting major US airports and highways during the peak holiday season. Learn how this affects your flight status and travel safety this week.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 24, 2026\n\n🚨 Los planes de viaje para Navidad se ven arruinados por el mal tiempo en el país. Fuertes tormentas invernales y lluvias afectan los principales aeropuertos y carreteras de Estados Unidos en plena temporada festiva. Descubre qué significa esto para tus vuelos y la seguridad en las rutas.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#ChristmasTravel #USWeather #WinterStorm #TravelDisruption #brecheandot",
+   "foto": "media/cand-6115.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "instagram": "https://www.instagram.com/p/DhV4ifODfGK/"
+   },
+   "seccion": "clima",
+   "puntos": 75,
+   "fecha": 1798138041
+  },
   {
    "id": "cand-6116",
    "tipo": "noticia",
@@ -16,23 +32,6 @@
    "seccion": "general",
    "puntos": 75,
    "fecha": 1798137929
-  },
-  {
-   "id": "cand-6115",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Tormentas en Nochebuena causan caos en los viajes de millones en EE. UU.",
-   "texto": "🚨 Holiday travel plans are being ruined by severe weather across the country. Severe winter storms and heavy rain are impacting major US airports and highways during the peak holiday season. Learn how this affects your flight status and travel safety this week.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 24, 2026\n\n🚨 Los planes de viaje para Navidad se ven arruinados por el mal tiempo en el país. Fuertes tormentas invernales y lluvias afectan los principales aeropuertos y carreteras de Estados Unidos en plena temporada festiva. Descubre qué significa esto para tus vuelos y la seguridad en las rutas.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#ChristmasTravel #USWeather #WinterStorm #TravelDisruption #brecheandot",
-   "foto": "media/cand-6115.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/935239359665460_122153500233142846",
-    "facebook_news": "https://www.facebook.com/1538690892652132_122113994907569228"
-   },
-   "seccion": "clima",
-   "puntos": 75,
-   "fecha": 1798138041
   },
   {
    "id": "diario-c0f8b1c5e130",
