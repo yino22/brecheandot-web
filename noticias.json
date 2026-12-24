@@ -1,6 +1,26 @@
 {
- "actualizado": 1798142824,
+ "actualizado": 1798142896,
  "items": [
+  {
+   "id": "cand-6111",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Camión choca guagua de pasajeros tras perder neumático en autopista",
+   "texto": "🚨 A truck lost a tire and crashed into a passenger bus on the Joaquín Balaguer highway. A traffic accident occurred on the Joaquín Balaguer highway near Pisano after a truck lost a tire and collided with a passenger bus. Authorities are awaiting further details regarding potential injuries and traffic impact in the area. This incident highlights ongoing safety concerns on major highways.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Autopista Joaquín Balaguer, próximo a Pisano, República Dominicana — Dec 23, 2026\n\n🚨 Un camión perdió una goma e impactó una guagua de pasajeros en la autopista Joaquín Balaguer. Un accidente de tránsito se registró en la autopista Joaquín Balaguer, próximo a Pisano, luego de que un camión perdiera un neumático e impactara una guagua de pasajeros. Las autoridades se mantienen a la espera de más detalles sobre el estado de los pasajeros y la situación del tráfico en la zona. Este hecho genera preocupación sobre la seguridad vial en las carreteras del país.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #AccidenteDeTránsito #AutopistaJoaquinBalaguer #brecheandot",
+   "foto": "media/cand-6111.jpg",
+   "video": "",
+   "youtube": "jmKcufTZ9vg",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1196233099632694/",
+    "facebook_news": "https://www.facebook.com/reel/1926765961822188/",
+    "instagram": "https://www.instagram.com/reel/DhWBcHrPTpD/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722963710934846734",
+    "youtube": "https://www.youtube.com/shorts/jmKcufTZ9vg"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798142895
+  },
   {
    "id": "diario-ba4ff7f35fb6",
    "tipo": "noticia",
@@ -1873,21 +1893,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797975831
-  },
-  {
-   "id": "diario-0264feb85b72",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Revocan prision a 13 medicos implicados en fraude al Senasa 2.0",
-   "texto": "Un tribunal de Republica Dominicana revoco la prision preventiva y el arresto domiciliario a 13 galenos acusados de cobrar mas de 4,000 procedimientos no realizados en el caso Senasa 2.0, imponiendo una garantia economica.",
-   "foto": "media/diario-0264feb85b72.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/justicia/2026/12/22/senasa-20-revocan-la-prision-y-el-arresto-domiciliario-a-13-medicos/3756515",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1797974652
   }
  ]
 }
