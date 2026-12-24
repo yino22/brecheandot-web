@@ -1,6 +1,21 @@
 {
- "actualizado": 1798109418,
+ "actualizado": 1798110647,
  "items": [
+  {
+   "id": "senal-82af27716508",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "florida",
+   "texto": "Analistas y expertos debaten la urgente necesidad de actualizar las normativas vigentes en Florida que regulan la circulación y el estatus de los vehículos antiguos.",
+   "foto": "media/senal-82af27716508.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/news/us/articles/florida-rules-old-vehicles-overhaul-101500991.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798110647
+  },
   {
    "id": "senal-117602937064",
    "tipo": "tendencia",
@@ -1857,26 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797934948
-  },
-  {
-   "id": "cand-6042",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Incendio en apartamento de Queens",
-   "texto": "🚨 Quick FDNY response stops apartment fire in Queens. An all-hands fire broke out in a second-floor apartment on Hillside Ave in Jamaica, Queens, on Monday afternoon. The FDNY brought the fire under control in under an hour, and one person was treated for minor injuries at the scene.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, USA — Dec 21, 2026\n\n🚨 Rápida respuesta del FDNY detiene incendio en Queens. Un incendio generalizado se desató en un apartamento del segundo piso en Hillside Ave, en Jamaica, Queens, el lunes por la tarde. El FDNY controló el fuego en menos de una hora y una persona recibió atención médica por heridas leves.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#QueensFire #FDNY #BreakingNews #brecheandot",
-   "foto": "media/cand-6042.jpg",
-   "video": "",
-   "youtube": "qtjy98b73uY",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1792128095195206/",
-    "facebook_news": "https://www.facebook.com/reel/2249931513069169/",
-    "instagram": "https://www.instagram.com/reel/DhPzVr5BZxc/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722067257328717069",
-    "youtube": "https://www.youtube.com/shorts/qtjy98b73uY"
-   },
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1797934189
   }
  ]
 }
