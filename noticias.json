@@ -1,6 +1,26 @@
 {
- "actualizado": 1798114341,
+ "actualizado": 1798114455,
  "items": [
+  {
+   "id": "cand-6107",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Traileros atrapados en la nieve de Iowa",
+   "texto": "🚨 Stuck in the snow just days before Christmas. Truckers in Iowa are stranded in severe snow conditions right where they would access Interstate 80. A stalled vehicle has blocked the road in both directions, leaving I-80 impassable for 113 miles from Council Bluffs to West Des Moines. This winter storm disruption explains why these drivers are currently stuck on the highway during the holiday season.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Iowa, USA — Dec 23, 2026\n\n🚨 Atrapados en la nieve a días de Navidad. Traileros en Iowa se encuentran varados por intensas nevadas justo en el acceso a la Interestatal 80. Un vehículo varado bloqueó la carretera en ambas direcciones, dejando la I-80 intransitable por 113 millas desde Council Bluffs hasta West Des Moines. Esta complicación invernal explica por qué estos conductores están atrapados en la autopista durante la temporada navideña.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #IowaSnow #Truckers #WinterStorm #brecheandot",
+   "foto": "media/cand-6107.jpg",
+   "video": "",
+   "youtube": "rKrpxhU6G6g",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1169137005882272/",
+    "facebook_news": "https://www.facebook.com/watch/?v=2388429111696767",
+    "instagram": "https://www.instagram.com/reel/DhVLND9MIT5/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722841481186249997",
+    "youtube": "https://www.youtube.com/shorts/rKrpxhU6G6g"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798114455
+  },
   {
    "id": "senal-d132852b455a",
    "tipo": "tendencia",
@@ -1857,21 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797939862
-  },
-  {
-   "id": "senal-0ff724ad7f08",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "flood watch",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~10000+ busquedas. Relacionado: Sheriff's Office Issues King Salmon Evacuation Warning Ahead of This Week's King Tides, Lays Out Rules For Getting In and Out of the Area This Week",
-   "foto": "media/senal-0ff724ad7f08.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://lostcoastoutpost.com/2026/dec/21/sheriffs-office-issues-king-salmon-evacuation-warn/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797938636
   }
  ]
 }
