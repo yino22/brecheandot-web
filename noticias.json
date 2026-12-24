@@ -1,6 +1,21 @@
 {
- "actualizado": 1798122189,
+ "actualizado": 1798123421,
  "items": [
+  {
+   "id": "diario-27af886d49f4",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Anna Faris comparte foto rara con Jack, hijo de Chris Pratt",
+   "texto": "Anna Faris publicó una foto poco común en redes sociales durante un viaje de fin de semana a un spa con su hijo de 14 años Jack, fruto de su relación con Chris Pratt.",
+   "foto": "media/diario-27af886d49f4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439070/anna-faris-shares-vacation-photos-with-her-chris-pratts-son-jack?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798123421
+  },
   {
    "id": "diario-8f180527c244",
    "tipo": "noticia",
@@ -1866,21 +1881,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1797950538
-  },
-  {
-   "id": "diario-7cd567d27c2f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Lupillo Rivera se casa en secreto tras 4 meses",
-   "texto": "El cantante de musica regional mexicana Lupillo Rivera contrajo matrimonio en una boda secreta e improvisada tras cuatro meses de relacion, sorprendiendo a sus seguidores y a los medios.",
-   "foto": "media/diario-7cd567d27c2f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/entretenimiento/farandula/20261222/lupillo-rivera-casa-secreto-boda-religiosa-cuatro-meses-relacion_934646.html",
-   "seccion": "dominicana",
-   "puntos": 35,
-   "fecha": 1797949303
   }
  ]
 }
