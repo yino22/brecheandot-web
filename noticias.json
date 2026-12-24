@@ -1,6 +1,26 @@
 {
- "actualizado": 1798116852,
+ "actualizado": 1798118191,
  "items": [
+  {
+   "id": "cand-6112",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Lluvias y fuertes vientos golpean NYC",
+   "texto": "🚨 NYC is under severe weather alerts right now. Moderate rain and strong gusty winds have entered the NYC metro area. At JFK airport, gusts reached 38mph. A wind advisory remains in place through 7pm Thursday and a Flood Watch through 7am Friday, showing how this weather affects local travel and safety.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York City, USA — Dec 24, 2026\n\n🚨 Nueva York está bajo alertas por clima severo. Lluvias moderadas y fuertes ráfagas de viento han ingresado al área metropolitana de Nueva York. En el aeropuerto JFK se registraron ráfagas de 38 mph. Hay una advertencia de viento hasta el jueves a las 7 p. m. y una alerta de inundación hasta el viernes a las 7 a. m., explicando cómo esto afecta la movilidad local.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#NYC #WeatherUpdate #nywx #brecheandot",
+   "foto": "media/cand-6112.jpg",
+   "video": "",
+   "youtube": "ghX7JkOf-PM",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1888702385654191/",
+    "facebook_news": "https://www.facebook.com/reel/2235455924044437/",
+    "instagram": "https://www.instagram.com/reel/DhVSVbGufqW/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722857430299790605",
+    "youtube": "https://www.youtube.com/shorts/ghX7JkOf-PM"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798118191
+  },
   {
    "id": "senal-8d8813865038",
    "tipo": "tendencia",
@@ -1862,21 +1882,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797943548
-  },
-  {
-   "id": "senal-042b80f9fb49",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "adamari lópez",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Muere Daniel Betancourth, cantante ecuatoriano, a los 46 años",
-   "foto": "media/senal-042b80f9fb49.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.billboard.com/espanol/noticias/muere-daniel-betancourth-cantante-ecuatoriano-46-anos-1236411335/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797942318
   }
  ]
 }
