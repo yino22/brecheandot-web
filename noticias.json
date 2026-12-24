@@ -1,6 +1,21 @@
 {
- "actualizado": 1798147069,
+ "actualizado": 1798148304,
  "items": [
+  {
+   "id": "diario-46bc58d0db93",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "¿Paola Dalay y César Romo terminaron su relación?",
+   "texto": "Univision Famosos reporta rumores sobre Paola Dalay y el futbolista César Romo, generando debate sobre relaciones de famosos y qué significa esto para su imagen pública.",
+   "foto": "media/diario-46bc58d0db93.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Univision Famosos",
+   "url_fuente": "https://www.univision.com/famosos/paola-dalay-cesar-romo-terminaron-ella-actuado-igual-jose-eduado-derbez",
+   "seccion": "deportes",
+   "puntos": 35,
+   "fecha": 1798148304
+  },
   {
    "id": "diario-047cf6d22f0e",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "clima",
    "puntos": 65,
    "fecha": 1797979767
-  },
-  {
-   "id": "diario-253357ff425e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Gobernadora de Nueva York indulta al rapero 50 Cent por delitos de 1994",
-   "texto": "La gobernadora de Nueva York, Kathy Hochul, indultó al rapero 50 Cent por dos condenas por drogas de 1994 cuando era adolescente, explicando por qué se otorgó este perdón estatal.",
-   "foto": "media/diario-253357ff425e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/mundo/2026/12/22/hochul-indulta-a-50-cent-por-delitos-de-drogas-de-1994-2194339/",
-   "seccion": "nueva-york",
-   "puntos": 45,
-   "fecha": 1797978529
   }
  ]
 }
