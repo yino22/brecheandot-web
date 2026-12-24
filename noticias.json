@@ -1,6 +1,26 @@
 {
- "actualizado": 1798120895,
+ "actualizado": 1798121683,
  "items": [
+  {
+   "id": "cand-4591",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "¿Cómo erupciona un volcán? | Aprendiendo con BRECHEANDOT",
+   "texto": "¿Cómo erupciona un volcán? | Aprendiendo con BRECHEANDOT\n\nDebajo de la corteza, la roca está tan caliente que se derrite y se convierte en magma. Cuando la presión crece, el magma sube por las grietas y el volcán entra en erupción: lava, ceniza y gas. El Vesubio enterró Pompeya en el año 79, el Tambora hizo que 1816 no tuviera verano, y el Krakatoa se escuchó a 5.000 kilómetros. Al enfriarse, la lava se convierte en roca nueva: así nacen islas como Hawái y Surtsey. La mayoría de los volcanes están en el Anillo de Fuego del Pacífico, con el 75% de los volcanes y el 90% de los terremotos del planeta. ¿Qué pasaría si un volcán despertara cerca de ti?\n\n#AprendiendoConBrecheandot #Volcan #Volcanes #Magma #Lava #Hawai #Surtsey #AnilloDeFuego #Ciencia #BRECHEANDOT\n¿Qué pasaría si un volcán despertara cerca de ti?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.",
+   "foto": "media/cand-4591.jpg",
+   "video": "",
+   "youtube": "0B_rgYZz9yw",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1714519313591629/",
+    "facebook_news": "https://www.facebook.com/reel/963662863377138/",
+    "instagram": "https://www.instagram.com/reel/DhVY2IKAoqb/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722872313447730446",
+    "youtube": "https://www.youtube.com/shorts/0B_rgYZz9yw"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798121683
+  },
   {
    "id": "diario-a68ae1e0c19e",
    "tipo": "noticia",
@@ -1861,22 +1881,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1797946598
-  },
-  {
-   "id": "cand-6013",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Pasajero disruptivo sacado de avion en Phoenix tras negarse a colgar llamada",
-   "texto": "🚨 Refusing to end a phone call gets a passenger booted from a flight in Phoenix. A disruptive passenger was removed from an airplane in Phoenix after reportedly refusing to end a phone call. During the incident, the individual occupied an empty seat while being escorted out, arguing with Phoenix police officers as they ordered him off the aircraft. Why passenger compliance rules are enforced highlights how airline security protocols operate.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Phoenix, Estados Unidos — Dec 20, 2026\n\n🚨 Negarse a terminar una llamada hace que expulsen a un pasajero de un vuelo en Phoenix. Un pasajero disruptivo fue sacado de un avion en Phoenix tras negarse presuntamente a terminar una llamada telefonica. Durante el incidente, ocupo un asiento vacio mientras era escoltado fuera, discutiendo con agentes de la policia de Phoenix cuando le ordenaron bajar del aparato. Por que se aplican las reglas de cumplimiento de los pasajeros explica como operan los protocolos de seguridad aerea.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Phoenix #AviationNews #brecheandot",
-   "foto": "media/cand-6013.jpg",
-   "video": "media/cand-6013.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhQH_-QhlnF/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797944783
   }
  ]
 }
