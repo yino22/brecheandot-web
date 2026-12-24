@@ -1,6 +1,26 @@
 {
- "actualizado": 1798106951,
+ "actualizado": 1798107216,
  "items": [
+  {
+   "id": "cand-6106",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Puerto Fenix se encuentra bajo agua",
+   "texto": "🚨 Urgent alert: Puerto Fenix is completely underwater. Puerto Fenix in Paraguay is facing a critical situation as severe flooding leaves the area completely under water. Residents and workers are monitoring how this affects local logistics and daily activities in the region. Emergency assessments are underway to determine the extent of the damages.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Puerto Fenix, Paraguay — Dec 23, 2026\n\n🚨 Alerta preocupante: Puerto Fenix se encuentra bajo agua. Puerto Fenix en Paraguay enfrenta una situacion critica tras registrarse inundaciones que dejaron la zona completamente bajo agua. Vecinos y trabajadores observan de cerca como esto afecta las actividades locales y la logistica en la region. Las evaluaciones de emergencia estan en curso para determinar el alcance de los daños.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#PuertoFenix #Inundaciones #Paraguay #BreakingNews #brecheandot",
+   "foto": "media/cand-6106.jpg",
+   "video": "",
+   "youtube": "Cvs40qwcJXc",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1858190708834413/",
+    "facebook_news": "https://www.facebook.com/reel/1478696881041832/",
+    "instagram": "https://www.instagram.com/reel/DhU9ZUbTakI/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722810437695294733",
+    "youtube": "https://www.youtube.com/shorts/Cvs40qwcJXc"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798107215
+  },
   {
    "id": "senal-3c6f946cf58b",
    "tipo": "tendencia",
@@ -1857,21 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797932484
-  },
-  {
-   "id": "senal-51ebe9f495f0",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "is",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: 5 Green Days In A Row: Twist Bioscience Stock Is Up 41%",
-   "foto": "media/senal-51ebe9f495f0.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.trefis.com/stock/twst/articles/637459/5-green-days-in-a-row-twist-bioscience-stock-is-up-41/2026-12-22",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797931255
   }
  ]
 }
