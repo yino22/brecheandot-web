@@ -1,6 +1,21 @@
 {
- "actualizado": 1798141566,
+ "actualizado": 1798142824,
  "items": [
+  {
+   "id": "diario-ba4ff7f35fb6",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Escogido vende abonos para Round Robin LIDOM",
+   "texto": "Los abonos para el Round Robin de la Liga de Béisbol Profesional de la República Dominicana con los Leones del Escogido ya están disponibles. Qué significa esto para los fanáticos que buscan asegurar sus asientos en el estadio Quisqueya.",
+   "foto": "media/diario-ba4ff7f35fb6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/lidom-escogido-pone-a-la-venta-abonos-para-round-robin-semifinal/3758139",
+   "seccion": "deportes",
+   "puntos": 15,
+   "fecha": 1798142824
+  },
   {
    "id": "diario-90d87007a408",
    "tipo": "noticia",
@@ -1873,25 +1888,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1797974652
-  },
-  {
-   "id": "cand-4574",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "How the automobile was born | Aprendiendo con BRECHEANDOT",
-   "texto": "How the automobile was born | Aprendiendo con BRECHEANDOT\n\nBefore cars, people moved by horse, by train, or on foot. In 1769, Cugnot built a steam cart; in 1885, Karl Benz created the first practical gasoline car, and in 1913 Henry Ford changed the world with the moving assembly line: from more than 12 hours to just 93 minutes per car, and the price fell from 850 to 260 dollars. Today there are more than 1.4 billion vehicles in the world. What would you do without cars?\n\n#AprendiendoConBrecheandot #TheAutomobile #KarlBenz #HenryFord #BerthaBenz #History #Inventions #Science #BRECHEANDOT\nWhat would you do without cars: walk, ride a horse, or take the train?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.",
-   "foto": "media/cand-4574.jpg",
-   "video": "",
-   "youtube": "9NnGuuyyJuQ",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1153362997679257/",
-    "facebook_news": "https://www.facebook.com/watch/?v=1887445072266727",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722237351145032973",
-    "youtube": "https://www.youtube.com/shorts/9NnGuuyyJuQ"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797973859
   }
  ]
 }
