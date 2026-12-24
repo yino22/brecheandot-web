@@ -1,6 +1,21 @@
 {
- "actualizado": 1798074272,
+ "actualizado": 1798088485,
  "items": [
+  {
+   "id": "senal-638370061345",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "luka doncic injury",
+   "texto": "Los Lakers han actualizado el parte médico de Luka Doncic de cara a su próximo partido contra los Pacers.",
+   "foto": "media/senal-638370061345.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/nba/articles/lakers-huge-luka-doncic-injury-023445568.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798088485
+  },
   {
    "id": "cand-6105",
    "tipo": "noticia",
@@ -1857,21 +1872,6 @@
    "seccion": "dominicana",
    "puntos": 25,
    "fecha": 1797912451
-  },
-  {
-   "id": "diario-d5f6f0c0c567",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere Richard Portnow, actor de Los Soprano, a los 79 años",
-   "texto": "Richard Portnow, conocido por su papel en The Soprano, falleció a los 79 años, según confirmó su familia a E! News.",
-   "foto": "media/diario-d5f6f0c0c567.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439004/the-sopranos-actor-richard-portnow-dead-at-79?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1797910970
   }
  ]
 }
