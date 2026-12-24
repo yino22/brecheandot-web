@@ -1,6 +1,21 @@
 {
- "actualizado": 1798092181,
+ "actualizado": 1798093410,
  "items": [
+  {
+   "id": "senal-1fdcd9979d70",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "toyotarou",
+   "texto": "Toyotarou, el artista principal de Dragon Ball Super, ha incorporado oficialmente al primer villano cinematográfico de la franquicia en la trama actual del manga.",
+   "foto": "media/senal-1fdcd9979d70.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cbr.com/dragon-ball-super-toyotarou-king-gurumes-art/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798093410
+  },
   {
    "id": "senal-156edf62b578",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797917719
-  },
-  {
-   "id": "senal-0f56b0aa4e67",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "cleveland browns schedule",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: 5 momentous plays in Week 15: Giants grabbed NFC East momentum right when Commanders were blowing it",
-   "foto": "media/senal-0f56b0aa4e67.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nfl/article/5-momentous-plays-in-week-15-giants-grabbed-nfc-east-momentum-right-when-commanders-were-blowing-it-020343942.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797916486
   }
  ]
 }
