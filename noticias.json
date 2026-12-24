@@ -1,6 +1,21 @@
 {
- "actualizado": 1798136611,
+ "actualizado": 1798137849,
  "items": [
+  {
+   "id": "diario-c0f8b1c5e130",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Sorpresas en los mercados: acciones que subieron 600% y renta fija",
+   "texto": "Aumentos en acciones de más de 600% y oportunidades históricas en renta fija marcaron el cierre de año. Qué significa esto para tu dinero en 2027.",
+   "foto": "media/diario-c0f8b1c5e130.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/los-regalos-que-dejan-los-mercados-debajo-del-arbol-de-navidad-y-como-aprovecharlos-en-2027/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798137849
+  },
   {
    "id": "diario-3f7310858d8d",
    "tipo": "noticia",
@@ -1870,26 +1885,6 @@
    "seccion": "deportes",
    "puntos": 75,
    "fecha": 1797966924
-  },
-  {
-   "id": "cand-6091",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Vida normal en Alberta: Residentes enfrentan condiciones invernales extremas",
-   "texto": "🚨 This is what a \"normal\" day looks like for residents in Alberta, Canada. Heavy snowfall and freezing temperatures have hit Alberta, creating challenging conditions for locals. Jennifer, a resident, shared footage of the intense winter weather that defines the region's climate. Understanding why Alberta winters are so harsh explains how it affects daily life and travel safety.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Alberta, Canadá — Dec 22, 2026\n\n🚨 Así es un día \"normal\" para los residentes de Alberta, Canadá. Intensas nevadas y temperaturas bajo cero han azotado Alberta, creando condiciones desafiantes para los habitantes. Jennifer, una residente local, compartió imágenes del clima invernal extremo que define a esta región. Entender por qué los inviernos en Alberta son tan severos explica qué significa esto para la vida diaria y la seguridad vial.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Alberta #Canada #WinterWeather #SnowStorm #brecheandot",
-   "foto": "media/cand-6091.jpg",
-   "video": "",
-   "youtube": "tQ-8aby_XIs",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1865769187883654/",
-    "facebook_news": "https://www.facebook.com/reel/29985150097746262/",
-    "instagram": "https://www.instagram.com/reel/DhQxNhThhec/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722206442261974303",
-    "youtube": "https://www.youtube.com/shorts/tQ-8aby_XIs"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797966608
   }
  ]
 }
