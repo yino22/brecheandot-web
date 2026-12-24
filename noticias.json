@@ -1,6 +1,21 @@
 {
- "actualizado": 1798099561,
+ "actualizado": 1798100792,
  "items": [
+  {
+   "id": "senal-54067e15fd6d",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "ubisoft",
+   "texto": "Las acciones de Ubisoft registraron un repunte en el mercado bursátil tras una notable reducción en las posiciones bajistas sobre su capital social.",
+   "foto": "media/senal-54067e15fd6d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-rebound-as-short-positions-fall-from-21-to-8-of-share-capital/32349.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798100792
+  },
   {
    "id": "senal-d8ae1a4ae76c",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797925111
-  },
-  {
-   "id": "senal-a612d7c6d556",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "sasha obama",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Sasha Obama Makes Rare Public Appearance at Holiday Party With Megan Thee Stallion",
-   "foto": "media/senal-a612d7c6d556.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.eonline.com/news/1438921/sasha-obama-attends-barack-michelle-obamas-party-with-megan-thee-stallion",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797923885
   }
  ]
 }
