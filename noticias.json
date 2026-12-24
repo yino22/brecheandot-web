@@ -1,6 +1,21 @@
 {
- "actualizado": 1798111883,
+ "actualizado": 1798113109,
  "items": [
+  {
+   "id": "senal-65bbac99fd26",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "snow totals mn",
+   "texto": "Se han emitido emergencias por nieve, avisos de ventisca y alertas sobre el estado de las carreteras debido a las condiciones meteorológicas extremas en Minnesota.",
+   "foto": "media/senal-65bbac99fd26.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.fox9.com/live-blog/news/minnesota-weather-winter-storm-dec-23-2026",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798113109
+  },
   {
    "id": "senal-7ea30eac7cdd",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797937406
-  },
-  {
-   "id": "senal-769476db14e1",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "madison brooks",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
-   "foto": "media/senal-769476db14e1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797936178
   }
  ]
 }
