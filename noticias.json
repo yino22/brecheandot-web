@@ -1,6 +1,21 @@
 {
- "actualizado": 1798105720,
+ "actualizado": 1798106951,
  "items": [
+  {
+   "id": "senal-3c6f946cf58b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "twilight",
+   "texto": "La exitosa película de ciencia ficción protagonizada por Scarlett Johansson saldrá oficialmente del catálogo de Netflix este fin de semana.",
+   "foto": "media/senal-3c6f946cf58b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/scarlett-johansson-jurassic-world-rebirth-leaving-netflix-december-2026/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798106951
+  },
   {
    "id": "senal-d1f16bcf76ca",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797931255
-  },
-  {
-   "id": "senal-23f32ca04d90",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "selena gomez",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: ‘Not Alone’ Trailer: Timothée Chalamet & Selena Gomez Lead Animated Caper",
-   "foto": "media/senal-23f32ca04d90.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://deadline.com/2026/12/not-alone-trailer-timothee-chalamet-selena-gomez-1237255794/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797930023
   }
  ]
 }
