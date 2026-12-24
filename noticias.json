@@ -1,6 +1,21 @@
 {
- "actualizado": 1798093410,
+ "actualizado": 1798094640,
  "items": [
+  {
+   "id": "senal-2542b5fe2092",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "costco price reductions tariff refunds",
+   "texto": "Costco ha utilizado los reembolsos obtenidos por aranceles para aplicar descuentos en varios de los productos favoritos de sus clientes.",
+   "foto": "media/senal-2542b5fe2092.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798094640
+  },
   {
    "id": "senal-1fdcd9979d70",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797918946
-  },
-  {
-   "id": "senal-6aa122e9314e",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "los angeles lakers",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Austin Reaves, Jayson Tatum named Week 9 NBA Players of the Week",
-   "foto": "media/senal-6aa122e9314e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.nba.com/news/nba-players-of-the-week-austin-reaves-jayson-tatum-week-9",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797917719
   }
  ]
 }
