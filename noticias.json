@@ -1,6 +1,25 @@
 {
- "actualizado": 1798145833,
+ "actualizado": 1798146844,
  "items": [
+  {
+   "id": "cand-4559",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "How was photography born? 📷 In 1826, Niépce made the first photograph that still survives, with an eight-hour exposure.",
+   "texto": "How was photography born? 📷 In 1826, Niépce made the first photograph that still survives, with an eight-hour exposure. In 1839, Daguerre presented the daguerreotype, and in 1838 his Boulevard du Temple photo kept the first people ever photographed. From the pewter plate to the Kodak of 1888, from color to the first digital camera of 1975. Today, about two trillion photos are taken every year. 📚 Aprendiendo con Brecheandot\n\n#AprendiendoConBrecheandot #Photography #LouisDaguerre #Niepce #Daguerreotype #Kodak #History #Inventions #BRECHEANDOT\n\nWhich photo would you keep forever?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.",
+   "foto": "media/cand-4559.jpg",
+   "video": "media/cand-4559.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1987397379273574/",
+    "facebook_news": "https://www.facebook.com/reel/2510484406425124/",
+    "instagram": "https://www.instagram.com/reel/DhWI3j1hz8t/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722980441715756301"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798146844
+  },
   {
    "id": "diario-006d86d972f7",
    "tipo": "noticia",
@@ -1875,22 +1894,6 @@
    "seccion": "deportes",
    "puntos": 45,
    "fecha": 1797977299
-  },
-  {
-   "id": "cand-6093",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Patrulla Fronteriza derriba a manifestante frente a sede de ICE en Chicago",
-   "texto": "🚨 Federal agents are taking a hard line against rioters at ICE facilities. A Border Patrol agent was filmed leveling a rioter during a demonstration outside the ICE Broadview facility near Chicago. The incident occurs as federal reinforcements are reportedly being deployed to maintain order at the site. Understanding why federal law enforcement is increasing presence helps explain the current security measures at government buildings.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Broadview, Illinois, Estados Unidos — Dec 22, 2026\n\n🚨 Agentes federales endurecen su respuesta ante disturbios en instalaciones de ICE. Un agente de la Patrulla Fronteriza derribó a un manifestante durante una protesta frente a las oficinas de ICE en Broadview, cerca de Chicago. El suceso ocurre mientras se reporta el envío de refuerzos federales para controlar los disturbios en la zona. Saber por qué la seguridad federal está aumentando su presencia ayuda a entender las medidas de control actuales en edificios gubernamentales.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Chicago #BorderPatrol #ICE #brecheandot",
-   "foto": "media/cand-6093.jpg",
-   "video": "media/cand-6093.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhRFXhFqMMG/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797976945
   }
  ]
 }
