@@ -1,6 +1,26 @@
 {
- "actualizado": 1798139092,
+ "actualizado": 1798139732,
  "items": [
+  {
+   "id": "cand-6113",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "26 mineros rescatan con vida en Bolivia",
+   "texto": "🚨 A Christmas miracle in Bolivia as 26 trapped miners escape a flooded gold mine. Twenty-six miners in Bolivia made it out alive just in time for Christmas after spending more than 40 hours trapped in a flooded gold mine. A flash flood struck the mine on Monday night, blocking the only exit with mud and water. The workers managed to climb to the highest part of the mine to wait for rescue.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Bolivia — Dec 24, 2026\n\n🚨 Milagro de Navidad en Bolivia: 26 mineros atrapados escapan de una mina de oro inundada. Veintiséis mineros en Bolivia salieron con vida justo a tiempo para Navidad tras pasar más de 40 horas atrapados en una mina de oro inundada. Una crecida repentina golpeó la mina el lunes por la noche, bloqueando la única salida con lodo y agua. Los trabajadores lograron subir a la parte más alta de la mina para esperar el rescate.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Bolivia #MinersRescued #brecheandot",
+   "foto": "media/cand-6113.jpg",
+   "video": "",
+   "youtube": "VXEj3bLtU2M",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/2281601639547443/",
+    "facebook_news": "https://www.facebook.com/reel/1185851207159285/",
+    "instagram": "https://www.instagram.com/reel/DhV7Yeqhz1E/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722950233042193678",
+    "youtube": "https://www.youtube.com/shorts/VXEj3bLtU2M"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798139732
+  },
   {
    "id": "diario-c0524a429b08",
    "tipo": "noticia",
@@ -1872,21 +1892,6 @@
    "seccion": "entretenimiento",
    "puntos": 65,
    "fecha": 1797972025
-  },
-  {
-   "id": "diario-23a57880a45c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Tormentas y nieve amenazan viajes de Navidad en EEUU",
-   "texto": "Importantes tormentas invernales y fuertes nevadas amenazan los viajes de vacaciones en todo Estados Unidos. Cómo te afecta en tus vuelos y trayectos de Navidad depende de tu ruta.",
-   "foto": "media/diario-23a57880a45c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/noticias/medio-ambiente/fuertes-tormentas-y-nevadas-amenazan-con-afectar-los-viajes-en-la-semana-de-navidad-en-eeuu-b3107296.html",
-   "seccion": "clima",
-   "puntos": 85,
-   "fecha": 1797970794
   }
  ]
 }
