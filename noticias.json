@@ -1,6 +1,21 @@
 {
- "actualizado": 1798113109,
+ "actualizado": 1798114341,
  "items": [
+  {
+   "id": "senal-d132852b455a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "scratchcard",
+   "texto": "Un padre de familia de Coventry ha expresado su gran alegría tras ganar unas vacaciones en las Bahamas con una tarjeta de rasca y gana en un casino.",
+   "foto": "media/senal-d132852b455a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://uk.news.yahoo.com/coventry-dad-delighted-wins-bahamas-142549494.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798114341
+  },
   {
    "id": "senal-65bbac99fd26",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797938636
-  },
-  {
-   "id": "senal-3a26406a3b9b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "togo",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: PPP : le Togo prépare des outils d’évaluation et une révision du cadre juridique",
-   "foto": "media/senal-3a26406a3b9b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.togofirst.com/fr/gouvernance-economique/2212-21035-ppp-le-togo-prepare-des-outils-d-evaluation-et-une-revision-du-cadre-juridique",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797937406
   }
  ]
 }
