@@ -1,6 +1,21 @@
 {
- "actualizado": 1798118209,
+ "actualizado": 1798119441,
  "items": [
+  {
+   "id": "diario-b47fce63787d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Irene Morillo encabeza encuentro con líderes en NY",
+   "texto": "Irene Morillo encabezó un encuentro con líderes comunitarias de la diáspora en Nueva York. Cómo funciona el liderazgo de la diáspora explicado fácil.",
+   "foto": "media/diario-b47fce63787d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/las-sociales/20261223/irene-morillo-encabeza-encuentro-nueva-york-lideres-comunitarias-diaspora_934894.html",
+   "seccion": "nueva-york",
+   "puntos": 15,
+   "fecha": 1798119441
+  },
   {
    "id": "diario-e500fc286fd6",
    "tipo": "noticia",
@@ -1862,21 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797944780
-  },
-  {
-   "id": "senal-a041d8e6f9c9",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "clima",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~20000+ busquedas. Relacionado: Triple impacto meteorológico: Tormenta traerá lluvia, mareas vivas y nieve en las montañas",
-   "foto": "media/senal-a041d8e6f9c9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.telemundo52.com/el-tiempo/noticias-del-tiempo/tormenta-lluvia-mareas-vivas-nieve-sur-de-california/2928511/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797943548
   }
  ]
 }
