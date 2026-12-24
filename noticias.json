@@ -1,6 +1,21 @@
 {
- "actualizado": 1798089715,
+ "actualizado": 1798090951,
  "items": [
+  {
+   "id": "senal-2a68c434839f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "brook lopez",
+   "texto": "Los Angeles Lakers evalúan prioridades en el mercado de fichajes, situando al pívot Brook Lopez como uno de los posibles objetivos de interés para reforzar su plantilla.",
+   "foto": "media/senal-2a68c434839f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://lakersnation.com/lakers-rumors-front-office-prioritizing-adding-another-big-man/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798090951
+  },
   {
    "id": "senal-81085be1a094",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1797915281
-  },
-  {
-   "id": "diario-aaa6eaed5fa9",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Taylor Swift apoya a Travis Kelce en partido de los Chiefs",
-   "texto": "Taylor Swift asistió al partido de los Kansas City Chiefs del 21 de diciembre para apoyar a Travis Kelce luciendo el rojo característico del equipo. Los seguidores buscan frecuentemente las apariciones de Taylor Swift en la NFL y noticias de Travis Kelce.",
-   "foto": "media/diario-aaa6eaed5fa9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438993/taylor-swift-supports-travis-kelce-at-chiefs-vs-patriots-game?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "deportes",
-   "puntos": 65,
-   "fecha": 1797914040
   }
  ]
 }
