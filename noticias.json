@@ -1,6 +1,21 @@
 {
- "actualizado": 1798095869,
+ "actualizado": 1798097097,
  "items": [
+  {
+   "id": "senal-481379e20142",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nicki minaj",
+   "texto": "La exitosa canción de Nicki Minaj, «Super Freaky Girl», alcanzó el puesto número uno en las listas de popularidad.",
+   "foto": "media/senal-481379e20142.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798097097
+  },
   {
    "id": "senal-247535ab461c",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797921402
-  },
-  {
-   "id": "senal-e905576b7f14",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "invincible",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: Invincible Unleashes a Massive Wave of Action-Packed Team-Up Variant Covers",
-   "foto": "media/senal-e905576b7f14.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.cbr.com/invincible-team-up-variants-image-comics/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797920174
   }
  ]
 }
