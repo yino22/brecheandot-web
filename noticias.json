@@ -1,6 +1,21 @@
 {
- "actualizado": 1798144602,
+ "actualizado": 1798145833,
  "items": [
+  {
+   "id": "diario-006d86d972f7",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Vaca Muerta: récord de petróleo y más de US$100.000M",
+   "texto": "Las exportaciones de petróleo de Vaca Muerta podrían crecer casi un 40% el próximo año, impulsadas por nuevos gasoductos, proyectos de GNL e inversiones. Qué significa esto para la economía argentina y regional.",
+   "foto": "media/diario-006d86d972f7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+   "seccion": "economia",
+   "puntos": 45,
+   "fecha": 1798145833
+  },
   {
    "id": "diario-5ff92e2d83da",
    "tipo": "noticia",
@@ -1876,21 +1891,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797976945
-  },
-  {
-   "id": "diario-ebb860efd8e4",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Fondo de Asistencia Laboral: plazos y asignacion de oficio de la CNV",
-   "texto": "Cómo funciona el fondo de asistencia laboral en ARCA cuando las empresas no informan su ID FAL, y cómo la CNV realiza una asignación de oficio. Esto explica qué significa esto para los empleadores y los plazos de cumplimiento.",
-   "foto": "media/diario-ebb860efd8e4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/fondo-de-asistencia-laboral-hasta-cuando-tienen-plazo-las-empresas-para-elegir-su-fal-y-cuantas-ya-lo-hicieron/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1797976045
   }
  ]
 }
