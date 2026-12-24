@@ -1,6 +1,21 @@
 {
- "actualizado": 1798139732,
+ "actualizado": 1798140322,
  "items": [
+  {
+   "id": "diario-db067f433ca6",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Spurs vs Knicks en revancha de Finales NBA esta Navidad",
+   "texto": "San Antonio Spurs y New York Knicks se enfrentarán en un partido de Navidad de la NBA, ofreciendo a los fanáticos una revancha de las Finales. Cómo esto afecta la tabla de posiciones de la temporada regular está por verse.",
+   "foto": "media/diario-db067f433ca6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/20261224/spurs-versus-knicks-partido-revancha-finales-nba-jornada-navidad_934948.html",
+   "seccion": "deportes",
+   "puntos": 45,
+   "fecha": 1798140322
+  },
   {
    "id": "cand-6113",
    "tipo": "noticia",
@@ -1877,21 +1892,6 @@
    "seccion": "clima",
    "puntos": 85,
    "fecha": 1797973272
-  },
-  {
-   "id": "diario-d4940a36d7bb",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nick Cannon revela lo que cuesta criar 12 hijos",
-   "texto": "Nick Cannon reveló sus impresionantes gastos mensuales como padre de 12 hijos, explicando por qué necesita ganar millones cada mes. Descubre los gastos mensuales y detalles de manutención de Nick Cannon.",
-   "foto": "media/diario-d4940a36d7bb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439022/nick-cannon-reveals-he-spends-s500-000-on-expenses-for-12-kids?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 65,
-   "fecha": 1797972025
   }
  ]
 }
