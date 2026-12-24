@@ -1,6 +1,21 @@
 {
- "actualizado": 1798142896,
+ "actualizado": 1798144602,
  "items": [
+  {
+   "id": "diario-5ff92e2d83da",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Trump evalúa intervención militar en Cuba",
+   "texto": "El presidente de Estados Unidos, Donald Trump, afirmó a NBC News que decidirá en las próximas semanas sobre una intervención militar en Cuba ante el aumento de tensiones. Esto es lo que significa para las relaciones entre Estados Unidos y Cuba, mientras Washington analiza la situación.",
+   "foto": "media/diario-5ff92e2d83da.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/24/trump-evalua-intervencion-militar-en-cuba/3758181",
+   "seccion": "dominicana",
+   "puntos": 85,
+   "fecha": 1798144601
+  },
   {
    "id": "cand-6111",
    "tipo": "noticia",
@@ -1876,23 +1891,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1797976045
-  },
-  {
-   "id": "cand-6094",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Sujeto intenta bloquear agentes federales durante arresto de pedófilo",
-   "texto": "🚨 Imagine being this stupid: a man tries to block federal agents arresting a pedophile. During a federal operation in the United States, law enforcement agents attempted to apprehend a suspected pedophile when a bystander physically interfered with their work. Why people interfere with federal operations is a growing concern for law authorities. The suspect faces obstruction charges for trying to stop the arrest.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 22, 2026\n\n🚨 Imagina ser así de tonto: un hombre intenta bloquear a agentes federales arrestando a un pedófilo. Durante un operativo federal en Estados Unidos, agentes del orden intentaron detener a un sospechoso de pedofilia cuando un civil interfirió físicamente en su labor. Por qué ocurre la obstrucción a la justicia en estos casos es analizado por las autoridades. El individuo ahora enfrenta cargos por obstaculizar el arresto.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #LawEnforcement #USNews #brecheandot",
-   "foto": "media/cand-6094.jpg",
-   "video": "media/cand-6094.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1158934727138041/",
-    "facebook_news": "https://www.facebook.com/reel/4461873330693101/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797975831
   }
  ]
 }
