@@ -1,6 +1,21 @@
 {
- "actualizado": 1798098328,
+ "actualizado": 1798099561,
  "items": [
+  {
+   "id": "senal-d8ae1a4ae76c",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "perth wildcats",
+   "texto": "Los Perth Wildcats se preparan para disputar un emocionante encuentro de baloncesto contra los Sixers en vísperas de Navidad.",
+   "foto": "media/senal-d8ae1a4ae76c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798099561
+  },
   {
    "id": "senal-14419e9af8ab",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797923885
-  },
-  {
-   "id": "senal-d7fd7128af74",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "elijah wood",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~1000+ busquedas. Relacionado: Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
-   "foto": "media/senal-d7fd7128af74.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797922633
   }
  ]
 }
