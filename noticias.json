@@ -1,6 +1,21 @@
 {
- "actualizado": 1798104491,
+ "actualizado": 1798105720,
  "items": [
+  {
+   "id": "senal-d1f16bcf76ca",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "history",
+   "texto": "Se conmemoran los eventos historicos ocurridos en un dia como hoy, 24 de diciembre de 2026, destacados en los archivos cronologicos de la jornada.",
+   "foto": "media/senal-d1f16bcf76ca.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.baltimoresun.com/2026/12/24/today-in-history-december-24-2026/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798105720
+  },
   {
    "id": "senal-4a3650b058f3",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797930023
-  },
-  {
-   "id": "senal-32170b507b95",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "paul atreides",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Review: With Dune Part III , we have a sci-fi trilogy for the ages",
-   "foto": "media/senal-32170b507b95.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797928792
   }
  ]
 }
