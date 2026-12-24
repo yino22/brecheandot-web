@@ -1,6 +1,21 @@
 {
- "actualizado": 1798126234,
+ "actualizado": 1798127729,
  "items": [
+  {
+   "id": "diario-4984eb7f694b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Estrellas de Harry Potter: Antes y Ahora",
+   "texto": "E! News publico un especial que muestra a Daniel Radcliffe, Emma Watson y Rupert Grint, destacando como han evolucionado las estrellas de Harry Potter desde las adaptaciones.",
+   "foto": "media/diario-4984eb7f694b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438916/harry-potter-stars-then-now-daniel-radcliffe-emma-watson-more?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1798127729
+  },
   {
    "id": "diario-90bd89c1521a",
    "tipo": "noticia",
@@ -1866,21 +1881,6 @@
    "seccion": "entretenimiento",
    "puntos": 38,
    "fecha": 1797956005
-  },
-  {
-   "id": "diario-f784e9f54e9e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere Fabiana Oliveira, estrella de The Voice Brasil, a los 48 años",
-   "texto": "Fabiana Oliveira, conocida artísticamente como Fabi en The Voice Brasil, falleció el 18 de diciembre tras una larga batalla de salud y complicaciones de una intervención médica de emergencia.",
-   "foto": "media/diario-f784e9f54e9e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439008/fabiana-oliveira-the-voice-brazil-singer-dead-at-48?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1797953775
   }
  ]
 }
