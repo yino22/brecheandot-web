@@ -1,6 +1,21 @@
 {
- "actualizado": 1798088485,
+ "actualizado": 1798089715,
  "items": [
+  {
+   "id": "senal-81085be1a094",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "bronny james",
+   "texto": "Los Lakers buscan que Bronny James recupere ritmo de juego y minutos en la cancha tras superar un cuadro de gripe.",
+   "foto": "media/senal-81085be1a094.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/nba/articles/lakers-looking-bronny-james-reps-034206664.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798089715
+  },
   {
    "id": "senal-638370061345",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "deportes",
    "puntos": 65,
    "fecha": 1797914040
-  },
-  {
-   "id": "diario-7d047fdd611c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Congreso analizará Ley Mirabal y violencia vicaria",
-   "texto": "Una comisión bicameral en República Dominicana revisará artículo por artículo el proyecto de Ley Mirabal para garantizar que no viole la constitución o el código penal. Qué significa esto para la legislación sobre violencia vicaria.",
-   "foto": "media/diario-7d047fdd611c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/politica/congreso-nacional/2026/12/22/camara-de-diputados-analizara-ley-mirabal-y-violencia-vicaria/3755623",
-   "seccion": "dominicana",
-   "puntos": 25,
-   "fecha": 1797912451
   }
  ]
 }
