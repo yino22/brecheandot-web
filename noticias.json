@@ -1,6 +1,21 @@
 {
- "actualizado": 1798103257,
+ "actualizado": 1798104491,
  "items": [
+  {
+   "id": "senal-4a3650b058f3",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "jennifer aniston",
+   "texto": "La pareja de Jennifer Aniston, Jim Curtis, fue visto en público acompañado por una mujer rubia cuya identidad aún no ha sido revelada.",
+   "foto": "media/senal-4a3650b058f3.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.dailymail.com/tvshowbiz/article-16391409/Jennifer-Anistons-hypnotherapist-boyfriend-Jim-Curtis-catches-blonde-pal-Beverly-Hills-wine-bar.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798104491
+  },
   {
    "id": "senal-bf36851c64bc",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797928792
-  },
-  {
-   "id": "senal-e96c0d916335",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "justicia",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
-   "foto": "media/senal-e96c0d916335.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797927565
   }
  ]
 }
