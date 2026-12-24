@@ -1,6 +1,21 @@
 {
- "actualizado": 1798107216,
+ "actualizado": 1798108187,
  "items": [
+  {
+   "id": "senal-8782d3bb3421",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "blade",
+   "texto": "El director de la película 'Your Mother Your Mother Your Mother' reveló cómo Mahershala Ali canaliza a Clint Eastwood y ofreció detalles sobre la frustrada producción de la cinta de 'Blade'.",
+   "foto": "media/senal-8782d3bb3421.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798108187
+  },
   {
    "id": "cand-6106",
    "tipo": "noticia",
@@ -1862,21 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797933713
-  },
-  {
-   "id": "senal-3fcbd9b2fbea",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "margot robbie",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~100+ busquedas. Relacionado: Margot Robbie Is Bringing This Summery Shoe Trend Into Winter 2027",
-   "foto": "media/senal-3fcbd9b2fbea.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797932484
   }
  ]
 }
