@@ -1,6 +1,21 @@
 {
- "actualizado": 1798110647,
+ "actualizado": 1798111883,
  "items": [
+  {
+   "id": "senal-7ea30eac7cdd",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "car accident lawyer",
+   "texto": "La firma legal T. Madden & Associates explicó el funcionamiento de los daños punitivos en colisiones por conducción bajo los efectos del alcohol en Decatur. La aclaración se realizó en el marco del Mes Nacional de Prevención de la Conducción Impuelta.",
+   "foto": "media/senal-7ea30eac7cdd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://markets.financialcontent.com/wral/article/marketersmedia-2026-12-24-t-madden-and-associates-pc-decatur-car-accident-lawyer-explains-punitive-damages-in-dui-collisions-during-national-impaired-driving-prevention-month",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798111883
+  },
   {
    "id": "senal-82af27716508",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797936178
-  },
-  {
-   "id": "senal-26a5200bffac",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "moon",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~500+ busquedas. Relacionado: This Week’s Christmas Eve Supermoon Will Be the Closest Dec. 24 Full Moon to Earth in Nearly 240 Years—What to Know",
-   "foto": "media/senal-26a5200bffac.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.travelandleisure.com/how-to-see-the-christmas-eve-supermoon-in-2026-12392773",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797934948
   }
  ]
 }
