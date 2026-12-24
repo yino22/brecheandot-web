@@ -1,6 +1,21 @@
 {
- "actualizado": 1798123421,
+ "actualizado": 1798124914,
  "items": [
+  {
+   "id": "diario-293d0ef896f2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "La ONU pide calma por ejercicios militares de EE. UU. cerca de Cuba",
+   "texto": "El Comando Sur de Estados Unidos inició maniobras marítimas y anfibias cerca de la Bahía de Guantánamo, provocando advertencias de la ONU. Te contamos por qué los ejercicios militares de EE. UU. en el Caribe generan tensión regional.",
+   "foto": "media/diario-293d0ef896f2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/videos/mundo/estados-unidos/2026/12/24/onu-pide-calma-ante-ejercicios-militares-de-ee-uu-frente-a-cuba/3757948",
+   "seccion": "dominicana",
+   "puntos": 42,
+   "fecha": 1798124914
+  },
   {
    "id": "diario-27af886d49f4",
    "tipo": "noticia",
@@ -1866,21 +1881,6 @@
    "seccion": "entretenimiento",
    "puntos": 65,
    "fecha": 1797952080
-  },
-  {
-   "id": "diario-803edaaef8cb",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Andy Cohen comparte detalles sobre la salud de Bozoma Saint John tras su caída",
-   "texto": "Andy Cohen dio detalles sobre la recuperación de Bozoma Saint John días después de que la estrella de Real Housewives of Beverly Hills resultó herida en una caída desde un tercer piso.",
-   "foto": "media/diario-803edaaef8cb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439009/andy-cohen-shares-update-on-rhobhs-bozoma-saint-john-after-honeymoon-fall?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1797950538
   }
  ]
 }
