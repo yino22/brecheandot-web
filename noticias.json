@@ -1,6 +1,26 @@
 {
- "actualizado": 1798135356,
+ "actualizado": 1798135880,
  "items": [
+  {
+   "id": "cand-6114",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Fuerte tormenta llega a Nueva York y la Estatua de la Libertad",
+   "texto": "🚨 Watch how a massive storm moves over the Statue of Liberty this morning. A dramatic storm system was captured moving across the Upper New York Bay and the Statue of Liberty this morning, as severe weather strikes New York City and the surrounding region. How this weather event impacts morning commuters and local activities remains a key concern as conditions develop. Local authorities are closely monitoring the storm.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York City, United States — Dec 24, 2026\n\n🚨 Mira cómo una imponente tormenta cubre la Estatua de la Libertad esta mañana. Un impresionante sistema de tormentas fue captado cruzando la bahía superior de Nueva York y la Estatua de la Libertad esta mañana, mientras el mal tiempo azota la ciudad de Nueva York y la región circundante. Cómo este fenómeno meteorológico afecta el transporte matutino y las actividades locales sigue siendo la principal preocupación mientras evolucionan las condiciones. Las autoridades locales monitorean de cerca el avance de la tormenta.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#NewYorkCity #StatueOfLiberty #NYCStorm #brecheandot",
+   "foto": "media/cand-6114.jpg",
+   "video": "",
+   "youtube": "DXnViGsnyh8",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1919610159398859/",
+    "facebook_news": "https://www.facebook.com/reel/30508640022072368/",
+    "instagram": "https://www.instagram.com/reel/DhV0A-ohHcl/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722933487384448269",
+    "youtube": "https://www.youtube.com/shorts/DXnViGsnyh8"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798135880
+  },
   {
    "id": "diario-7e1bf804652f",
    "tipo": "noticia",
@@ -1870,21 +1890,6 @@
    "seccion": "economia",
    "puntos": 28,
    "fecha": 1797965690
-  },
-  {
-   "id": "diario-7f2039d6e330",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Ucrania protege un arbol de Navidad con red antidrones en Zaporiyia",
-   "texto": "Trabajadores en Zaporiyia, Ucrania, instalaron una red antidrones alrededor de un arbol de Navidad tras recientes ataques aereos que dejaron cinco heridos. Por que ocurre esto demuestra como los continuos ataques rusos siguen alterando la vida diaria en la region.",
-   "foto": "media/diario-7f2039d6e330.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/videos/mundo/europa/2026/12/22/ucrania-protege-un-arbol-de-navidad-de-los-ataques-rusos-con-drones/3756361",
-   "seccion": "dominicana",
-   "puntos": 58,
-   "fecha": 1797964284
   }
  ]
 }
