@@ -1,6 +1,21 @@
 {
- "actualizado": 1798134091,
+ "actualizado": 1798135356,
  "items": [
+  {
+   "id": "diario-7e1bf804652f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Daddy Yankee dedica canción navideña a su madre",
+   "texto": "Daddy Yankee estrena un nuevo homenaje musical dedicado a su madre en esta temporada navideña, compartiendo un mensaje personal con sus seguidores.",
+   "foto": "media/diario-7e1bf804652f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/entretenimiento/musica/20261224/mejor-regalo-navidad-esta-debajo-arbol-daddy-yankee-dedica-cancion-madre_934941.html",
+   "seccion": "deportes",
+   "puntos": 45,
+   "fecha": 1798135356
+  },
   {
    "id": "diario-e6e9da1d3529",
    "tipo": "noticia",
@@ -1870,26 +1885,6 @@
    "seccion": "dominicana",
    "puntos": 58,
    "fecha": 1797964284
-  },
-  {
-   "id": "cand-6014",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Trabajador sobrevive a aparatoso incendio de camión en Luisiana",
-   "texto": "🚨 A utility worker narrowly escapes as his bucket truck bursts into flames in Baton Rouge. A utility worker in Baton Rouge, Louisiana, sustained serious injuries after his bucket truck caught fire while he was elevated. Dramatic footage captured the worker struggling to escape the flames before emergency services responded to the scene. Authorities are currently investigating the cause of the accident involving the utility vehicle.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Baton Rouge, Estados Unidos — Dec 21, 2026\n\n🚨 Un trabajador de servicios públicos escapa por poco cuando su camión se incendia en Baton Rouge. Un trabajador de servicios públicos en Baton Rouge, Luisiana, resultó herido de gravedad después de que la canasta de su camión se incendiara mientras trabajaba en altura. Imágenes captaron al operario intentando escapar de las llamas antes de la llegada de los servicios de emergencia. Las autoridades investigan las causas del accidente con el vehículo de servicios públicos.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Louisiana #BatonRouge #Accident #brecheandot",
-   "foto": "media/cand-6014.jpg",
-   "video": "",
-   "youtube": "8LDuuwkrflc",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/974192712295275/",
-    "facebook_news": "https://www.facebook.com/reel/1002131989329513/",
-    "instagram": "https://www.instagram.com/reel/DhQqMs3gyx2/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722190679828434189",
-    "youtube": "https://www.youtube.com/shorts/8LDuuwkrflc"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797962947
   }
  ]
 }
