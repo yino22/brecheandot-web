@@ -1,6 +1,21 @@
 {
- "actualizado": 1798124914,
+ "actualizado": 1798126234,
  "items": [
+  {
+   "id": "diario-90bd89c1521a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Trisha Paytas Revela Pérdida de 80 Libras",
+   "texto": "La YouTuber Trisha Paytas compartió un video de antes y después detallando cómo perdió 80 libras usando GLP-1, explicando cómo los medicamentos para bajar de peso afectan a las celebridades.",
+   "foto": "media/diario-90bd89c1521a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439069/trisha-paytas-shows-off-80-lb-weight-loss-with-glp-1-medication?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 65,
+   "fecha": 1798126234
+  },
   {
    "id": "diario-293d0ef896f2",
    "tipo": "noticia",
@@ -1866,21 +1881,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1797953775
-  },
-  {
-   "id": "diario-18aacd5d5d0e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Actualización sobre Elizabeth Siders y sus 16 hijos",
-   "texto": "Elizabeth Siders y Gary Siders Jr. enfrentan 16 cargos por poner en peligro a menores. E! News informa sobre qué significa esto para los 16 niños ahora.",
-   "foto": "media/diario-18aacd5d5d0e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438985/siders-16-elizabeth-siders-gives-birth-lawyer-shares-update-on-kids?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 65,
-   "fecha": 1797952080
   }
  ]
 }
