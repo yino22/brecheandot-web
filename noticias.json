@@ -1,6 +1,21 @@
 {
- "actualizado": 1798138201,
+ "actualizado": 1798139092,
  "items": [
+  {
+   "id": "diario-c0524a429b08",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York flexibiliza la venta de gas pimienta para defensa personal",
+   "texto": "Las autoridades de Nueva York han flexibilizado las normas de venta de gas pimienta para facilitar el acceso a la defensa personal. Descubre cómo funciona la ley de gas pimienta en NY y qué significa esto para tu seguridad.",
+   "foto": "media/diario-c0524a429b08.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/shorts/nueva-york-flexibiliza-la-venta-de-gas-pimienta-tmvo13257785",
+   "seccion": "nueva-york",
+   "puntos": 68,
+   "fecha": 1798139092
+  },
   {
    "id": "cand-6115",
    "tipo": "noticia",
@@ -1872,21 +1887,6 @@
    "seccion": "clima",
    "puntos": 85,
    "fecha": 1797970794
-  },
-  {
-   "id": "diario-e332552b3c55",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Kelvin Cruz premia a campeones del torneo interbarrial de béisbol en Santo Domingo",
-   "texto": "El ministro Kelvin Cruz entregó los trofeos a los tres primeros lugares del Primer Torneo Interbarrial de Béisbol Santo Domingo 2026. Conoce cómo funciona el apoyo al deporte comunitario en República Dominicana.",
-   "foto": "media/diario-e332552b3c55.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/mas-deportes/2026/12/22/kelvin-cruz-premia-al-campeon-del-torneo-interbarrial-2026-2194148/",
-   "seccion": "deportes",
-   "puntos": 10,
-   "fecha": 1797969562
   }
  ]
 }
