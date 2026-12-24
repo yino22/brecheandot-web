@@ -1,6 +1,21 @@
 {
- "actualizado": 1798128960,
+ "actualizado": 1798130317,
  "items": [
+  {
+   "id": "diario-9a4aedfce121",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Bailarina de los Miami Heat colapsa en pleno show",
+   "texto": "Una bailarina de los Miami Heat se encuentra en recuperación tras sufrir una emergencia médica durante un partido de la NBA en diciembre. El incidente genera preguntas sobre la seguridad de los atletas y bailarines.",
+   "foto": "media/diario-9a4aedfce121.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439071/miami-heat-dancer-recovering-after-medical-emergency-during-bulls-game?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 52,
+   "fecha": 1798130317
+  },
   {
    "id": "diario-c6b363a54eb8",
    "tipo": "noticia",
@@ -1870,21 +1885,6 @@
    "seccion": "deportes",
    "puntos": 85,
    "fecha": 1797958470
-  },
-  {
-   "id": "diario-289938177b23",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Jennie Garth reaparece con sus tres hijas",
-   "texto": "Jennie Garth y sus hijas Luca, Lola y Fiona hicieron su primera aparición pública conjunta en más de 10 años, explicando por qué este raro momento familiar llamó la atención.",
-   "foto": "media/diario-289938177b23.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439014/jennie-garth-daughters-luca-lola-fiona-have-rare-red-carpet-moment?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 35,
-   "fecha": 1797957237
   }
  ]
 }
