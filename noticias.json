@@ -1,6 +1,21 @@
 {
- "actualizado": 1798146844,
+ "actualizado": 1798147069,
  "items": [
+  {
+   "id": "diario-047cf6d22f0e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York supera 500 casos de sarampión en el peor brote en EE.UU. en 30 años",
+   "texto": "Las autoridades sanitarias de Nueva York reportan más de 500 casos de sarampión, con el condado de Seneca concentrando la mayoría. Por qué este brote se extiende durante las fiestas genera alertas urgentes.",
+   "foto": "media/diario-047cf6d22f0e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/24/nueva-york-supera-los-500-casos-de-sarampion-en-medio-del-peor-brote-de-ee-uu-en-30-anos/",
+   "seccion": "nueva-york",
+   "puntos": 65,
+   "fecha": 1798147069
+  },
   {
    "id": "cand-4559",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "nueva-york",
    "puntos": 45,
    "fecha": 1797978529
-  },
-  {
-   "id": "diario-e37857b77e65",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Revelados los tres nominados al MVP de la MLB 2026",
-   "texto": "Las Grandes Ligas anunciaron a los tres candidatos finales al premio MVP 2026, desatando debates entre los fanáticos del béisbol.",
-   "foto": "media/diario-e37857b77e65.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/el-deporte/beisbol/20261222/tres-nominados-mvp-grandes-ligas-2026_934688.html",
-   "seccion": "deportes",
-   "puntos": 45,
-   "fecha": 1797977299
   }
  ]
 }
