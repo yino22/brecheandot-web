@@ -1,6 +1,21 @@
 {
- "actualizado": 1798090951,
+ "actualizado": 1798092181,
  "items": [
+  {
+   "id": "senal-156edf62b578",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "mavericks",
+   "texto": "LeBron James ha expresado su respaldo público a la joven promesa Cooper Flagg, saliendo al paso de los comentarios raciales y la controversia generada en torno al jugador de baloncesto.",
+   "foto": "media/senal-156edf62b578.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/outkick-sports/lebron-james-backs-cooper-flagg-face-bubbling-anti-white-basketball-player-narrative",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798092181
+  },
   {
    "id": "senal-2a68c434839f",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797916486
-  },
-  {
-   "id": "diario-bd464cff91d7",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Pemex admite retrasos en distribución de combustibles pero niega desabasto",
-   "texto": "Pemex reportó retrasos en la distribución de combustibles en México debido a mantenimientos en refinerías y mal clima en puertos. Esto es por qué ocurren los problemas de suministro y cómo te afecta.",
-   "foto": "media/diario-bd464cff91d7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-admite-retrasos-en-distribucion-de-combustibles-pero-niega-desabasto/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1797915281
   }
  ]
 }
