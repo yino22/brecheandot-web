@@ -1,6 +1,23 @@
 {
- "actualizado": 1798137849,
+ "actualizado": 1798137930,
  "items": [
+  {
+   "id": "cand-6116",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Sube cifra de muertos por derrumbe en Peru mientras siguen rescates",
+   "texto": "🚨 The death toll from the Peru landslide continues to rise as rescue teams search for survivors. The death toll from the Peru landslide increased significantly as emergency services and rescue teams continue search operations in the affected region, highlighting the ongoing risk of natural disasters in the area.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Peru — Dec 24, 2026\n\n🚨 Aumentan las victimas mortales por el deslizamiento de tierra en Peru mientras los equipos buscan sobrevivientes. La cifra de muertos por el deslizamiento de tierra en Peru aumento de forma significativa mientras los servicios de emergencia y rescate continuan las labores de busqueda en la region afectada, evidenciando el riesgo constante de desastres naturales en la zona.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Peru #Landslide #BreakingNews #brecheandot",
+   "foto": "media/cand-6116.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122153499891142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122113994259569228"
+   },
+   "seccion": "general",
+   "puntos": 75,
+   "fecha": 1798137929
+  },
   {
    "id": "diario-c0f8b1c5e130",
    "tipo": "noticia",
@@ -1870,21 +1887,6 @@
    "seccion": "nueva-york",
    "puntos": 25,
    "fecha": 1797968157
-  },
-  {
-   "id": "diario-712f8194cc00",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Hallan sin vida al influencer brasileño Matheus Mendes en hotel",
-   "texto": "El influencer brasileño Matheus Mendes fue hallado sin vida en una habitación de hotel, y las autoridades locales iniciaron una investigación formal para esclarecer los hechos.",
-   "foto": "media/diario-712f8194cc00.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/entretenimiento/redes-sociales/20261222/hallan-vida-influencer-brasileno-matheus-mendes-hotel-policia-investiga-caso_934664.html",
-   "seccion": "deportes",
-   "puntos": 75,
-   "fecha": 1797966924
   }
  ]
 }
