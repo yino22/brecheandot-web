@@ -1,6 +1,21 @@
 {
- "actualizado": 1798115618,
+ "actualizado": 1798116852,
  "items": [
+  {
+   "id": "senal-8d8813865038",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "wade wilson",
+   "texto": "Los creadores Gerry Duggan y Scott Koblish se vuelven a reunir para la nueva obra comica titulada 'Deadpool: Days of Future Pest'.",
+   "foto": "media/senal-8d8813865038.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.marvel.com/articles/comics/deadpool-days-of-future-pest-gerry-duggan-scott-koblish-april-pools-day-2027",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798116852
+  },
   {
    "id": "senal-d587f7522e39",
    "tipo": "tendencia",
@@ -1862,21 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797942318
-  },
-  {
-   "id": "senal-eec31481a0c7",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "grand theft auto vi",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~1000+ busquedas. Relacionado: 'Even Though the Game Is Finally Here, There's Still So Much Left to Discover' — the GTA 6 Superfans Who Spent Years Piecing Together the Map Now Have a New Mission",
-   "foto": "media/senal-eec31481a0c7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.ign.com/articles/the-gta-6-mapping-project-is-over-but-for-the-people-behind-it-the-work-has-only-just-begun",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797941090
   }
  ]
 }
