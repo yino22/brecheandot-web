@@ -1,6 +1,21 @@
 {
- "actualizado": 1798135880,
+ "actualizado": 1798136611,
  "items": [
+  {
+   "id": "diario-3f7310858d8d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Decomisan 1.3 toneladas de cocaina en Republica Dominicana",
+   "texto": "La DNCD incauto 1,319 paquetes de presunta cocaina y arresto a 13 sospechosos, incluyendo colombianos, dominicanos y haitianos, durante un operativo en Pedernales.",
+   "foto": "media/diario-3f7310858d8d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/sucesos/2026/12/24/dncd-realiza-incautacion-de-cocaina-en-operaciones-en-rd/3758105",
+   "seccion": "dominicana",
+   "puntos": 65,
+   "fecha": 1798136611
+  },
   {
    "id": "cand-6114",
    "tipo": "noticia",
@@ -1875,21 +1890,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797966608
-  },
-  {
-   "id": "diario-2a06d55029bf",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Diputados aprueba de forma definitiva el presupuesto de Javier Milei",
-   "texto": "Según informó Bloomberg Línea, la Cámara de Diputados de Argentina aprobó el presupuesto con 144 votos a favor, 6 en contra y 85 abstenciones tras avalar los cambios del Senado. Qué significa esto para el plan económico del gobierno.",
-   "foto": "media/diario-2a06d55029bf.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/diputados-da-aprobacion-definitiva-al-presupuesto-2027-de-javier-milei/",
-   "seccion": "economia",
-   "puntos": 28,
-   "fecha": 1797965690
   }
  ]
 }
