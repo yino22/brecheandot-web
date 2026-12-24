@@ -1,6 +1,21 @@
 {
- "actualizado": 1798097097,
+ "actualizado": 1798098328,
  "items": [
+  {
+   "id": "senal-14419e9af8ab",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "friday",
+   "texto": "El Parque Nacional Yosemite se encuentra bajo una advertencia de clima invernal para el jueves y el viernes, con una acumulación potencial de hasta 5 pulgadas de nieve.",
+   "foto": "media/senal-14419e9af8ab.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.dailynews.com/2026/12/23/yosemite-under-a-winter-weather-advisory-thursday-and-friday-potentially-5-inches-of-snow/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798098328
+  },
   {
    "id": "senal-481379e20142",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797922633
-  },
-  {
-   "id": "senal-b5c2dfdc7bcc",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "brisbane bullets",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Bullets to focus on things they can control",
-   "foto": "media/senal-b5c2dfdc7bcc.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.brisbanebullets.com.au/news/bullets-to-focus-on-things-they-can-control",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797921402
   }
  ]
 }
