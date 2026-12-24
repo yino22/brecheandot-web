@@ -1,25 +1,20 @@
 {
- "actualizado": 1798122149,
+ "actualizado": 1798122189,
  "items": [
   {
-   "id": "cand-6108",
+   "id": "diario-8f180527c244",
    "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Apagón afecta al aeropuerto de Raleigh-Durham en Navidad",
-   "texto": "🚨 Holiday travel chaos as Raleigh-Durham International Airport loses power! A major power outage plunged Raleigh-Durham International Airport in North Carolina into total darkness during the peak Christmas travel season. Passengers at RDU faced sudden disruptions and dark terminals as airport operations were impacted. Authorities are working to restore power while travellers experience delays.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Raleigh-Durham, North Carolina, USA — Dec 24, 2026\n\n🚨 ¡Caos de viaje en Navidad tras apagón en el aeropuerto de Raleigh-Durham! Un importante apagón dejó a oscuras el Aeropuerto Internacional de Raleigh-Durham en Carolina del Norte durante la temporada alta de viajes navideños. Los pasajeros en RDU enfrentaron interrupciones repentinas y terminales sin luz mientras las operaciones se veían afectadas. Las autoridades trabajan para restablecer el servicio mientras los viajeros sufren retrasos.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #RaleighDurham #AirportPowerOutage #ChristmasTravel #brecheandot",
-   "foto": "media/cand-6108.jpg",
+   "origen": "diario",
+   "titular": "Oficinas de Migración en República Dominicana ajustan horario por Navidad",
+   "texto": "Las oficinas administrativas de la Dirección General de Migración en República Dominicana atenderán hasta el mediodía del 24 de diciembre y cerrarán el 25. Los servicios en aeropuertos y fronteras operarán con normalidad, indicando cómo afecta esto a los usuarios.",
+   "foto": "media/diario-8f180527c244.jpg",
    "video": "",
-   "youtube": "HLHjKcpgO9o",
-   "redes": {
-    "facebook": "https://www.facebook.com/watch/?v=1199434989170925",
-    "facebook_news": "https://www.facebook.com/reel/2022760018692844/",
-    "instagram": "https://www.instagram.com/reel/DhVZ4eKhtax/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722874606222118174",
-    "youtube": "https://www.youtube.com/shorts/HLHjKcpgO9o"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798122148
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/cierre-de-oficinas-de-migracion-en-navidad-y-nochebuena/3757936",
+   "seccion": "dominicana",
+   "puntos": 20,
+   "fecha": 1798122189
   },
   {
    "id": "cand-4591",
