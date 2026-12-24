@@ -1,6 +1,21 @@
 {
- "actualizado": 1798130317,
+ "actualizado": 1798131564,
  "items": [
+  {
+   "id": "diario-879e0e982d21",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Fallece el actor Horacio Beamonte tras solicitar un procedimiento de muerte digna",
+   "texto": "El actor Horacio Beamonte falleció tras solicitar ortotanasia. Por qué se tomó esta decisión refleja la discusión ética y legal sobre los cuidados al final de la vida.",
+   "foto": "media/diario-879e0e982d21.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Univision Famosos",
+   "url_fuente": "https://www.univision.com/famosos/horacio-beamonte-actor-fallecio-muerte-digna-ortotanasia-quien-era",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1798131564
+  },
   {
    "id": "diario-9a4aedfce121",
    "tipo": "noticia",
@@ -1870,21 +1885,6 @@
    "seccion": "nueva-york",
    "puntos": 20,
    "fecha": 1797959742
-  },
-  {
-   "id": "diario-627409e3f94d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Condenan a prisión a médicos de Maradona",
-   "texto": "Un tribunal en Argentina condenó al médico, la psiquiatra y la coordinadora de Diego Maradona por su muerte en 2020. Por qué la justicia determinó responsabilidad penal en el fallecimiento de la estrella del Mundial 1986.",
-   "foto": "media/diario-627409e3f94d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/deportes/mas-deportes/2026/12/22/muerte-diego-maradona-y-condena-a-medicos-implicados/3756224",
-   "seccion": "deportes",
-   "puntos": 85,
-   "fecha": 1797958470
   }
  ]
 }
