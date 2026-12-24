@@ -1,6 +1,21 @@
 {
- "actualizado": 1798102026,
+ "actualizado": 1798103257,
  "items": [
+  {
+   "id": "senal-bf36851c64bc",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "power outage near me",
+   "texto": "Un globo metalizado hizo contacto con cables eléctricos y provocó un incendio en un poste, lo que generó un corte de energía en Spring Mountain Road.",
+   "foto": "media/senal-bf36851c64bc.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.fox5vegas.com/2026/12/21/mylar-balloon-hits-power-lines-ignites-pole-causes-outage-spring-mountain-road/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798103257
+  },
   {
    "id": "senal-d1fd1f596b49",
    "tipo": "tendencia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797927565
-  },
-  {
-   "id": "senal-48bd9c625804",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "deadpool",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~200+ busquedas. Relacionado: Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-   "foto": "media/senal-48bd9c625804.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797926338
   }
  ]
 }
