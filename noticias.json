@@ -1,6 +1,23 @@
 {
- "actualizado": 1798065114,
+ "actualizado": 1798074101,
  "items": [
+  {
+   "id": "cand-6105",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Colapso de almacén en Laredo deja víctimas fatales",
+   "texto": "🚨 Search and rescue operations are underway after a deadly warehouse collapse in Texas. Emergency response teams in Laredo, Texas, launched a search and rescue operation following a structural collapse. Strong winds brought down the walls of the warehouse, resulting in multiple fatalities at the scene. Authorities continue working in the area to secure the perimeter and investigate the incident.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Laredo, Texas — Dec 23, 2026\n\n🚨 Equipos de rescate buscan víctimas tras el colapso mortal de un almacén en Texas. Equipos de emergencia en Laredo, Texas, desplegaron una operación de búsqueda y rescate tras el colapso estructural de un edificio. Fuertes vientos derribaron las paredes del almacén, provocando múltiples muertes en el lugar. Las autoridades continúan trabajando en la zona para asegurar el perímetro y esclarecer los hechos.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Laredo #Texas #WarehouseCollapse #brecheandot",
+   "foto": "media/cand-6105.jpg",
+   "video": "media/cand-6105.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1353199563606835/",
+    "facebook_news": "https://www.facebook.com/reel/1725319359175993/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798074101
+  },
   {
    "id": "diario-6a0ba1b02920",
    "tipo": "noticia",
@@ -1856,21 +1873,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1797910970
-  },
-  {
-   "id": "diario-96ade24bb75b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Declaran culpable de delitos de odio a supremacista en NY",
-   "texto": "Un supremacista blanco fue declarado culpable de delitos de odio federales con resultado de muerte por el tiroteo masivo de 2022 en un supermercado de Buffalo, Nueva York, donde 10 personas murieron.",
-   "foto": "media/diario-96ade24bb75b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/crimen-y-violencia/un-hombre-que-en-2022-mato-a-10-personas-negras-en-un-supermercado-de-rcna615864",
-   "seccion": "nueva-york",
-   "puntos": 75,
-   "fecha": 1797909641
   }
  ]
 }
