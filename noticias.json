@@ -1,6 +1,21 @@
 {
- "actualizado": 1798108187,
+ "actualizado": 1798109418,
  "items": [
+  {
+   "id": "senal-117602937064",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "pittsburgh weather",
+   "texto": "Una amenaza de tormentas severas avanza hora por hora sobre la región de Cincinnati, afectando las condiciones meteorológicas locales.",
+   "foto": "media/senal-117602937064.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.wlwt.com/article/cincinnati-severe-weather-threat-storms-tornado-wednesday/74781713",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798109418
+  },
   {
    "id": "senal-8782d3bb3421",
    "tipo": "tendencia",
@@ -1862,21 +1877,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1797934189
-  },
-  {
-   "id": "senal-5d8db7c0995f",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "earthquake",
-   "texto": "Tema en tendencia en Google Trends (EE. UU.) · ~2000+ busquedas. Relacionado: Moderate mag. 4.2 earthquake - Qinghai, 200 km northeast of Nagqu, Tibet, China, on Tuesday, Dec 22, 2026, at 08:13 am (Shanghai time)",
-   "foto": "media/senal-5d8db7c0995f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.volcanodiscovery.com/earthquakes/quake-info/23874318/mag3quake-Dec-22-2026-China-.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797933713
   }
  ]
 }
