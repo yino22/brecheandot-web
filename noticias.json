@@ -1,6 +1,21 @@
 {
- "actualizado": 1798140322,
+ "actualizado": 1798141566,
  "items": [
+  {
+   "id": "diario-90d87007a408",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nick Cannon habla sobre su diagnóstico de narcisismo",
+   "texto": "Nick Cannon aborda los malentendidos sobre su diagnóstico de trastorno de personalidad narcisista recibido en 2024, explicando qué significa esto para su imagen pública.",
+   "foto": "media/diario-90d87007a408.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439076/nick-cannon-details-his-place-on-narcissistic-personality-disorder-spectrum?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1798141566
+  },
   {
    "id": "diario-db067f433ca6",
    "tipo": "noticia",
@@ -1877,21 +1892,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797973859
-  },
-  {
-   "id": "diario-14496376e805",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Miles de vuelos retrasados y cancelados por tormentas complican viajes navideños",
-   "texto": "Tormentas severas en todo el país provocaron miles de retrasos y cancelaciones de vuelos, complicando los viajes navideños de los pasajeros. Cómo te afecta en tu itinerario depende de las actualizaciones de las aerolíneas y alertas meteorológicas.",
-   "foto": "media/diario-14496376e805.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/clima/video/miles-de-vuelos-retrasados-y-cancelados-por-las-tormentas-complican-los-viajes-navidenos-tmvo13256873",
-   "seccion": "clima",
-   "puntos": 85,
-   "fecha": 1797973272
   }
  ]
 }
