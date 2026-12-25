@@ -1,6 +1,24 @@
 {
- "actualizado": 1798192508,
+ "actualizado": 1798193513,
  "items": [
+  {
+   "id": "cand-6118",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Ataque mortal en Kiev daña viviendas y una escuela antes del alto el fuego",
+   "texto": "🚨 A deadly attack hits Kyiv just before the ceasefire takes effect. A deadly strike on Kyiv damaged residential homes and a school, raising concerns about the ceasefire agreement.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Kyiv, Ukraine — Dec 23, 2026\n\n🚨 Un ataque mortal golpea Kiev justo antes de que entre en vigor el alto el fuego. Un ataque mortal en Kiev dañó viviendas residenciales y una escuela, generando preocupación sobre el acuerdo de alto el fuego.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Kyiv #Ukraine #brecheandot",
+   "foto": "media/cand-6118.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122153575155142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122114201385569228",
+    "instagram": "https://www.instagram.com/p/DhXiD0Yj8QR/"
+   },
+   "seccion": "general",
+   "puntos": 85,
+   "fecha": 1798193513
+  },
   {
    "id": "senal-829532dbc863",
    "tipo": "tendencia",
@@ -1880,21 +1898,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798023020
-  },
-  {
-   "id": "senal-c5aacc8bf427",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "grindr",
-   "texto": "Las líneas de ayuda para víctimas de violación se han visto inundadas de llamadas tras el caso de Joanne Young vinculado a la aplicación Grindr.",
-   "foto": "media/senal-c5aacc8bf427.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798021790
   }
  ]
 }
