@@ -1,6 +1,21 @@
 {
- "actualizado": 1798202345,
+ "actualizado": 1798203575,
  "items": [
+  {
+   "id": "senal-12e28992ddaa",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "apple iphone update security",
+   "texto": "Una vulnerabilidad en el certificado de iOS permite que atacantes cercanos fuercen a los iPhone a abrir archivos PDF a través de AirDrop sin necesidad de interacción del usuario.",
+   "foto": "media/senal-12e28992ddaa.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798203575
+  },
   {
    "id": "senal-055f481049e6",
    "tipo": "tendencia",
@@ -1879,21 +1894,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798034407
-  },
-  {
-   "id": "diario-e124f425ed63",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Latinoamérica supera a Wall Street en el rally navideño",
-   "texto": "Las bolsas de América Latina superaron el rendimiento de Wall Street durante el rally navideño, impulsadas por los mercados emergentes. Qué significa esto para los inversionistas es clave en las noticias financieras de la temporada.",
-   "foto": "media/diario-e124f425ed63.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/el-rally-de-santa-claus-ha-sido-tres-veces-mas-generoso-con-america-latina-que-con-wall-street/",
-   "seccion": "economia",
-   "puntos": 45,
-   "fecha": 1798033113
   }
  ]
 }
