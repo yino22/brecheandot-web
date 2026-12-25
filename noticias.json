@@ -1,6 +1,23 @@
 {
- "actualizado": 1798148304,
+ "actualizado": 1798163733,
  "items": [
+  {
+   "id": "cand-6119",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Loca persecución policial de camión en Mount Carmel, TN",
+   "texto": "🚨 A dangerous semi-truck police chase shocked drivers in Mount Carmel, Tennessee. A dramatic semi-truck police chase unfolded in Mount Carmel, Tennessee, involving law enforcement pursuing a heavy vehicle through local roads. Authorities worked to bring the truck to a safe stop while managing traffic and public safety risks. Details on what caused the pursuit and potential charges are currently being reviewed by local officials.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Mount Carmel, USA — Dec 24, 2026\n\n🚨 Una peligrosa persecución policial de un camión sorprendió a conductores en Mount Carmel, Tennessee. Una dramática persecución policial de un camión se desarrolló en Mount Carmel, Tennessee, involucrando a agentes que persiguieron a un vehículo pesado por las carreteras locales. Las autoridades trabajaron para detener el camión de manera segura mientras gestionaban el tráfico y los riesgos para la seguridad pública. Los detalles sobre qué provocó la persecución y los posibles cargos están siendo revisados por las autoridades locales.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #MountCarmel #PoliceChase #brecheandot",
+   "foto": "media/cand-6119.jpg",
+   "video": "media/cand-6119.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1834700237618987/",
+    "facebook_news": "https://www.facebook.com/reel/1932888514404410/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798163732
+  },
   {
    "id": "diario-46bc58d0db93",
    "tipo": "noticia",
@@ -1879,21 +1896,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1797980825
-  },
-  {
-   "id": "diario-7c907a8a1bc9",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Aerolíneas de EE. UU. flexibilizan cambios por tormenta",
-   "texto": "Aerolíneas como JetBlue, American Airlines, Delta y Southwest emitieron alertas por tormenta en la Costa Este. Cómo te afecta: los pasajeros pueden modificar sus itinerarios sin penalidades debido al mal tiempo.",
-   "foto": "media/diario-7c907a8a1bc9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/22/aerolineas-flexibilizan-cambios-ante-tormenta-de-nieve-en-ee-uu/3756303",
-   "seccion": "clima",
-   "puntos": 65,
-   "fecha": 1797979767
   }
  ]
 }
