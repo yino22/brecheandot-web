@@ -1,6 +1,26 @@
 {
- "actualizado": 1798207971,
+ "actualizado": 1798208432,
  "items": [
+  {
+   "id": "cand-6122",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Rescatan a niño colgado de rueda de la fortuna en México",
+   "texto": "🚨 A terrifying moment was caught on camera at a fair in Torreón. A child was rescued safely after hanging from a moving Ferris wheel for nearly a full rotation at a local fair in Torreón, Coahuila, Mexico. Bystanders and operators rushed to intervene during the incident, preventing a tragedy. Ferris wheel safety in Mexico is now being reviewed following the event.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Torreón, Coahuila, Mexico — Dec 25, 2026\n\n🚨 Un momento aterrador fue captado en cámara en una feria de Torreón. Un niño fue rescatado sano y salvo tras quedar colgado de una rueda de la fortuna en movimiento durante casi una vuelta completa en una feria local de Torreón, Coahuila, México. Testigos y operadores intervinieron de inmediato para evitar una tragedia. La seguridad en juegos mecánicos en México es ahora cuestionada tras el evento.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Torreon #FerrisWheel #Mexico #brecheandot",
+   "foto": "media/cand-6122.jpg",
+   "video": "",
+   "youtube": "zjfcv9DunE8",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1194239399651961/",
+    "facebook_news": "https://www.facebook.com/reel/1515969647165875/",
+    "instagram": "https://www.instagram.com/reel/DhX-dT1IPX2/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723245051014384910",
+    "youtube": "https://www.youtube.com/shorts/zjfcv9DunE8"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798208432
+  },
   {
    "id": "cand-5941",
    "tipo": "noticia",
@@ -1879,21 +1899,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798040620
-  },
-  {
-   "id": "diario-8ad10a9a0413",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Rawayana agota seis conciertos en Caracas en horas",
-   "texto": "Rawayana agotó seis conciertos en Caracas en pocas horas, reflejando una demanda masiva de entradas. Por qué los fans piden más fechas es el tema del momento.",
-   "foto": "media/diario-8ad10a9a0413.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/vida-y-estilo/conciertos/2026/12/23/rawayana-agota-en-horas-seis-conciertos-en-caracas-y-piden-mas-fechas-2194714/",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798038954
   }
  ]
 }
