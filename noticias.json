@@ -1,6 +1,21 @@
 {
- "actualizado": 1798219830,
+ "actualizado": 1798221061,
  "items": [
+  {
+   "id": "diario-e0522f800711",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Jake Paul al hospital tras brutal nocaut en Dubái",
+   "texto": "Jake Paul fue hospitalizado tras un nocaut fulminante en un evento de boxeo en Dubái. Qué significa esto para su carrera en el deporte genera incertidumbre.",
+   "foto": "media/diario-e0522f800711.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/deportes/boxeo/jake-paul-boxeo-nocaut-dubai-hospitalizacion-proxima-pelea-b3108459.html",
+   "seccion": "deportes",
+   "puntos": 75,
+   "fecha": 1798221061
+  },
   {
    "id": "diario-95ffac3c3730",
    "tipo": "noticia",
@@ -1884,21 +1899,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798056163
-  },
-  {
-   "id": "diario-f444e39e7fba",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Alerta por inundaciones en NYC en Navidad",
-   "texto": "Fuertes lluvias y riesgos de inundaciones afectan a la ciudad de Nueva York durante las celebraciones de Navidad, generando preocupación urgente para residentes en sótanos y viajeros.",
-   "foto": "media/diario-f444e39e7fba.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/23/nyc-en-alerta-por-fuertes-lluvias-e-inundaciones-durante-las-celebraciones-de-navidad/",
-   "seccion": "clima",
-   "puntos": 75,
-   "fecha": 1798054816
   }
  ]
 }
