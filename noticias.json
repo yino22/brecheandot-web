@@ -1,6 +1,21 @@
 {
- "actualizado": 1798212393,
+ "actualizado": 1798213623,
  "items": [
+  {
+   "id": "diario-df8f65d896e0",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "COE reporta nueve muertes durante el asueto navideño en República Dominicana",
+   "texto": "El Centro de Operaciones de Emergencias COE de República Dominicana informó sobre nueve fallecimientos durante el operativo del asueto navideño. Palabras clave: COE, muertes navidad Republica Dominicana, accidentes transito.",
+   "foto": "media/diario-df8f65d896e0.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/gobierno/20261225/nueve-personas-han-muerto-asueto-navideno_934998.html",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798213623
+  },
   {
    "id": "diario-179119354c35",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798045883
-  },
-  {
-   "id": "diario-84315a297013",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Tormenta invernal golpea EE.UU.: cancelaciones y apagones",
-   "texto": "Una severa tormenta invernal en EE.UU. dejó un muerto, cortes masivos de electricidad y cientos de vuelos cancelados, afectando los viajes de Navidad. Cómo te afecta si viajas por aeropuertos de Estados Unidos.",
-   "foto": "media/diario-84315a297013.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/estados-unidos/2026/12/23/tormenta-invernal-golpea-ee-uu-y-complica-viajes-navidenos-2194823/",
-   "seccion": "clima",
-   "puntos": 85,
-   "fecha": 1798045144
   }
  ]
 }
