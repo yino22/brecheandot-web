@@ -1,6 +1,23 @@
 {
- "actualizado": 1798168262,
+ "actualizado": 1798172559,
  "items": [
+  {
+   "id": "cand-6121",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Olas gigantes golpean ventanas del segundo piso en Milford, Connecticut",
+   "texto": "🚨 Terrifying waves batter a coastal home in Milford, Connecticut, reaching the second floor. Wild scenes unfolded in Milford, Connecticut, as massive ocean waves crashed directly against the second-floor windows of a beachfront home during severe coastal weather. Why coastal flooding happens and how high tides impact waterfront properties in New England. Authorities continue to monitor local conditions as strong waves batter the shoreline.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Milford, Estados Unidos — Dec 24, 2026\n\n🚨 Olas aterradoras azotan una casa en la costa de Milford, Connecticut, llegando hasta el segundo piso. Fuertes escenas se registraron en Milford, Connecticut, cuando enormes olas del mar impactaron directamente contra las ventanas del segundo piso de una casa frente a la playa durante el mal clima costero. Por qué ocurren las inundaciones costeras y cómo las mareas altas afectan las propiedades frente al mar en Nueva Inglaterra. Las autoridades continúan monitoreando las condiciones locales mientras las fuertes olas azotan la costa.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Milford #Connecticut #Weather #brecheandot",
+   "foto": "media/cand-6121.jpg",
+   "video": "media/cand-6121.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1715789540156226/",
+    "facebook_news": "https://www.facebook.com/watch/?v=1172307305445228"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798172559
+  },
   {
    "id": "cand-6120",
    "tipo": "noticia",
@@ -1879,22 +1896,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798003026
-  },
-  {
-   "id": "cand-6096",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Reincidente detenido por la NYPD tras ataque en el metro de Harlem",
-   "texto": "🚨 Raw footage shows the moment NYPD officers rush to stop a violent subway assault in Harlem. On Monday night, NYPD officers rushed onto a Harlem subway platform to pull a violent repeat offender off a 29-year-old woman after a brutal assault. The suspect, who had been previously freed without bail, was quickly tackled and secured by police at the scene. This incident highlights ongoing concerns regarding repeat offenders in the New York City subway system.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, United States — Dec 22, 2026\n\n🚨 Imágenes muestran el momento en que agentes de la NYPD detienen un violento ataque en el metro de Harlem. El lunes por la noche, agentes de la NYPD irrumpieron en un andén del metro de Harlem para apartar a un violento delincuente reincidente de una mujer de 29 años tras un brutal ataque. El sospechoso, que había sido liberado previamente sin fianza, fue interceptado y sometido rápidamente por la policía en el lugar. Este incidente resalta las crecientes preocupaciones sobre la seguridad y el manejo de reincidentes en el sistema de transporte de Nueva York.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#HarlemSubway #NYPD #NewYorkNews #brecheandot",
-   "foto": "media/cand-6096.jpg",
-   "video": "media/cand-6096.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhRaxnEhKr0/"
-   },
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1797988173
   }
  ]
 }
