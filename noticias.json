@@ -1,6 +1,24 @@
 {
- "actualizado": 1798234753,
+ "actualizado": 1798242272,
  "items": [
+  {
+   "id": "cand-6132",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Agentes armados de ICE arrestan a sospechoso de asesinato en Minneapolis",
+   "texto": "🚨 HEAVILY armed ICE agents just conducted a raid in Minneapolis and picked up a wanted murder suspect. ICE agents carried out an armed raid in Minneapolis, Minnesota, resulting in the arrest of an Ecuadorian man wanted for murder. Federal immigration authorities took the suspect into custody during the operation. This case highlights immigration enforcement actions and what this means for local policy debates.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Minneapolis, United States — Dec 25, 2026\n\n🚨 Agentes fuertemente armados de ICE realizaron un operativo en Minneapolis y detuvieron a un sospechoso. Agentes de ICE ejecutaron un operativo armado en Minneapolis, Minnesota, que resultó en la captura de un ciudadano ecuatoriano buscado por asesinato. Las autoridades federales de inmigración detuvieron al sospechoso durante la redada. Este caso resalta las acciones de deportación y qué significa esto para el debate político local.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #ICE #Minneapolis #brecheandot",
+   "foto": "media/cand-6132.jpg",
+   "video": "media/cand-6132.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1229427152946544/",
+    "facebook_news": "https://www.facebook.com/reel/1726626429169115/",
+    "instagram": "https://www.instagram.com/reel/DhY-9JKh25Q/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798242271
+  },
   {
    "id": "cand-6130",
    "tipo": "noticia",
@@ -1888,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798093410
-  },
-  {
-   "id": "senal-156edf62b578",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "mavericks",
-   "texto": "LeBron James ha expresado su respaldo público a la joven promesa Cooper Flagg, saliendo al paso de los comentarios raciales y la controversia generada en torno al jugador de baloncesto.",
-   "foto": "media/senal-156edf62b578.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/outkick-sports/lebron-james-backs-cooper-flagg-face-bubbling-anti-white-basketball-player-narrative",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798092181
   }
  ]
 }
