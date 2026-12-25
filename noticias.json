@@ -1,6 +1,25 @@
 {
- "actualizado": 1798232299,
+ "actualizado": 1798232983,
  "items": [
+  {
+   "id": "cand-4584",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "How was the radio born? 📻 In 1887, Heinrich Hertz proved that the invisible waves Maxwell had predicted really existed.",
+   "texto": "How was the radio born? 📻 In 1887, Heinrich Hertz proved that the invisible waves Maxwell had predicted really existed. In 1895, Guglielmo Marconi turned them into messages without wires, and on December 12, 1901, he sent the letter S in Morse code across the Atlantic, from Cornwall to Newfoundland. In 1906, Reginald Fessenden broadcast the first voice and music on radio, and by 1920 radio had entered every home. Today, those same waves carry music, news and voices to every corner of the world. 📚 Aprendiendo con Brecheandot\n\n#AprendiendoConBrecheandot #Radio #GuglielmoMarconi #History #Inventions #Science #BRECHEANDOT\n\nCan you imagine a world without radio? Leave your opinion in the comments!\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.",
+   "foto": "media/cand-4584.jpg",
+   "video": "media/cand-4584.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1410299581033533/",
+    "facebook_news": "https://www.facebook.com/reel/2689183928265137/",
+    "instagram": "https://www.instagram.com/reel/DhYtLtgTWsM/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723350410953608462"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798232983
+  },
   {
    "id": "diario-0c69f3826154",
    "tipo": "noticia",
@@ -1883,21 +1902,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798089715
-  },
-  {
-   "id": "senal-638370061345",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "luka doncic injury",
-   "texto": "Los Lakers han actualizado el parte médico de Luka Doncic de cara a su próximo partido contra los Pacers.",
-   "foto": "media/senal-638370061345.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nba/articles/lakers-huge-luka-doncic-injury-023445568.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798088485
   }
  ]
 }
