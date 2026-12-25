@@ -1,6 +1,21 @@
 {
- "actualizado": 1798180206,
+ "actualizado": 1798181435,
  "items": [
+  {
+   "id": "senal-2846e77b60b7",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "bowl game",
+   "texto": "Un nuevo informe señala que la mayoría de los partidos de postemporada del fútbol americano universitario (bowl games) podrían ser cancelados debido a la implementación de un nuevo formato de playoffs de 24 equipos.",
+   "foto": "media/senal-2846e77b60b7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798181435
+  },
   {
    "id": "senal-b6e6bfd5016e",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798010594
-  },
-  {
-   "id": "senal-c904d6414cea",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "namor",
-   "texto": "El actor Tenoch Huerta abordó la conexión de su personaje Namor con los X-Men de cara a su participación en la película 'Avengers: Doomsday'.",
-   "foto": "media/senal-c904d6414cea.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://movieweb.com/mcu-namor-x-men/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798009272
   }
  ]
 }
