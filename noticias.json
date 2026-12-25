@@ -1,6 +1,21 @@
 {
- "actualizado": 1798229841,
+ "actualizado": 1798231067,
  "items": [
+  {
+   "id": "diario-0bd63ed202f1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cuba despide a la leyenda del béisbol Pedro Chávez",
+   "texto": "Pedro Chávez, leyenda del béisbol en Cuba, falleció a los 90 años tras una enfermedad renal. Su muerte enluta a los aficionados del deporte en Cuba y recuerda su gran legado.",
+   "foto": "media/diario-0bd63ed202f1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/mundo/cuba/2026/12/25/cuba-despide-a-pedro-chavez-leyenda-del-beisbol-nacional-2195778/",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1798231067
+  },
   {
    "id": "diario-3ff667ed431c",
    "tipo": "noticia",
@@ -1884,21 +1899,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798074101
-  },
-  {
-   "id": "diario-6a0ba1b02920",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Leonardo DiCaprio rinde tributo a Clint Eastwood",
-   "texto": "Leonardo DiCaprio compartió un sentido tributo en Instagram recordando a Clint Eastwood tras su fallecimiento, destacando su trabajo conjunto en el drama biográfico J. Edgar de 2011.",
-   "foto": "media/diario-6a0ba1b02920.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/revista/cine/2026/12/23/lo-que-dijo-leonardo-dicaprio-sobre-clint-eastwood/3757497",
-   "seccion": "dominicana",
-   "puntos": 50,
-   "fecha": 1798065114
   }
  ]
 }
