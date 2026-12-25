@@ -1,6 +1,21 @@
 {
- "actualizado": 1798211050,
+ "actualizado": 1798212393,
  "items": [
+  {
+   "id": "diario-179119354c35",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Familia dominicana de Moca muere en accidente en NY tras liberación de su hijo",
+   "texto": "Cuatro miembros de una familia dominicana de Moca fallecieron en un accidente de tránsito en la autopista Interestatal 87 en Saugerties, Nueva York. La familia retornaba a Brooklyn tras la liberación de Jordy López, de 26 años, exonerado de cargos injustos.",
+   "foto": "media/diario-179119354c35.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/25/cuatro-dominicanos-de-moca-mueren-en-accidente-en-nueva-york/3758489",
+   "seccion": "nueva-york",
+   "puntos": 70,
+   "fecha": 1798212393
+  },
   {
    "id": "diario-162f8d69acc0",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "clima",
    "puntos": 85,
    "fecha": 1798045144
-  },
-  {
-   "id": "diario-f896eb5c8abd",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Republica Dominicana despliega 50,000 rescatistas en fiestas",
-   "texto": "El Centro de Operaciones de Emergencias puso en marcha el operativo Prevencion por la Vida en Republica Dominicana, desplegando 50376 voluntarios, 1389 puestos y 627 ambulancias por Navidad y Ano Nuevo.",
-   "foto": "media/diario-f896eb5c8abd.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/nacional/2026/12/23/coe-despliega-operativo-prevencion-por-la-vida-en-festividades/3757187",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798043571
   }
  ]
 }
