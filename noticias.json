@@ -1,6 +1,21 @@
 {
- "actualizado": 1798177735,
+ "actualizado": 1798178970,
  "items": [
+  {
+   "id": "senal-bf30c5d920d4",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "power outage nyc",
+   "texto": "Un cable de servicio bajo provocó un apagón eléctrico en la ciudad de Nueva York, afectando el suministro de energía en la zona.",
+   "foto": "media/senal-bf30c5d920d4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.newsbreak.com/new-york-city-ny/crime/9951-20701_1798123088_spjpgnsi-low-hanging-service-line-and-area-power-outage",
+   "seccion": "nueva-york",
+   "puntos": null,
+   "fecha": 1798178970
+  },
   {
    "id": "senal-6d969b3a1cdf",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798008037
-  },
-  {
-   "id": "senal-039a0eb7a226",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "morez johnson jr.",
-   "texto": "A pesar de la preocupación de los aficionados de los Mavericks por Morez Johnson Jr., el entrenador Dusty May mantiene la calma y desestima dichos temores.",
-   "foto": "media/senal-039a0eb7a226.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nba/articles/mavericks-fans-may-worried-morez-184006061.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798006806
   }
  ]
 }
