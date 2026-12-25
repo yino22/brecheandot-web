@@ -1,6 +1,26 @@
 {
- "actualizado": 1798214897,
+ "actualizado": 1798215045,
  "items": [
+  {
+   "id": "cand-6125",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Ventisca navideña en Buffalo parece a la velocidad de la luz",
+   "texto": "🚨 It looks like light speed, but it's just a Christmas morning blizzard. Captured by Noah Miller on Christmas morning northeast of Buffalo, New York, a stunning weather video shows heavy snow rushing past the camera with an intense visual effect resembling light speed. Why this winter storm creates such extreme visual conditions depends on the heavy snowfall rates and fierce winds hitting the region. Local weather watchers shared the striking footage online as holiday travel was impacted.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Buffalo, Estados Unidos — Dec 25, 2026\n\n🚨 Parece la velocidad de la luz, pero es una ventisca en plena Navidad. Capturado por Noah Miller la mañana de Navidad al noreste de Buffalo, Nueva York, un impresionante video meteorológico muestra nieve intensa pasando velozmente frente a la cámara con un efecto visual parecido a la velocidad de la luz. Por qué esta tormenta invernal crea condiciones visuales tan extremas se debe a las fuertes tasas de nevada y vientos feroces que golpean la región. Observadores del clima compartieron las impactantes imágenes mientras los viajes festivos se veían afectados.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #BuffaloWeather #ChristmasStorm #brecheandot",
+   "foto": "media/cand-6125.jpg",
+   "video": "",
+   "youtube": "37hcahNCX-Q",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/3278220422388969/",
+    "facebook_news": "https://www.facebook.com/reel/2447548139391686/",
+    "instagram": "https://www.instagram.com/reel/DhYLEu5OeZJ/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723273548042669325",
+    "youtube": "https://www.youtube.com/shorts/37hcahNCX-Q"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798215045
+  },
   {
    "id": "diario-6543be272124",
    "tipo": "noticia",
@@ -1874,21 +1894,6 @@
    "seccion": "deportes",
    "puntos": 15,
    "fecha": 1798047881
-  },
-  {
-   "id": "diario-afafb5b89902",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Deuda para financiar la IA alcanzaría $940.000 millones",
-   "texto": "Un informe de Morgan Stanley proyecta que la deuda de los gigantes tecnológicos para financiar inteligencia artificial alcanzará un pico de 940.000 millones de dólares en 2027, con microchips como garantía. Qué significa esto para el mercado tecnológico.",
-   "foto": "media/diario-afafb5b89902.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/la-deuda-para-financiar-la-ia-creceria-40-en-2027-y-podria-escalar-a-us940000-millones/",
-   "seccion": "economia",
-   "puntos": 32,
-   "fecha": 1798046650
   }
  ]
 }
