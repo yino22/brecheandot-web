@@ -1,6 +1,21 @@
 {
- "actualizado": 1798226140,
+ "actualizado": 1798227374,
  "items": [
+  {
+   "id": "diario-39c7aa18ec43",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Por qué el desempleo en Argentina no bajaría en 2027",
+   "texto": "El economista Bulat analiza la recompra de deuda en Argentina y por qué el desempleo no bajaría en 2027, explicando cómo funciona el plan económico de Caputo.",
+   "foto": "media/diario-39c7aa18ec43.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/un-bazooka-menor-al-que-anuncia-milei-y-por-que-el-desempleo-no-bajaria-en-2027-segun-bulat/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798227374
+  },
   {
    "id": "diario-db66db0d8b13",
    "tipo": "noticia",
@@ -1879,26 +1894,6 @@
    "seccion": "clima",
    "puntos": 45,
    "fecha": 1798061288
-  },
-  {
-   "id": "cand-6103",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Rusia golpea a Ucrania con mortales ataques antes del alto el fuego",
-   "texto": "🚨 At least 14 people are dead after massive strikes hit Ukraine just hours before a Christmas ceasefire. Russia launched a massive wave of missiles and drones targeting Kyiv, Zaporizhzhia, and other Ukrainian regions, resulting in at least 14 deaths and severe infrastructure damage. Moscow stated that the targets included military, energy, and port sites. This escalation occurred just hours before a planned Christmas ceasefire.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Kyiv and Zaporizhzhia, Ukraine — Dec 23, 2026\n\n🚨 Al menos 14 muertos tras fuertes ataques en Ucrania horas antes del alto el fuego navideño. Rusia lanzó una masiva oleada de misiles y drones contra Kiev, Zaporiyia y otras regiones ucranianas, dejando al menos 14 muertos y graves daños en infraestructuras. Moscú afirmó que los objetivos incluyeron instalaciones militares, energéticas y portuarias. Esta escalada ocurrió pocas horas antes de un alto el fuego navideño previsto.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ukraine #Russia #brecheandot",
-   "foto": "media/cand-6103.jpg",
-   "video": "",
-   "youtube": "EJAHr00B2TU",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1182715590840763/",
-    "facebook_news": "https://www.facebook.com/reel/4561476704166239/",
-    "instagram": "https://www.instagram.com/reel/DhTlpeFMfKA/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722612871615548686",
-    "youtube": "https://www.youtube.com/shorts/EJAHr00B2TU"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798061223
   }
  ]
 }
