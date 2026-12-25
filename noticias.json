@@ -1,6 +1,21 @@
 {
- "actualizado": 1798175277,
+ "actualizado": 1798176507,
  "items": [
+  {
+   "id": "senal-7c3c90ab21bd",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "florence pugh",
+   "texto": "La actriz británica Florence Pugh mantiene una relación sentimental discreta con otro actor de su misma nacionalidad.",
+   "foto": "media/senal-7c3c90ab21bd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798176507
+  },
   {
    "id": "senal-7c810b44faa8",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798005578
-  },
-  {
-   "id": "senal-3bbc475e5ec8",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "usc basketball",
-   "texto": "Jalen Cox encestó una difícil bandeja para ampliar la ventaja de USC sobre Western Michigan en el partido de baloncesto universitario.",
-   "foto": "media/senal-3bbc475e5ec8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/video/6410076563112",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798004254
   }
  ]
 }
