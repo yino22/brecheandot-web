@@ -1,6 +1,21 @@
 {
- "actualizado": 1798190049,
+ "actualizado": 1798191279,
  "items": [
+  {
+   "id": "senal-fca952d14fb6",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "sydney kings",
+   "texto": "Los Sydney Kings se enfrentan a los Illawarra Hawks en un anticipado duelo correspondiente a la decimocuarta ronda del campeonato de baloncesto.",
+   "foto": "media/senal-fca952d14fb6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.sydneykings.com/news/round-14-preview---kings-vs-hawks",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798191279
+  },
   {
    "id": "senal-aded37ec55b1",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798020560
-  },
-  {
-   "id": "senal-54fdec532c47",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "christmas 2026",
-   "texto": "Una severa tormenta durante la semana de Navidad amenaza a la región sur con la formación de tornados destructivos.",
-   "foto": "media/senal-54fdec532c47.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (Rep. Dom.)",
-   "url_fuente": "https://weather.com/2026/12/22/storms/severe/christmas-week-severe-storms-forecast",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798019332
   }
  ]
 }
