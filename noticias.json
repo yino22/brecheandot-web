@@ -1,6 +1,23 @@
 {
- "actualizado": 1798163947,
+ "actualizado": 1798168101,
  "items": [
+  {
+   "id": "cand-6120",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Camiones de correo del USPS inundados en Nueva Jersey",
+   "texto": "🚨 Watch the shocking moment powerful floods swallow USPS mail trucks in New Jersey. Severe flooding in Belleville, New Jersey, completely submerged a fleet of United States Postal Service mail trucks during a powerful storm. The severe weather caused rapid water accumulation in the area, impacting local postal operations and vehicles. Footage captured the heavy damage left behind by the rising waters.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Belleville, New Jersey, Estados Unidos — Dec 24, 2026\n\n🚨 Mira el impactante momento en que fuertes inundaciones tragan camiones postales en Nueva Jersey. Severas inundaciones en Belleville, Nueva Jersey, sumergieron por completo una flota de camiones de correo del Servicio Postal de Estados Unidos durante una potente tormenta. El mal tiempo provocó una rápida acumulación de agua en la zona, afectando los vehículos y las operaciones postales locales. Las imágenes capturaron los daños causados por la crecida del agua.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #NewJersey #USPS #Flooding #brecheandot",
+   "foto": "media/cand-6120.jpg",
+   "video": "media/cand-6120.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1542865771055794/",
+    "facebook_news": "https://www.facebook.com/reel/1798526427908725/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798168100
+  },
   {
    "id": "cand-6119",
    "tipo": "noticia",
@@ -1879,22 +1896,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1797988173
-  },
-  {
-   "id": "cand-6095",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Desinfectan a pasajeros de un avión en Indonesia para prevenir ingreso de virus",
-   "texto": "🚨 Strict disinfection measures are implemented for travelers arriving in Indonesia. Footage captured passengers at an airport in Indonesia being thoroughly disinfected immediately after disembarking from their plane. This protocol aims to prevent the entry of viruses into the country amid growing health security concerns. How this disinfection process works involves targeted spraying procedures applied to arriving travelers.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Indonesia — Dec 22, 2026\n\n🚨 Implementan estrictas medidas de desinfección a viajeros que llegan a Indonesia. Imágenes captaron el momento en que pasajeros en un aeropuerto de Indonesia fueron desinfectados inmediatamente después de bajar de su avión. Este protocolo tiene como objetivo prevenir la entrada de virus al país en medio de crecientes controles de seguridad sanitaria. Cómo funciona este proceso de desinfección incluye procedimientos de aspersión aplicados a los viajeros a su llegada.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Indonesia #HealthSecurity #brecheandot",
-   "foto": "media/cand-6095.jpg",
-   "video": "media/cand-6095.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhRMu9hh-tw/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1797980825
   }
  ]
 }
