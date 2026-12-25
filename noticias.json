@@ -1,6 +1,21 @@
 {
- "actualizado": 1798216131,
+ "actualizado": 1798217365,
  "items": [
+  {
+   "id": "diario-f8fcbac71df1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere a los 11 años la hija de la influencer Roxanne Lloyd por cáncer",
+   "texto": "Roxanne Lloyd anunció el fallecimiento de su hija de 11 años tras una larga batalla contra el cáncer. Por qué los casos de cáncer infantil conmueven a millones.",
+   "foto": "media/diario-f8fcbac71df1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Univision Famosos",
+   "url_fuente": "https://www.univision.com/famosos/muere-hija-influencer-roxanne-lloyd-padecia-cancer",
+   "seccion": "deportes",
+   "puntos": 75,
+   "fecha": 1798217365
+  },
   {
    "id": "diario-5fb777ac5392",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "dominicana",
    "puntos": 20,
    "fecha": 1798050919
-  },
-  {
-   "id": "diario-e32fd1effd02",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "50 Cent recibe el perdón oficial en NY por delitos de 1994",
-   "texto": "La gobernadora de Nueva York, Kathy Hochul, otorgó un perdón al rapero Curtis Jackson, conocido como 50 Cent, por sus delitos de drogas de 1994. Te contamos qué significa esto para el artista y sus antecedentes.",
-   "foto": "media/diario-e32fd1effd02.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439047/50-cent-reacts-to-kathy-hochul-pardoning-him-for-past-drug-conviction?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 48,
-   "fecha": 1798049367
   }
  ]
 }
