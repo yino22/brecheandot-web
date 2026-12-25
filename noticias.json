@@ -1,6 +1,21 @@
 {
- "actualizado": 1798172780,
+ "actualizado": 1798175277,
  "items": [
+  {
+   "id": "senal-7c810b44faa8",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "roblox",
+   "texto": "La Comisión Federal de Comercio (FTC) de Estados Unidos demandó a la plataforma Roblox, acusándola de engañar a los padres sobre la seguridad infantil en su entorno digital.",
+   "foto": "media/senal-7c810b44faa8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798175277
+  },
   {
    "id": "cand-6121",
    "tipo": "noticia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798004254
-  },
-  {
-   "id": "senal-6c691e7b8b9b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "david letterman",
-   "texto": "El legendario presentador de televisión David Letterman ha acaparado la atención del público tras conocerse nuevos detalles sobre su único hijo, Harry Letterman.",
-   "foto": "media/senal-6c691e7b8b9b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.instyle.com/david-letterman-son-harry-12402509",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798003026
   }
  ]
 }
