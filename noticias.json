@@ -1,6 +1,21 @@
 {
- "actualizado": 1798200750,
+ "actualizado": 1798201117,
  "items": [
+  {
+   "id": "senal-b958506d2194",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "delta flight status",
+   "texto": "Un avión de Delta se salió de la calle de rodaje en el aeropuerto de MSP debido a las condiciones de nieve, sin que se reportaran personas lesionadas.",
+   "foto": "media/senal-b958506d2194.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-taxiway-at-msp-amid-snowy-conditions-no-injuries-reported/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798201117
+  },
   {
    "id": "cand-6117",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798031716
-  },
-  {
-   "id": "senal-9e7fb22f90da",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "greg gutfeld",
-   "texto": "El presentador de televisión Greg Gutfeld reflexionó sobre la paternidad a los 60 años y aconsejó a las personas solteras sin hijos que han sido engañadas sobre ese estilo de vida.",
-   "foto": "media/senal-9e7fb22f90da.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/media/greg-gutfeld-personal-becoming-dad-60-tells-childless-singles-youve-been-lied",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798030485
   }
  ]
 }
