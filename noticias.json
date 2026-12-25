@@ -1,6 +1,21 @@
 {
- "actualizado": 1798209823,
+ "actualizado": 1798211050,
  "items": [
+  {
+   "id": "diario-162f8d69acc0",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Karl-Anthony Towns renueva con los Knicks por US$220 millones",
+   "texto": "Karl-Anthony Towns firmó una extensión de contrato por cuatro años y 220 millones de dólares con los New York Knicks, asegurando su permanencia en la franquicia de la NBA hasta 2031. Qué significa esto para el equipo es la consolidación de su estrella tras el reciente campeonato.",
+   "foto": "media/diario-162f8d69acc0.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/karl-anthony-towns-renueva-con-los-knicks-por-us220-millones/3758439",
+   "seccion": "deportes",
+   "puntos": 75,
+   "fecha": 1798211050
+  },
   {
    "id": "diario-a996a852634c",
    "tipo": "noticia",
@@ -1879,26 +1894,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1798043571
-  },
-  {
-   "id": "cand-6100",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Conductor abandona su camión en las vías del tren en Nueva York",
-   "texto": "🚨 A truck driver parked on train tracks right before a 96-car freight train struck his rig. On the night of September 24, 2025, a U.S. Xpress driver placed his truck on the tracks in Fairport, New York, in front of an oncoming 96-car freight train and walked away unhurt. Nearly 15 months after the train crash, the public still does not know the identity of the driver. Here is why the details around the investigation remain undisclosed.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Fairport, Nueva York, Estados Unidos — Dec 19, 2026\n\n🚨 Un camionero dejó su vehículo en las vías justo antes del impacto de un tren de carga. La noche del 24 de septiembre de 2025, un conductor de U.S. Xpress colocó su camión en las vías en Fairport, Nueva York, frente a un tren de carga de 96 vagones y resultó ileso. Casi 15 meses después del choque de trenes, la identidad del camionero sigue sin ser revelada. Aquí explicamos por qué las autoridades no han hecho público su nombre.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Fairport #NewYork #TrainCrash #USXpress #brecheandot",
-   "foto": "media/cand-6100.jpg",
-   "video": "",
-   "youtube": "RprW5aibX_s",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1171635819047346/",
-    "facebook_news": "https://www.facebook.com/reel/1168510892845331/",
-    "instagram": "https://www.instagram.com/reel/DhTBhJFhKLy/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722531480211164429",
-    "youtube": "https://www.youtube.com/shorts/RprW5aibX_s"
-   },
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1798042286
   }
  ]
 }
