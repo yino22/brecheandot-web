@@ -1,6 +1,23 @@
 {
- "actualizado": 1798233535,
+ "actualizado": 1798234591,
  "items": [
+  {
+   "id": "cand-6130",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Base Naval de EE. UU. Navega Costa de Cuba",
+   "texto": "🚨 A massive U.S. Navy expeditionary sea base is spotted sailing near Cuba. The U.S. Navy expeditionary sea base USS Hershel 'Woody' Williams, carrying Marine UH-1Y helicopters, was captured on video sailing southeast along Cuba's coast. The vessel is currently deployed under SOUTHCOM's Task Force 541. Understanding how this deployment works helps explain the U.S. military presence and operations in the region.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Cuba's coast — Dec 25, 2026\n\n🚨 Una masiva base naval expedicionaria de EE. UU. es vista navegando cerca de Cuba. La base marítima expedicionaria USS Hershel 'Woody' Williams de la Armada de EE. UU., transportando helicópteros UH-1Y de los Marines, fue grabada navegando hacia el sureste por la costa de Cuba. La embarcación está desplegada bajo la Fuerza de Tarea 541 del Comando Sur. Conocer cómo funciona este despliegue ayuda a entender la presencia y las operaciones militares de EE. UU. en la región.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#USNavy #SOUTHCOM #Cuba #MilitaryNews #brecheandot",
+   "foto": "media/cand-6130.jpg",
+   "video": "media/cand-6130.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/3232474956951604/",
+    "facebook_news": "https://www.facebook.com/reel/1947578259576744/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798234591
+  },
   {
    "id": "diario-b8b6a30e789b",
    "tipo": "noticia",
@@ -1887,21 +1904,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798092181
-  },
-  {
-   "id": "senal-2a68c434839f",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "brook lopez",
-   "texto": "Los Angeles Lakers evalúan prioridades en el mercado de fichajes, situando al pívot Brook Lopez como uno de los posibles objetivos de interés para reforzar su plantilla.",
-   "foto": "media/senal-2a68c434839f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://lakersnation.com/lakers-rumors-front-office-prioritizing-adding-another-big-man/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798090951
   }
  ]
 }
