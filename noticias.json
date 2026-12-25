@@ -1,6 +1,21 @@
 {
- "actualizado": 1798213623,
+ "actualizado": 1798214897,
  "items": [
+  {
+   "id": "diario-6543be272124",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Pemex busca socio privado para construir biorrefinería en México",
+   "texto": "La petrolera Pemex busca asociarse con la iniciativa privada para construir una biorrefinería en México, condicionado a adaptarse a sus esquemas de financiamiento. Descubre qué significa esto para la inversión energética.",
+   "foto": "media/diario-6543be272124.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-busca-asociacion-con-empresa-privada-para-construir-biorrefineria-en-mexico/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798214897
+  },
   {
    "id": "diario-df8f65d896e0",
    "tipo": "noticia",
@@ -1874,26 +1889,6 @@
    "seccion": "economia",
    "puntos": 32,
    "fecha": 1798046650
-  },
-  {
-   "id": "cand-6102",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Granizada severa e inundación golpean el centro de Independence, Kansas",
-   "texto": "🚨 Streets turned white with hail in Kansas tonight. Downtown Independence, Kansas, experienced severe weather tonight as torrential rain and heavy hail overwhelmed local storm drains. According to resident Logan, the storm hit so fast that drainage systems could not keep up with the volume of water and ice, causing sudden flooding in the area. Why severe weather updates matter for local communities.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Independence, Kansas, United States — Dec 23, 2026\n\n🚨 Las calles se tiñeron de blanco con granizo esta noche en Kansas. El centro de Independence, Kansas, sufrió condiciones meteorológicas severas esta noche cuando la lluvia torrencial y una fuerte granizada sobrepasaron los drenajes pluviales locales. De acuerdo con el residente Logan, la tormenta golpeó tan rápido que los sistemas no pudieron evacuar el volumen de agua y hielo, provocando inundaciones repentinas en la zona. Por qué las alertas meteorológicas severas importan para las comunidades locales.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Kansas #Weather #brecheandot",
-   "foto": "media/cand-6102.jpg",
-   "video": "",
-   "youtube": "imvXS658FVY",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1555321849742693/",
-    "facebook_news": "https://www.facebook.com/reel/4502076170044356/",
-    "instagram": "https://www.instagram.com/reel/DhTIaO3hyi-/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722546909331705102",
-    "youtube": "https://www.youtube.com/shorts/imvXS658FVY"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798045883
   }
  ]
 }
