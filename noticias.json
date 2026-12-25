@@ -1,6 +1,21 @@
 {
- "actualizado": 1798185130,
+ "actualizado": 1798186357,
  "items": [
+  {
+   "id": "senal-5dacbfec4b56",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "shakira",
+   "texto": "La venta de entradas para los conciertos de Shakira en un país sudamericano fue suspendida debido a la ruptura entre las productoras y la incertidumbre sobre los permisos del estadio.",
+   "foto": "media/senal-5dacbfec4b56.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.ntn24.com/noticias-entretenimiento/suspenden-venta-de-entradas-para-conciertos-de-shakira-en-pais-sudamericano-tras-ruptura-de-productoras-y-dudas-por-el-permiso-del-estadio-674548",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798186357
+  },
   {
    "id": "senal-1b828bb20df7",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798015515
-  },
-  {
-   "id": "senal-4c494c7da7a9",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "kim kardashian",
-   "texto": "North West lució un conjunto completamente blanco y sus características trenzas azules, días después de la aparente renovación de votos de su padre, Kanye West.",
-   "foto": "media/senal-4c494c7da7a9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://people.com/north-west-13-wears-white-outfit-signature-blue-braids-kanye-wests-apparent-vow-renewal-12404704",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798014287
   }
  ]
 }
