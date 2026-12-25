@@ -1,6 +1,21 @@
 {
- "actualizado": 1798178970,
+ "actualizado": 1798180206,
  "items": [
+  {
+   "id": "senal-b6e6bfd5016e",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "jorge ortiz de pinedo",
+   "texto": "El actor y comediante mexicano Jorge Ortiz de Pinedo y su esposa se encuentran hospitalizados desde hace una semana, generando preocupación sobre su estado de salud.",
+   "foto": "media/senal-b6e6bfd5016e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.univision.com/famosos/jorge-ortiz-de-pinedo-esposa-llevan-una-semana-hospitalizados-estado",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798180206
+  },
   {
    "id": "senal-bf30c5d920d4",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798009272
-  },
-  {
-   "id": "senal-860d91e6b69b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "silksong steelslayer",
-   "texto": "Se ha anunciado un segundo contenido descargable gratuito para Hollow Knight: Silksong, cuyo lanzamiento está previsto para el año 2027.",
-   "foto": "media/senal-860d91e6b69b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798008037
   }
  ]
 }
