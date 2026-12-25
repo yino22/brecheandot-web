@@ -1,6 +1,21 @@
 {
- "actualizado": 1798208544,
+ "actualizado": 1798209823,
  "items": [
+  {
+   "id": "diario-a996a852634c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "FMI y Cepal revelan proyecciones de crecimiento económico para América Latina en 2027",
+   "texto": "Proyecciones económicas de FMI y Cepal para América Latina en 2027, qué significa esto para el desarrollo regional con Guyana y Venezuela a la cabeza, mientras Cuba sigue en contracción.",
+   "foto": "media/diario-a996a852634c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798209822
+  },
   {
    "id": "diario-e31826c35016",
    "tipo": "noticia",
@@ -1884,21 +1899,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1798042286
-  },
-  {
-   "id": "diario-5a78db3804ca",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Gobernadora de Nueva York indulta a 50 Cent por condenas de 1994",
-   "texto": "La gobernadora de Nueva York Kathy Hochul otorgó un indulto formal a Curtis '50 Cent' Jackson por delitos de drogas cometidos en 1994. Por qué indultaron a 50 Cent se debe a su rehabilitación y labor filantrópica tras cumplir su condena.",
-   "foto": "media/diario-5a78db3804ca.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/entretenimiento/urbano/20261223/gobernadora-nueva-york-indulta-rapero-50-cent-dos-delitos-drogas-1994_934779.html",
-   "seccion": "nueva-york",
-   "puntos": 58,
-   "fecha": 1798041880
   }
  ]
 }
