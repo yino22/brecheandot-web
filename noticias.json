@@ -1,6 +1,21 @@
 {
- "actualizado": 1798193513,
+ "actualizado": 1798193737,
  "items": [
+  {
+   "id": "senal-4c20562a8d7e",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "versant power outages",
+   "texto": "Una fuerte tormenta en Nochebuena provocó inundaciones y cortes de electricidad generalizados en el norte de Nuevo Hampshire, lo que llevó a las autoridades a habilitar un refugio de emergencia.",
+   "foto": "media/senal-4c20562a8d7e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.wmur.com/article/conway-christmas-eve-storm-floods-emergency-shelter/74792555",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798193737
+  },
   {
    "id": "cand-6118",
    "tipo": "noticia",
@@ -1883,21 +1898,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798024248
-  },
-  {
-   "id": "senal-53266e552a45",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "melbourne united",
-   "texto": "La emisora JOY se trasladó a Bendigo para cubrir la jornada especial de la Pride Round del equipo de baloncesto Melbourne United.",
-   "foto": "media/senal-53266e552a45.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://joy.org.au/blog/2026/12/joy-heads-to-bendigo-for-melbourne-uniteds-pride-round/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798023020
   }
  ]
 }
