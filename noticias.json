@@ -1,6 +1,21 @@
 {
- "actualizado": 1798227374,
+ "actualizado": 1798228607,
  "items": [
+  {
+   "id": "diario-a0dae81672f1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Hilary Swank da a luz a su tercer hijo",
+   "texto": "La ganadora del Óscar Hilary Swank y su esposo Philip Schneider anunciaron el nacimiento de su tercer hijo el 25 de diciembre, sumando una nueva alegría a su familia.",
+   "foto": "media/diario-a0dae81672f1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438736/hilary-swank-gives-birth-welcomes-baby-no-3-with-philip-schneider-at-52?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 55,
+   "fecha": 1798228607
+  },
   {
    "id": "diario-39c7aa18ec43",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "nueva-york",
    "puntos": 32,
    "fecha": 1798062614
-  },
-  {
-   "id": "diario-9b044f28e0dd",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Cruz Roja entrega tanques de agua en Cuba tras el huracán Melissa",
-   "texto": "La Cruz Roja Internacional entregó tanques de agua a residentes de Holguín afectados por el huracán Melissa. Conoce qué significa esto para la recuperación de Cuba tras el desastre.",
-   "foto": "media/diario-9b044f28e0dd.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/mundo/mundo-general/2026/12/23/cruz-roja-entrega-tanques-de-agua-a-damnificados-por-melissa-en-holguin-2195127/",
-   "seccion": "clima",
-   "puntos": 45,
-   "fecha": 1798061288
   }
  ]
 }
