@@ -1,6 +1,21 @@
 {
- "actualizado": 1798215045,
+ "actualizado": 1798216131,
  "items": [
+  {
+   "id": "diario-5fb777ac5392",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Wall Street sube en Nochebuena",
+   "texto": "Las acciones de Wall Street subieron en Nochebuena cuando el Dow Jones gano un 0.86 por ciento, sumando su segunda semana consecutiva al alza. Esto es como afecta al rendimiento del mercado al cierre del anio.",
+   "foto": "media/diario-5fb777ac5392.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Yahoo Finanzas",
+   "url_fuente": "https://www.comercio.tv/p/wall-street-cierre-24-diciembre-nochebuena?.tsrc=rss",
+   "seccion": "economia",
+   "puntos": 15,
+   "fecha": 1798216131
+  },
   {
    "id": "cand-6125",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "entretenimiento",
    "puntos": 48,
    "fecha": 1798049367
-  },
-  {
-   "id": "diario-bf2865edd2a9",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Clubes Savica y Antonio Guzman avanzan a la final del TBS Higuey",
-   "texto": "Jonathan Bello logró un triple-doble y Luis Morel anotó 38 puntos en el torneo de baloncesto superior TBS Higüey, donde los clubes Savica y Antonio Guzmán avanzaron a la serie final que inicia el 3 de enero.",
-   "foto": "media/diario-bf2865edd2a9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/23/savica-y-antonio-guzman-avanzan-a-la-final-del-tbs-higuey-2194847/",
-   "seccion": "deportes",
-   "puntos": 15,
-   "fecha": 1798047881
   }
  ]
 }
