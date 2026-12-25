@@ -1,6 +1,26 @@
 {
- "actualizado": 1798199889,
+ "actualizado": 1798200750,
  "items": [
+  {
+   "id": "cand-6117",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Respuesta de emergencia en Route 23A New York",
+   "texto": "🚨 Traffic disruption reported on Route 23A in New York. An incident has affected traffic on Route 23A in New York, prompting emergency response teams to deploy to the area. Authorities are currently managing the situation and assessing potential delays for drivers in the region. How it affects local traffic remains a key concern for commuters traveling along this route.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, USA — Dec 24, 2026\n\n🚨 Reportan afectaciones viales en Route 23A en Nueva York. Un incidente ha afectado el tráfico en Route 23A en Nueva York, lo que provocó el despliegue de equipos de emergencia en la zona. Las autoridades están gestionando la situación y evaluando posibles retrasos para los conductores en la región. Cómo te afecta en tus traslados diarios es un tema clave para quienes circulan por esta vía.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Route23A #NewYorkTraffic #BreakingNews #brecheandot",
+   "foto": "media/cand-6117.jpg",
+   "video": "",
+   "youtube": "yqzdwiCSYZU",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/2122216688451200/",
+    "facebook_news": "https://www.facebook.com/watch/?v=3406700979717677",
+    "instagram": "https://www.instagram.com/reel/DhXvzq5trm9/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723211773687434509",
+    "youtube": "https://www.youtube.com/shorts/yqzdwiCSYZU"
+   },
+   "seccion": "nueva-york",
+   "puntos": null,
+   "fecha": 1798200750
+  },
   {
    "id": "senal-b8e6ae7930e6",
    "tipo": "tendencia",
@@ -1874,21 +1894,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798030485
-  },
-  {
-   "id": "senal-15a9111a0f6a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "mastercard",
-   "texto": "Diversos fondos cotizados (ETF) registraron una posición de venta neta de acciones de Mastercard durante la jornada del 21 de diciembre. Este movimiento financiero indica que estos fondos vendieron más títulos de la compañía de los que adquirieron en dicha fecha.",
-   "foto": "media/senal-15a9111a0f6a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.gurufocus.com/news/9268909/etfs-are-net-sellers-of-mastercard-ma-on-dec-21",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798029257
   }
  ]
 }
