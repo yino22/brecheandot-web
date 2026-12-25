@@ -1,6 +1,21 @@
 {
- "actualizado": 1798217365,
+ "actualizado": 1798218594,
  "items": [
+  {
+   "id": "diario-1a9d5342d1e3",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Scott Eastwood comparte rara foto de Clint Eastwood",
+   "texto": "Tras la muerte de Clint Eastwood el 22 de diciembre, su hijo Scott Eastwood compartió una foto poco común y agradeció a los fans en Instagram, mostrando cómo la familia procesa la pérdida.",
+   "foto": "media/diario-1a9d5342d1e3.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439087/clint-eastwoods-son-scott-eastwood-shares-rare-childhood-photo-after-death?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 85,
+   "fecha": 1798218594
+  },
   {
    "id": "diario-f8fcbac71df1",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1798052264
-  },
-  {
-   "id": "diario-118ff8138dcf",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "República Dominicana destinará 10.000 millones a obras locales en 2027",
-   "texto": "El presidente Luis Abinader anunció 10.000 millones de pesos adicionales para los gobiernos locales en 2027, destinados a aceras y camiones de basura. Entérate de qué significa esto para los servicios de los municipios dominicanos.",
-   "foto": "media/diario-118ff8138dcf.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/politica/gobierno/2026/12/23/fondos-del-gobierno-dominicano-para-mejoras-en-2027/3757298",
-   "seccion": "dominicana",
-   "puntos": 20,
-   "fecha": 1798050919
   }
  ]
 }
