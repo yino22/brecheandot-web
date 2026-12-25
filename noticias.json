@@ -1,6 +1,26 @@
 {
- "actualizado": 1798203575,
+ "actualizado": 1798204236,
  "items": [
+  {
+   "id": "cand-6124",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Boeing 777 de Turkish Airlines lucha contra tormenta en JFK",
+   "texto": "🚨 Watch how this Turkish Airlines Boeing 777 handles a brutal storm at JFK airport! A Turkish Airlines Boeing 777 experienced dramatic landing conditions during a severe storm at JFK Airport in New York on Christmas Eve. Morning wind gusts reached 39 knots, accompanied by heavy rain and low clouds that challenged arriving aircraft. How this severe weather affects flight safety operations at major airports remains a key focus for aviation experts.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Nueva York, Estados Unidos — Dec 25, 2026\n\n🚨 ¡Mira cómo este Boeing 777 de Turkish Airlines enfrenta una brutal tormenta en el aeropuerto JFK! Un Boeing 777 de Turkish Airlines vivió una complicada llegada en medio de una tormenta severa en el aeropuerto JFK de Nueva York en Nochebuena. Las ráfagas de viento matutinas alcanzaron los 39 nudos, acompañadas de fuertes lluvias y nubes bajas que dificultaron las operaciones. Cómo estas condiciones meteorológicas extremas afectan la seguridad de los vuelos en grandes aeropuertos es analizado por expertos.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #TurkishAirlines #JFKAirport #AviationNews #brecheandot",
+   "foto": "media/cand-6124.jpg",
+   "video": "",
+   "youtube": "pA2IasbpqB0",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/29616941794583739/",
+    "facebook_news": "https://www.facebook.com/reel/1029877689683681/",
+    "instagram": "https://www.instagram.com/reel/DhX2dNVO57C/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723227029641923853",
+    "youtube": "https://www.youtube.com/shorts/pA2IasbpqB0"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798204235
+  },
   {
    "id": "senal-12e28992ddaa",
    "tipo": "tendencia",
@@ -1879,21 +1899,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798035134
-  },
-  {
-   "id": "diario-bc8dbea3fcc9",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Milei posterga el aumento de impuestos a los combustibles hasta 2027",
-   "texto": "El gobierno de Argentina postergó los impuestos a los combustibles hasta febrero de 2027 para frenar la inflación. Entérate qué significa esto para el precio de la nafta y por qué Milei tomó esta medida.",
-   "foto": "media/diario-bc8dbea3fcc9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-vuelve-a-postergar-el-aumento-de-impuestos-a-los-combustibles-para-contener-la-inflacion/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798034407
   }
  ]
 }
