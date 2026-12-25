@@ -1,6 +1,21 @@
 {
- "actualizado": 1798188817,
+ "actualizado": 1798190049,
  "items": [
+  {
+   "id": "senal-aded37ec55b1",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "star wars",
+   "texto": "Se han anunciado nuevas opciones de transmisión para disfrutar de la primera temporada de la serie Star Wars: Ahsoka en plataformas digitales.",
+   "foto": "media/senal-aded37ec55b1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.starwars.com/news/ahsoka-special-look",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798190049
+  },
   {
    "id": "senal-73bcbe52af18",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798019332
-  },
-  {
-   "id": "senal-999637c25cb5",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "weather near me",
-   "texto": "Una amenaza de clima severo afecta actualmente al norte de Texas, lo que ha activado alertas meteorológicas y un seguimiento en tiempo real de las condiciones en la zona.",
-   "foto": "media/senal-999637c25cb5.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.fox4news.com/live-blog/weather/live-updates-tornado-watch-issued-north-texas",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798018101
   }
  ]
 }
