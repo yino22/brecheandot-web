@@ -1,6 +1,26 @@
 {
- "actualizado": 1798218594,
+ "actualizado": 1798218795,
  "items": [
+  {
+   "id": "cand-6126",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Navegando en paddleboard por las calles inundadas de Milford, Connecticut",
+   "texto": "🚨 Unusual transportation emerges during the Connecticut floods. Heavy rains have caused significant flooding in Milford, Connecticut, leading residents to find creative ways to navigate submerged residential roads. This footage shows a person paddleboarding through the neighborhood as water levels rise across the area. Understanding why Connecticut flooding happens so rapidly is key to local emergency preparedness.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Milford, Connecticut, Estados Unidos — Dec 25, 2026\n\n🚨 Surge un transporte inusual durante las inundaciones en Connecticut. Las intensas lluvias han provocado inundaciones significativas en Milford, Connecticut, obligando a los residentes a buscar formas creativas de transitar por las calles residenciales sumergidas. Las imágenes muestran a una persona utilizando una tabla de paddleboard mientras el nivel del agua sube en la zona. Entender por qué las inundaciones en Connecticut ocurren tan rápido es clave para la preparación ante emergencias locales.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Milford #Connecticut #Flooding #brecheandot",
+   "foto": "media/cand-6126.jpg",
+   "video": "",
+   "youtube": "mebHglR7FLo",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1745569083851705/",
+    "facebook_news": "https://www.facebook.com/reel/1523380579650933/",
+    "instagram": "https://www.instagram.com/reel/DhYSOHoB7Wk/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723289593541414157",
+    "youtube": "https://www.youtube.com/shorts/mebHglR7FLo"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798218795
+  },
   {
    "id": "diario-1a9d5342d1e3",
    "tipo": "noticia",
@@ -1879,21 +1899,6 @@
    "seccion": "nueva-york",
    "puntos": 85,
    "fecha": 1798053509
-  },
-  {
-   "id": "diario-71f60839db1e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "MLB asegura que perdió dinero siete temporadas seguidas",
-   "texto": "Las Grandes Ligas de Béisbol enviaron una carta al Congreso de los Estados Unidos sobre el tope salarial, explicando pérdidas financieras durante siete temporadas y cómo esto afecta a la industria del deporte.",
-   "foto": "media/diario-71f60839db1e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/el-deporte/20261223/mlb-dice-perdio-dinero-7-campanas-seguidas-carta-congreso-sobre-tope-salarial_934807.html",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798052264
   }
  ]
 }
