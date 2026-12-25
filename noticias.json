@@ -1,6 +1,21 @@
 {
- "actualizado": 1798196194,
+ "actualizado": 1798197427,
  "items": [
+  {
+   "id": "senal-64192936e001",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "buffalo weather",
+   "texto": "Se han emitido avisos de viaje para la ciudad de Buffalo y el condado de Erie debido a las condiciones meteorológicas adversas.",
+   "foto": "media/senal-64192936e001.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.wivb.com/news/local-news/buffalo/travel-advisory-to-take-effect-at-midnight-in-buffalo/",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798197427
+  },
   {
    "id": "senal-8776bd6949ee",
    "tipo": "tendencia",
@@ -1878,26 +1893,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798026710
-  },
-  {
-   "id": "cand-6097",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Black Hawk aterriza en Zacatecas para extraer heridos tras emboscada",
-   "texto": "🚨 A military helicopter landed on a Zacatecas highway to evacuate security elements. A UH-60 Black Hawk helicopter carried out an emergency landing on a highway in the community of Víboras, Zacatecas, on Tuesday, December 22. The aircraft was deployed for the extraction of security personnel who were injured following an armed ambush in the area. Authorities have confirmed the operation to transfer the wounded officers to a hospital, while security protocols remain active in the region.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Comunidad de Víboras, Zacatecas, Mexico — Dec 22, 2026\n\n🚨 Un helicóptero militar aterrizó en una carretera de Zacatecas para evacuar a elementos de seguridad. Un helicóptero UH-60 Black Hawk realizó un aterrizaje de emergencia en una carretera de la comunidad de Víboras, Zacatecas, este martes 22 de diciembre. La aeronave fue desplegada para la extracción de elementos de seguridad que resultaron heridos tras una emboscada armada en la zona. Las autoridades confirmaron el operativo para trasladar a los oficiales lesionados a un hospital, mientras los protocolos de seguridad continúan activos en la región.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Zacatecas #BlackHawk #brecheandot",
-   "foto": "media/cand-6097.jpg",
-   "video": "",
-   "youtube": "MLGH57lPMXA",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/2303247264405002/",
-    "facebook_news": "https://www.facebook.com/watch/?v=1739486674404189",
-    "instagram": "https://www.instagram.com/reel/DhSjwcIO-HL/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722464484874276110",
-    "youtube": "https://www.youtube.com/shorts/MLGH57lPMXA"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798026691
   }
  ]
 }
