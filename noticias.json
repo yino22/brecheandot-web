@@ -1,6 +1,21 @@
 {
- "actualizado": 1798222447,
+ "actualizado": 1798223679,
  "items": [
+  {
+   "id": "diario-596dc759aef5",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Juego de cartas supera a Barbie en Wall Street",
+   "texto": "El auge de los juegos de cartas coleccionables y tres años de caída en ventas de Barbie explican el desempeño bursátil de Mattel frente a Hasbro. Por qué las cartas ganan esta Navidad explicado fácil.",
+   "foto": "media/diario-596dc759aef5.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/mattel-vs-hasbro-un-juego-de-cartas-le-gana-la-partida-a-barbie-en-wall-street-esta-navidad/",
+   "seccion": "economia",
+   "puntos": 45,
+   "fecha": 1798223679
+  },
   {
    "id": "diario-62b47ad65ada",
    "tipo": "noticia",
@@ -1884,21 +1899,6 @@
    "seccion": "dominicana",
    "puntos": 25,
    "fecha": 1798058668
-  },
-  {
-   "id": "diario-da54f13bb912",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Estrella de 16 and Pregnant Whitney Purvis anuncia embarazo desde la carcel",
-   "texto": "Whitney Purvis de 16 and Pregnant esta embarazada en una carcel de Georgia mientras enfrenta cargos de homicidio involuntario. Por que ocurre esto implica graves consecuencias legales para la estrella de reality.",
-   "foto": "media/diario-da54f13bb912.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439051/whitney-purvis-announces-pregnancy-from-jail-expecting-4th-baby?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 75,
-   "fecha": 1798057419
   }
  ]
 }
