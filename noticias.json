@@ -1,6 +1,21 @@
 {
- "actualizado": 1798204236,
+ "actualizado": 1798204822,
  "items": [
+  {
+   "id": "diario-7fa978d41063",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Tasas e inflación en Colombia: pronóstico hasta 2028",
+   "texto": "Según analistas del Banco de la República, la inflación en Colombia seguirá lejos de la meta del 3 por ciento y las tasas de interés se mantendrán en dos dígitos. Qué significa esto para la economía, la inflación y el dólar en Colombia.",
+   "foto": "media/diario-7fa978d41063.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
+   "seccion": "economia",
+   "puntos": 15,
+   "fecha": 1798204822
+  },
   {
    "id": "cand-6124",
    "tipo": "noticia",
@@ -1879,26 +1894,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1798035633
-  },
-  {
-   "id": "cand-5005",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "¿Por qué tu papá corre a desconectar la nevera cuando se va la luz?",
-   "texto": "¿Por qué tu papá corre a desconectar la nevera cuando se va la luz?\n\nNo exagera: el peligro llega cuando la luz vuelve. El corazón de la nevera es el compresor, que comprime el gas refrigerante como una bomba inflando una goma. El gas caliente suelta el calor de tus alimentos en los serpentines y regresa por un tubo capilar muy fino, que solo lo deja pasar despacio. Cuando se va la luz, el motor se detiene pero la presión sigue ahí, y necesita minutos para igualarse. Si la luz vuelve en esa ventana, el motor intenta arrancar contra toda la presión, se traba, consume varias veces su corriente normal y se calienta. El relé de arranque le da un empujón extra y el protector térmico, una lámina bimetálica, corta la corriente al calentarse. Los parpadeos repetidos son golpes repetidos, y si todo el barrio arranca a la vez el voltaje puede caer. La solución: desconectar, esperar a que la luz se estabilice unos cinco minutos y reconectar. Panasonic recomienda esperar unos siete minutos tras un corte breve. Si nadie está en casa, un protector de voltaje corta con voltaje alto o bajo y espera unos tres minutos antes de reconectar. Y no abras la puerta: según FoodSafety.gov, una nevera cerrada mantiene la comida fría unas cuatro horas, y un congelador lleno unas cuarenta y ocho.\n\n¿En tu casa también corren a desconectar la nevera?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Nevera #Refrigerador #Compresor #Apagon #Electricidad #Hogar #AprendiendoConBrecheandot #Brecheandot #AprendeCadaDia #ComoFunciona #Curiosidades #Ciencia",
-   "foto": "media/cand-5005.jpg",
-   "video": "",
-   "youtube": "Dv1a7nIHi_A",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1236088212278528/",
-    "facebook_news": "https://www.facebook.com/reel/1545799554113979/",
-    "instagram": "https://www.instagram.com/reel/DhSzzSeTgp8/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722500526239272205",
-    "youtube": "https://www.youtube.com/shorts/Dv1a7nIHi_A"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798035134
   }
  ]
 }
