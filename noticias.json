@@ -1,6 +1,21 @@
 {
- "actualizado": 1798181435,
+ "actualizado": 1798182666,
  "items": [
+  {
+   "id": "senal-650905dcf74f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "san francisco weather",
+   "texto": "La llegada de la semana de Navidad trae consigo algunas de las temperaturas más frías del año y mareas altas a la región.",
+   "foto": "media/senal-650905dcf74f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.nbcsandiego.com/weather/cooler-temperatures-coastal-flooding-expected-through-christmas-in-san-diego/4116703/",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798182666
+  },
   {
    "id": "senal-2846e77b60b7",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798011826
-  },
-  {
-   "id": "senal-c529e3c96521",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "pregnancy",
-   "texto": "El coreógrafo de Taylor Swift respondió de manera evasiva a los rumores sobre un presunto embarazo de la cantante, señalando que no puede dar declaraciones al respecto.",
-   "foto": "media/senal-c529e3c96521.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://ew.com/taylor-swift-choreographer-addresses-pregnancy-rumors-12407658",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798010594
   }
  ]
 }
