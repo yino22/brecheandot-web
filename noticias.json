@@ -1,6 +1,21 @@
 {
- "actualizado": 1798223679,
+ "actualizado": 1798224910,
  "items": [
+  {
+   "id": "diario-92eaddeeaf58",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Así fue la fiesta de Nochebuena 2026 de las Kardashian-Jenner",
+   "texto": "Encabezadas por Kris Jenner, Kourtney, Kim, Khloe y Kendall, la familia Kardashian-Jenner celebró su tradicional fiesta de Nochebuena en Los Ángeles, destacando por sus lujosas decoraciones.",
+   "foto": "media/diario-92eaddeeaf58.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439012/kardashian-jenner-family-hosts-2026-christmas-eve-party-all-the-details?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798224910
+  },
   {
    "id": "diario-596dc759aef5",
    "tipo": "noticia",
@@ -1884,21 +1899,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798060027
-  },
-  {
-   "id": "diario-de0b90c0d088",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Médicos con libertad pasarán la Navidad en prisión",
-   "texto": "Médicos en República Dominicana como Isabel Heredia Vallejo seguirán en prisión esta Navidad porque el Ministerio Público no procesó su liberación el 23 de diciembre. Por qué los trámites judiciales retrasan las libertades.",
-   "foto": "media/diario-de0b90c0d088.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/justicia/2026/12/23/medicos-favorecidos-con-libertad-pasaran-la-navidad-en-prision/3757399",
-   "seccion": "dominicana",
-   "puntos": 25,
-   "fecha": 1798058668
   }
  ]
 }
