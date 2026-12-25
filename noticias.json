@@ -1,6 +1,26 @@
 {
- "actualizado": 1798221061,
+ "actualizado": 1798222068,
  "items": [
+  {
+   "id": "cand-6127",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "El caudal invernal del rio Wildcat en New Hampshire",
+   "texto": "🚨 Nature captured in its purest winter form at Jackson Falls. Matt Herrington captured footage of the Wildcat River flowing through Jackson Falls in Jackson, New Hampshire, on December 24. The video shared via The Nature Nomad highlights the scenic landscape and current conditions of the river in New Hampshire. This visual provides an update on the natural state of the area during the winter season.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Jackson, New Hampshire, Estados Unidos — Dec 25, 2026\n\n🚨 La naturaleza capturada en su forma invernal mas pura en Jackson Falls. Matt Herrington registro imagenes del rio Wildcat fluyendo a traves de Jackson Falls en Jackson, New Hampshire, el pasado 24 de diciembre. El video compartido a traves de The Nature Nomad destaca el paisaje panoramico y las condiciones actuales del rio en New Hampshire. Este registro visual ofrece una perspectiva del estado natural de la zona durante la temporada invernal.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#WildcatRiver #JacksonFalls #NewHampshire #brecheandot",
+   "foto": "media/cand-6127.jpg",
+   "video": "",
+   "youtube": "yQKIvj-Inr0",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1880002749689275/",
+    "facebook_news": "https://www.facebook.com/reel/2742479696213962/",
+    "instagram": "https://www.instagram.com/reel/DhYYduNhuLK/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723303675610926349",
+    "youtube": "https://www.youtube.com/shorts/yQKIvj-Inr0"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798222068
+  },
   {
    "id": "diario-e0522f800711",
    "tipo": "noticia",
@@ -1884,21 +1904,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798056673
-  },
-  {
-   "id": "diario-669a199e3247",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Argentina no usará el swap con China para deuda",
-   "texto": "El secretario de Finanzas argentino, Federico Furiase, confirmó que no se usarán los 1.788 millones del swap con China para pagos de capital. Qué significa esto para la economía de Argentina.",
-   "foto": "media/diario-669a199e3247.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/gobierno-de-milei-aclara-que-no-usara-el-swap-con-china-para-el-pago-de-deuda-de-enero-de-donde-saldran-los-fondos/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798056163
   }
  ]
 }
