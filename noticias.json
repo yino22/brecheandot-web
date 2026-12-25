@@ -1,6 +1,21 @@
 {
- "actualizado": 1798186357,
+ "actualizado": 1798187590,
  "items": [
+  {
+   "id": "senal-83177acc4c34",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "celine dion",
+   "texto": "El distrito de Fort Point acoge al nuevo bistró vecinal Celine, un establecimiento que ofrece una propuesta gastronómica con un distintivo toque canadiense.",
+   "foto": "media/senal-83177acc4c34.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bostonglobe.com/2026/12/24/lifestyle/celine-fort-point-neighborhood-bistro-canadian-flair/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798187590
+  },
   {
    "id": "senal-5dacbfec4b56",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798016836
-  },
-  {
-   "id": "senal-a4b5ceae4b1f",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "centerpoint outage",
-   "texto": "CenterPoint activó su Centro de Operaciones de Emergencia y desplegó a casi 1.400 cuadrillas para atender el corte de servicio.",
-   "foto": "media/senal-a4b5ceae4b1f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.fox26houston.com/news/centerpoint-emergency-operations-center-severe-weather-12-22-2026",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798015515
   }
  ]
 }
