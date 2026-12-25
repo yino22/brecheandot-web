@@ -1,6 +1,21 @@
 {
- "actualizado": 1798204822,
+ "actualizado": 1798206084,
  "items": [
+  {
+   "id": "diario-61fd812b0c09",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Por qué el dólar no tocaría el techo en 2027",
+   "texto": "El economista jefe de Facimex, Adrián Yarde Buller, explicó por qué el dólar no tocaría el techo de la banda en 2027, analizando tasas, reservas y cómo armar una cartera según el riesgo electoral.",
+   "foto": "media/diario-61fd812b0c09.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/por-que-el-dolar-no-tocaria-el-techo-de-la-banda-en-2027-y-los-bonos-que-recomienda-facimex/",
+   "seccion": "economia",
+   "puntos": 15,
+   "fecha": 1798206084
+  },
   {
    "id": "diario-7fa978d41063",
    "tipo": "noticia",
@@ -1879,21 +1894,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798035650
-  },
-  {
-   "id": "diario-7b0a6139bdc9",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Ronny Simón y Wily Peralta lideran draft de Lidom",
-   "texto": "Ronny Simón y Wily Peralta lideran el draft de reingreso de Lidom tras la eliminación de los Toros del Este y Gigantes del Cibao en la temporada 2026-2027 del béisbol invernal dominicano, explicando qué significa esto para los equipos clasificados en las semifinales.",
-   "foto": "media/diario-7b0a6139bdc9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/deportes/beisbol/2026/12/23/ronny-simon-y-wily-peralta-lideran-el-draft-de-reingreso-de-lidom/3757054",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798035633
   }
  ]
 }
