@@ -1,6 +1,21 @@
 {
- "actualizado": 1798199240,
+ "actualizado": 1798199889,
  "items": [
+  {
+   "id": "senal-b8e6ae7930e6",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "kate middleton",
+   "texto": "La Princesa de Gales, Kate Middleton, ha acaparado la atención pública tras la recopilación detallada de todos los atuendos festivos que ha lucido durante las celebraciones navideñas a lo largo de los años.",
+   "foto": "media/senal-b8e6ae7930e6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.vanityfair.com/photos/kate-middleton-best-dressed-christmas",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798199889
+  },
   {
    "id": "cand-6123",
    "tipo": "noticia",
@@ -1874,21 +1889,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798029257
-  },
-  {
-   "id": "senal-e29ca6120c9b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "jamie raskin",
-   "texto": "El representante demócrata Jamie Raskin instó a figuras del movimiento MAGA a preservar pruebas ante las inminentes investigaciones por corrupción que planea lanzar su partido.",
-   "foto": "media/senal-e29ca6120c9b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798027938
   }
  ]
 }
