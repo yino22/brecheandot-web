@@ -1,6 +1,21 @@
 {
- "actualizado": 1798232983,
+ "actualizado": 1798233535,
  "items": [
+  {
+   "id": "diario-b8b6a30e789b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York enfrenta riesgos de recesión y bajas reservas",
+   "texto": "Nueva York enfrenta riesgo de recesión y falta de reservas por el impacto de la inteligencia artificial en los empleos. Qué significa esto para la economía local.",
+   "foto": "media/diario-b8b6a30e789b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/25/nueva-york-enfrenta-riesgo-de-recesion-y-falta-de-reservas-para-afrontar-una-crisis-economica/",
+   "seccion": "nueva-york",
+   "puntos": 45,
+   "fecha": 1798233535
+  },
   {
    "id": "cand-4584",
    "tipo": "noticia",
@@ -1887,21 +1902,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798090951
-  },
-  {
-   "id": "senal-81085be1a094",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "bronny james",
-   "texto": "Los Lakers buscan que Bronny James recupere ritmo de juego y minutos en la cancha tras superar un cuadro de gripe.",
-   "foto": "media/senal-81085be1a094.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nba/articles/lakers-looking-bronny-james-reps-034206664.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798089715
   }
  ]
 }
