@@ -1,6 +1,21 @@
 {
- "actualizado": 1798187590,
+ "actualizado": 1798188817,
  "items": [
+  {
+   "id": "senal-73bcbe52af18",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "terremoto",
+   "texto": "Un terremoto de magnitud 3.9 sacudió la zona cercana a Anchor Point, en la península de Kenai, Alaska.",
+   "foto": "media/senal-73bcbe52af18.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.volcanodiscovery.com/es/sismos/noticias/456959/terremoto-de-magnitud-3-9-cerca-de-anchor-point-peninsula-de-kenai-alaska.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798188817
+  },
   {
    "id": "senal-83177acc4c34",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798018101
-  },
-  {
-   "id": "senal-856c5208940d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "earthquake today",
-   "texto": "Un sismo registrado durante las primeras horas de la mañana de hoy sacudió la región de Inland Empire. El temblor se percibió en diversas localidades de la zona a primera hora del día.",
-   "foto": "media/senal-856c5208940d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://patch.com/california/lakeelsinore-wildomar/early-morning-quake-rocks-socal-did-you-feel-it",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798016836
   }
  ]
 }
