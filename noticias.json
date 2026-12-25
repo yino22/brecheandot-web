@@ -1,6 +1,21 @@
 {
- "actualizado": 1798197427,
+ "actualizado": 1798198658,
  "items": [
+  {
+   "id": "senal-54b0d51edc5f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "arianna roberson",
+   "texto": "Arianna Roberson dedicó un tierno mensaje de cumpleaños a su novio Cooper Flagg, la estrella de los Mavericks, quien cumplió 20 años.",
+   "foto": "media/senal-54b0d51edc5f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/mens-college-basketball/articles/soulmate-cooper-flagg-receives-adorable-160139694.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798198658
+  },
   {
    "id": "senal-64192936e001",
    "tipo": "tendencia",
@@ -1878,21 +1893,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798027717
-  },
-  {
-   "id": "senal-d897c4773501",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "날씨",
-   "texto": "Se pronostica precaución en los traslados matutinos de Nochebuena debido a la presencia de densa niebla, mientras que se esperan lluvias en la región de Jeju y en el sur del país.",
-   "foto": "media/senal-d897c4773501.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://biz.chosun.com/topics/topics_social/2026/12/23/GL57E4F4F5EYHL5XSXSUNO2PJQ/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798026710
   }
  ]
 }
