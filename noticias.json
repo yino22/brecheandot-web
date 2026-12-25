@@ -1,6 +1,21 @@
 {
- "actualizado": 1798176507,
+ "actualizado": 1798177735,
  "items": [
+  {
+   "id": "senal-6d969b3a1cdf",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "gabriel iglesias",
+   "texto": "El comediante Gabriel Iglesias presenta su décimo especial de comedia, en el cual decide mantenerse al margen de la política y bromea acerca de aparecer en los archivos de Jeffrey Epstein.",
+   "foto": "media/senal-6d969b3a1cdf.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798177735
+  },
   {
    "id": "senal-7c3c90ab21bd",
    "tipo": "tendencia",
@@ -1880,21 +1895,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798006806
-  },
-  {
-   "id": "senal-232cde5c6f7d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "rosalia",
-   "texto": "Se ha revelado la compleja campaña promocional detrás de 'Lux', el álbum orquestal de Rosalía que se perfila como un fuerte contendiente para los premios Grammy.",
-   "foto": "media/senal-232cde5c6f7d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798005578
   }
  ]
 }
