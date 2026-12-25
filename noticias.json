@@ -1,6 +1,21 @@
 {
- "actualizado": 1798218795,
+ "actualizado": 1798219830,
  "items": [
+  {
+   "id": "diario-95ffac3c3730",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Accidente de Tránsito en Santiago Deja Dos Muertos",
+   "texto": "Dos personas murieron en un accidente de tránsito en Campeche, Santiago de la Cruz, según informó Noticias SIN. Las condiciones de seguridad vial están bajo escrutinio tras este choque fatal.",
+   "foto": "media/diario-95ffac3c3730.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/pais/nacional/2026/12/25/accidente-de-transito-deja-dos-muertos-en-santiago-de-la-cruz-2195684/",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798219830
+  },
   {
    "id": "cand-6126",
    "tipo": "noticia",
@@ -1884,21 +1899,6 @@
    "seccion": "clima",
    "puntos": 75,
    "fecha": 1798054816
-  },
-  {
-   "id": "diario-a3a3d6002b1e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Joven de 15 años muere al practicar surf en el metro de Nueva York",
-   "texto": "Un joven de 15 años murió durante un incidente de surf en el metro de Nueva York. Esto resalta los peligros continuos de esta peligrosa práctica y cómo funcionan las medidas de seguridad de la MTA.",
-   "foto": "media/diario-a3a3d6002b1e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/estados-unidos/video/un-joven-de-15-anos-murio-mientras-surfeaba-en-vagones-del-metro-de-nueva-york-tmvo13257431",
-   "seccion": "nueva-york",
-   "puntos": 85,
-   "fecha": 1798053509
   }
  ]
 }
