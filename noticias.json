@@ -1,6 +1,26 @@
 {
- "actualizado": 1798224910,
+ "actualizado": 1798225721,
  "items": [
+  {
+   "id": "cand-6128",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Incendio en Navidad arrasa techo en Estrasburgo",
+   "texto": "🚨 A major Christmas Day fire destroyed the roof of a residential building in Strasbourg, France. Around 50 residents were evacuated from the building located at Rue de Neuchâtel and Rue du Jura following the blaze, with no injuries reported. Police have detained two suspects in connection with the use of fireworks. Authorities are investigating the residential building fire in Strasbourg.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Strasbourg, France — Dec 25, 2026\n\n🚨 Un incendio en Navidad destruyo el techo de un edificio residencial en Estrasburgo, Francia. Cerca de 50 residentes fueron evacuados del edificio ubicado en Rue de Neuchâtel y Rue du Jura tras el fuego, sin reportarse heridos. La policía detuvo a dos sospechosos en relación con el uso de fuegos artificiales. Las autoridades investigan este incendio en edificio residencial en Estrasburgo.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Strasbourg #France #brecheandot",
+   "foto": "media/cand-6128.jpg",
+   "video": "",
+   "youtube": "LzwzACkeycQ",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1160505846893840/",
+    "facebook_news": "https://www.facebook.com/reel/2606816093129914/",
+    "instagram": "https://www.instagram.com/reel/DhYfamghCx3/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723319287997336846",
+    "youtube": "https://www.youtube.com/shorts/LzwzACkeycQ"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798225721
+  },
   {
    "id": "diario-92eaddeeaf58",
    "tipo": "noticia",
@@ -1884,21 +1904,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798060581
-  },
-  {
-   "id": "diario-d4e60cb8cc5a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Wall Street repunta antes de Navidad gracias a las tecnológicas",
-   "texto": "El repunte de las acciones tecnológicas y el consumo en Estados Unidos impulsaron los índices de Wall Street antes de las fiestas. Qué significa esto para la economía es un respiro alcista pese a las expectativas de tasas de la Reserva Federal.",
-   "foto": "media/diario-d4e60cb8cc5a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798060027
   }
  ]
 }
