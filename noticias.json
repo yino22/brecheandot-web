@@ -1,6 +1,21 @@
 {
- "actualizado": 1798206084,
+ "actualizado": 1798207315,
  "items": [
+  {
+   "id": "diario-5e48f4f47d3b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Jake Paul derrotado por nocaut en boxeo",
+   "texto": "El influencer y boxeador Jake Paul sufrió una sorprendente derrota por nocaut en su regreso al boxeo, lo que explica cómo este resultado afecta su carrera deportiva. Los usuarios buscan el nocaut de Jake Paul.",
+   "foto": "media/diario-5e48f4f47d3b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/video/jake-paul-fue-derrotado-por-nocaut-en-su-regreso-al-boxeo-tmvo13258034",
+   "seccion": "deportes",
+   "puntos": 75,
+   "fecha": 1798207315
+  },
   {
    "id": "diario-61fd812b0c09",
    "tipo": "noticia",
@@ -1874,26 +1889,6 @@
    "seccion": "deportes",
    "puntos": 10,
    "fecha": 1798037143
-  },
-  {
-   "id": "cand-6099",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Auto volcado con las luces encendidas",
-   "texto": "🚨 How do you miss a car flipped upside down right in front of you? A vehicle was captured flipped upside down on the road while its headlights remained brightly illuminated. The alarming traffic incident has sparked widespread discussion online about road visibility and potential driver distraction. Why distracted driving leads to severe accidents remains a critical concern for road safety experts.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Unknown location — Dec 23, 2026\n\n🚨 ¿Cómo no vas a ver un auto volcado justo enfrente de ti? Un vehículo fue captado volcado en medio de la vía mientras sus luces delanteras permanecían encendidas. El alarmante incidente de tránsito ha generado debate en línea sobre la visibilidad en las vías y la posible distracción al volante. Por qué la distracción al conducir provoca accidentes graves sigue siendo una preocupación central para los expertos en seguridad vial.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #CarAccident #TrafficSafety #brecheandot",
-   "foto": "media/cand-6099.jpg",
-   "video": "",
-   "youtube": "MVKZh9LW3Bo",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1201747115532245/",
-    "facebook_news": "https://www.facebook.com/reel/1719433632865243/",
-    "instagram": "https://www.instagram.com/reel/DhS020ghl6V/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722502947644427533",
-    "youtube": "https://www.youtube.com/shorts/MVKZh9LW3Bo"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798035650
   }
  ]
 }
