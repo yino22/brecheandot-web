@@ -1,6 +1,21 @@
 {
- "actualizado": 1798201117,
+ "actualizado": 1798202345,
  "items": [
+  {
+   "id": "senal-055f481049e6",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "survivor 51",
+   "texto": "Dos participantes de la temporada 51 de Survivor expresaron su frustración porque la verdadera historia detrás de la jugada más importante del ciclo no fue incluida en la edición final transmitida.",
+   "foto": "media/senal-055f481049e6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/tv/articles/two-survivor-51-players-mad-150350070.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798202345
+  },
   {
    "id": "senal-b958506d2194",
    "tipo": "tendencia",
@@ -1879,21 +1894,6 @@
    "seccion": "economia",
    "puntos": 45,
    "fecha": 1798033113
-  },
-  {
-   "id": "senal-93d21f659511",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "donna mills",
-   "texto": "La actriz Donna Mills explicó los motivos por los cuales se alejó de Hollywood durante 18 años para dedicarse a la crianza de su hija, a quien adoptó cuando tenía apenas cuatro días de nacida.",
-   "foto": "media/senal-93d21f659511.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/donna-mills-reveals-why-she-020848551.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798031716
   }
  ]
 }
