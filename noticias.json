@@ -1,6 +1,21 @@
 {
- "actualizado": 1798231067,
+ "actualizado": 1798232299,
  "items": [
+  {
+   "id": "diario-0c69f3826154",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere miembro del Ejército en accidente de tránsito en Jimaní",
+   "texto": "Un miembro del Ejército falleció tras un accidente de tránsito en Jimaní, República Dominicana. Las autoridades investigan las causas del choque vehicular.",
+   "foto": "media/diario-0c69f3826154.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/provincias/20261225/fallece-miembro-ejercito-sufrir-accidente-transito-jimani_935020.html",
+   "seccion": "dominicana",
+   "puntos": 35,
+   "fecha": 1798232299
+  },
   {
    "id": "diario-0bd63ed202f1",
    "tipo": "noticia",
@@ -1883,22 +1898,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798088485
-  },
-  {
-   "id": "cand-6105",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Colapso de almacén en Laredo deja víctimas fatales",
-   "texto": "🚨 Search and rescue operations are underway after a deadly warehouse collapse in Texas. Emergency response teams in Laredo, Texas, launched a search and rescue operation following a structural collapse. Strong winds brought down the walls of the warehouse, resulting in multiple fatalities at the scene. Authorities continue working in the area to secure the perimeter and investigate the incident.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Laredo, Texas — Dec 23, 2026\n\n🚨 Equipos de rescate buscan víctimas tras el colapso mortal de un almacén en Texas. Equipos de emergencia en Laredo, Texas, desplegaron una operación de búsqueda y rescate tras el colapso estructural de un edificio. Fuertes vientos derribaron las paredes del almacén, provocando múltiples muertes en el lugar. Las autoridades continúan trabajando en la zona para asegurar el perímetro y esclarecer los hechos.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Laredo #Texas #WarehouseCollapse #brecheandot",
-   "foto": "media/cand-6105.jpg",
-   "video": "media/cand-6105.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhT-kL4K5HW/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798074101
   }
  ]
 }
