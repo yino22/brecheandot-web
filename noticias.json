@@ -1,6 +1,21 @@
 {
- "actualizado": 1798208432,
+ "actualizado": 1798208544,
  "items": [
+  {
+   "id": "diario-e31826c35016",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Pediatras lanzan alerta navideña por dengue y virus",
+   "texto": "La Sociedad Dominicana de Pediatras Neumólogos advierte sobre la propagación de influenza, COVID-19, VSR y dengue durante las reuniones navideñas en República Dominicana. Cómo afecta esto a los menores de cinco años, especialmente lactantes.",
+   "foto": "media/diario-e31826c35016.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/salud/2026/12/25/dengue-y-virus-respiratorios-neumologos-pediatras-alertan-en-navidad/3758466",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798208544
+  },
   {
    "id": "cand-6122",
    "tipo": "noticia",
@@ -1884,21 +1899,6 @@
    "seccion": "nueva-york",
    "puntos": 58,
    "fecha": 1798041880
-  },
-  {
-   "id": "diario-c7b0ab82ec8a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Horarios de Wall Street en Navidad: asi operaran S&P 500 y Nasdaq",
-   "texto": "La Bolsa de Nueva York y el Nasdaq redujeron su jornada en Nochebuena, afectando opciones y sesiones extendidas. Aqui te explicamos como funciona el mercado en dias festivos.",
-   "foto": "media/diario-c7b0ab82ec8a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/como-operara-wall-street-el-24-y-25-de-diciembre-asi-funcionaran-el-sp-500-nasdaq-y-dow-jones/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798040620
   }
  ]
 }
