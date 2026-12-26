@@ -1,6 +1,23 @@
 {
- "actualizado": 1798302618,
+ "actualizado": 1798302760,
  "items": [
+  {
+   "id": "cand-6137",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Finlandia acusa a Rusia de nueva violación del espacio aéreo",
+   "texto": "🚨 Is tension rising at the Russian border? Finland airspace violation by Russia reported by BBC World, raising security concerns in Europe and why this matters for regional stability.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Finlandia — Dec 26, 2026\n\n🚨 ¿Aumenta la tensión en la frontera rusa? Violación del espacio aéreo de Finlandia por parte de Rusia según BBC World, aumentando la preocupación por la seguridad y por qué esto importa para la estabilidad regional.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Finland #Russia #brecheandot",
+   "foto": "media/cand-6137.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122153713155142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122114664249569228"
+   },
+   "seccion": "general",
+   "puntos": 75,
+   "fecha": 1798302760
+  },
   {
    "id": "cand-6138",
    "tipo": "noticia",
@@ -1873,21 +1890,6 @@
    "seccion": "deportes",
    "puntos": 45,
    "fecha": 1798135356
-  },
-  {
-   "id": "diario-e6e9da1d3529",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Trump rebaja las expectativas sobre una intervención en Cuba",
-   "texto": "El presidente de Estados Unidos, Donald Trump, declaró en una entrevista con The Wall Street Journal que no habrá intervención militar en Cuba porque la isla carece de petróleo, a diferencia de Venezuela. Qué significa esto para la política exterior estadounidense y la relación con Cuba.",
-   "foto": "media/diario-e6e9da1d3529.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/24/trump-rebaja-las-expectativas-sobre-una-intervencion-en-cuba/3758058",
-   "seccion": "dominicana",
-   "puntos": 65,
-   "fecha": 1798134091
   }
  ]
 }
