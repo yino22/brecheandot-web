@@ -1,6 +1,21 @@
 {
- "actualizado": 1798265383,
+ "actualizado": 1798266612,
  "items": [
+  {
+   "id": "senal-249b4e9fb98e",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "seth meyers",
+   "texto": "El presentador de televisión Seth Meyers reveló que se machucó una uña y esta se ha oscurecido tanto que ahora parece un tatuaje.",
+   "foto": "media/senal-249b4e9fb98e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.broadwayworld.com/bwwtv/article/Seth-Meyers-Says-His-Slammed-Fingernail-Has-Become-a-Tattoo-20261223",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798266612
+  },
   {
    "id": "senal-5ba63450e302",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798099561
-  },
-  {
-   "id": "senal-14419e9af8ab",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "friday",
-   "texto": "El Parque Nacional Yosemite se encuentra bajo una advertencia de clima invernal para el jueves y el viernes, con una acumulación potencial de hasta 5 pulgadas de nieve.",
-   "foto": "media/senal-14419e9af8ab.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.dailynews.com/2026/12/23/yosemite-under-a-winter-weather-advisory-thursday-and-friday-potentially-5-inches-of-snow/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798098328
   }
  ]
 }
