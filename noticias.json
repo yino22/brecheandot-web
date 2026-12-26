@@ -1,6 +1,21 @@
 {
- "actualizado": 1798273996,
+ "actualizado": 1798275224,
  "items": [
+  {
+   "id": "senal-52f16a33d0e8",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "artificial intelligence",
+   "texto": "La publicación de una composición poética generada por sistemas automatizados bajo el título 'A Sonnet for Another Machine' ha generado un gran interés global en el ámbito tecnológico.",
+   "foto": "media/senal-52f16a33d0e8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798275224
+  },
   {
    "id": "senal-4d71e4581ab4",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798107215
-  },
-  {
-   "id": "senal-3c6f946cf58b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "twilight",
-   "texto": "La exitosa película de ciencia ficción protagonizada por Scarlett Johansson saldrá oficialmente del catálogo de Netflix este fin de semana.",
-   "foto": "media/senal-3c6f946cf58b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://collider.com/scarlett-johansson-jurassic-world-rebirth-leaving-netflix-december-2026/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798106951
   }
  ]
 }
