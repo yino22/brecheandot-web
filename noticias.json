@@ -1,6 +1,21 @@
 {
- "actualizado": 1798306158,
+ "actualizado": 1798307389,
  "items": [
+  {
+   "id": "diario-4a7f2cf22d04",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Kailyn Lowry revela su sorpresivo y bajo sueldo en Teen Mom",
+   "texto": "La estrella de reality Kailyn Lowry compartió que ganó solo $5,000 antes de impuestos en 16 and Pregnant de MTV en 2010, explicando cómo funcionaban los pagos iniciales.",
+   "foto": "media/diario-4a7f2cf22d04.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439097/kailyn-lowry-reveals-teen-mom-16-and-pregnant-paychecks?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1798307389
+  },
   {
    "id": "diario-ef4daea0f27a",
    "tipo": "noticia",
@@ -1869,22 +1884,6 @@
    "seccion": "clima",
    "puntos": 75,
    "fecha": 1798138041
-  },
-  {
-   "id": "cand-6116",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Sube cifra de muertos por derrumbe en Peru mientras siguen rescates",
-   "texto": "🚨 The death toll from the Peru landslide continues to rise as rescue teams search for survivors. The death toll from the Peru landslide increased significantly as emergency services and rescue teams continue search operations in the affected region, highlighting the ongoing risk of natural disasters in the area.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Peru — Dec 24, 2026\n\n🚨 Aumentan las victimas mortales por el deslizamiento de tierra en Peru mientras los equipos buscan sobrevivientes. La cifra de muertos por el deslizamiento de tierra en Peru aumento de forma significativa mientras los servicios de emergencia y rescate continuan las labores de busqueda en la region afectada, evidenciando el riesgo constante de desastres naturales en la zona.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Peru #Landslide #BreakingNews #brecheandot",
-   "foto": "media/cand-6116.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/DhV4UwJjRfR/"
-   },
-   "seccion": "general",
-   "puntos": 75,
-   "fecha": 1798137929
   }
  ]
 }
