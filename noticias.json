@@ -1,6 +1,21 @@
 {
- "actualizado": 1798287522,
+ "actualizado": 1798288753,
  "items": [
+  {
+   "id": "senal-d0aa23a60454",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "fox & friends",
+   "texto": "Durante una aparición en el programa Fox & Friends, Santa Claus afirmó haber entregado regalos a 700 millones de niños en 400 millones de hogares.",
+   "foto": "media/senal-d0aa23a60454.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/video/6410190258112",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798288753
+  },
   {
    "id": "senal-c5ffbd90d23f",
    "tipo": "tendencia",
@@ -1881,21 +1896,6 @@
    "seccion": "nueva-york",
    "puntos": 15,
    "fecha": 1798119441
-  },
-  {
-   "id": "diario-e500fc286fd6",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Los 5 grandes temas económicos que marcaron a Colombia en 2026",
-   "texto": "Un informe de Bloomberg Línea detalla el cambio de Gobierno, la inflación y la reconstrucción tras el terremoto en Colombia. Te contamos qué significa esto para las finanzas públicas y la inversión.",
-   "foto": "media/diario-e500fc286fd6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/los-5-grandes-temas-que-movieron-la-agenda-economica-colombiana-en-el-2026/",
-   "seccion": "economia",
-   "puntos": 20,
-   "fecha": 1798118209
   }
  ]
 }
