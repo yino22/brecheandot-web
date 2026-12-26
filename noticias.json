@@ -1,6 +1,21 @@
 {
- "actualizado": 1798270313,
+ "actualizado": 1798271539,
  "items": [
+  {
+   "id": "senal-979506f20804",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "noah jupe",
+   "texto": "Una filtración sobre la película Avengers: Secret Wars confirma la incorporación del actor Noah Jupe, conocido por su papel en A Quiet Place, al elenco de la producción.",
+   "foto": "media/senal-979506f20804.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-leak-confirms-role-of-a-quiet-places-noah-jupe-in-upcoming-sequel/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798271539
+  },
   {
    "id": "senal-eadc192fe5b0",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798104491
-  },
-  {
-   "id": "senal-bf36851c64bc",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "power outage near me",
-   "texto": "Un globo metalizado hizo contacto con cables eléctricos y provocó un incendio en un poste, lo que generó un corte de energía en Spring Mountain Road.",
-   "foto": "media/senal-bf36851c64bc.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.fox5vegas.com/2026/12/21/mylar-balloon-hits-power-lines-ignites-pole-causes-outage-spring-mountain-road/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798103257
   }
  ]
 }
