@@ -1,6 +1,21 @@
 {
- "actualizado": 1798261696,
+ "actualizado": 1798262924,
  "items": [
+  {
+   "id": "senal-b6ff0ddac614",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "anya taylor-joy",
+   "texto": "La aclamada miniserie de tres partes protagonizada por Anya Taylor-Joy ha capturado la atención mundial por su impecable desarrollo de principio a fin, convirtiéndose en uno de los contenidos más buscados del momento.",
+   "foto": "media/senal-b6ff0ddac614.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798262924
+  },
   {
    "id": "senal-81713959c47e",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798095869
-  },
-  {
-   "id": "senal-2542b5fe2092",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "costco price reductions tariff refunds",
-   "texto": "Costco ha utilizado los reembolsos obtenidos por aranceles para aplicar descuentos en varios de los productos favoritos de sus clientes.",
-   "foto": "media/senal-2542b5fe2092.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798094640
   }
  ]
 }
