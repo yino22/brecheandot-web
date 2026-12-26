@@ -1,6 +1,21 @@
 {
- "actualizado": 1798309963,
+ "actualizado": 1798311193,
  "items": [
+  {
+   "id": "diario-4aaa00a6f5d6",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Incendio en subestacion electrica ilumina el cielo de NY",
+   "texto": "Un incendio en una subestacion electrica de Nueva York illumino el cielo nocturno, generando preocupacion entre los residentes. Las autoridades investigan como afecta el suministro electrico local.",
+   "foto": "media/diario-4aaa00a6f5d6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/estados-unidos/video/un-incendio-en-una-subestacion-electrica-ilumina-el-cielo-de-nueva-york-tmvo13258213",
+   "seccion": "nueva-york",
+   "puntos": 75,
+   "fecha": 1798311193
+  },
   {
    "id": "diario-2c0b3af91615",
    "tipo": "noticia",
@@ -1863,26 +1878,6 @@
    "seccion": "deportes",
    "puntos": 45,
    "fecha": 1798140322
-  },
-  {
-   "id": "cand-6113",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "26 mineros rescatan con vida en Bolivia",
-   "texto": "🚨 A Christmas miracle in Bolivia as 26 trapped miners escape a flooded gold mine. Twenty-six miners in Bolivia made it out alive just in time for Christmas after spending more than 40 hours trapped in a flooded gold mine. A flash flood struck the mine on Monday night, blocking the only exit with mud and water. The workers managed to climb to the highest part of the mine to wait for rescue.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Bolivia — Dec 24, 2026\n\n🚨 Milagro de Navidad en Bolivia: 26 mineros atrapados escapan de una mina de oro inundada. Veintiséis mineros en Bolivia salieron con vida justo a tiempo para Navidad tras pasar más de 40 horas atrapados en una mina de oro inundada. Una crecida repentina golpeó la mina el lunes por la noche, bloqueando la única salida con lodo y agua. Los trabajadores lograron subir a la parte más alta de la mina para esperar el rescate.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Bolivia #MinersRescued #brecheandot",
-   "foto": "media/cand-6113.jpg",
-   "video": "",
-   "youtube": "VXEj3bLtU2M",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/2281601639547443/",
-    "facebook_news": "https://www.facebook.com/reel/1185851207159285/",
-    "instagram": "https://www.instagram.com/reel/DhV7Yeqhz1E/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722950233042193678",
-    "youtube": "https://www.youtube.com/shorts/VXEj3bLtU2M"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798139732
   }
  ]
 }
