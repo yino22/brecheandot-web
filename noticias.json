@@ -1,6 +1,21 @@
 {
- "actualizado": 1798242272,
+ "actualizado": 1798261696,
  "items": [
+  {
+   "id": "senal-81713959c47e",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "paddy pimblett",
+   "texto": "El peleador de la UFC Paddy Pimblett ha declarado públicamente que tiene un nuevo rival al que detesta aún más que a Ilia Topuria.",
+   "foto": "media/senal-81713959c47e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.si.com/fannation/mma/news/ufc-s-paddy-pimblett-has-a-new-rival-he-hates-more-than-ilia-topuria",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798261696
+  },
   {
    "id": "cand-6132",
    "tipo": "noticia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798094640
-  },
-  {
-   "id": "senal-1fdcd9979d70",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "toyotarou",
-   "texto": "Toyotarou, el artista principal de Dragon Ball Super, ha incorporado oficialmente al primer villano cinematográfico de la franquicia en la trama actual del manga.",
-   "foto": "media/senal-1fdcd9979d70.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.cbr.com/dragon-ball-super-toyotarou-king-gurumes-art/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798093410
   }
  ]
 }
