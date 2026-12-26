@@ -1,6 +1,21 @@
 {
- "actualizado": 1798281377,
+ "actualizado": 1798282604,
  "items": [
+  {
+   "id": "senal-e0ab9bf632a1",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "philadelphia phillies",
+   "texto": "El ex lanzador de los San Francisco Giants, con una trayectoria de 11 temporadas en la MLB, ha anunciado su retiro oficial del béisbol profesional.",
+   "foto": "media/senal-e0ab9bf632a1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://aroundthefoghorn.com/former-sf-giants-pitcher-announces-retirement-after-11-year-mlb-career-01mamw2j47c6",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798282604
+  },
   {
    "id": "senal-7877e4d4861d",
    "tipo": "tendencia",
@@ -1886,21 +1901,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798114341
-  },
-  {
-   "id": "senal-65bbac99fd26",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "snow totals mn",
-   "texto": "Se han emitido emergencias por nieve, avisos de ventisca y alertas sobre el estado de las carreteras debido a las condiciones meteorológicas extremas en Minnesota.",
-   "foto": "media/senal-65bbac99fd26.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.fox9.com/live-blog/news/minnesota-weather-winter-storm-dec-23-2026",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798113109
   }
  ]
 }
