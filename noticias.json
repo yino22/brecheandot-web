@@ -1,6 +1,21 @@
 {
- "actualizado": 1798278915,
+ "actualizado": 1798280147,
  "items": [
+  {
+   "id": "senal-6bc43662809a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "weather tomorrow",
+   "texto": "La peregrinación a Vaishno Devi fue suspendida temporalmente y todos los vuelos hacia y desde Srinagar fueron cancelados debido a las malas condiciones meteorológicas.",
+   "foto": "media/senal-6bc43662809a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (Rep. Dom.)",
+   "url_fuente": "https://www.indiatvnews.com/jammu-and-kashmir/vaishno-devi-yatra-suspended-until-further-notice-all-flights-to-and-from-srinagar-cancelled-2026-12-26-1062898",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798280147
+  },
   {
    "id": "senal-fd3a2682e44b",
    "tipo": "tendencia",
@@ -1886,21 +1901,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798111883
-  },
-  {
-   "id": "senal-82af27716508",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "florida",
-   "texto": "Analistas y expertos debaten la urgente necesidad de actualizar las normativas vigentes en Florida que regulan la circulación y el estatus de los vehículos antiguos.",
-   "foto": "media/senal-82af27716508.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/news/us/articles/florida-rules-old-vehicles-overhaul-101500991.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798110647
   }
  ]
 }
