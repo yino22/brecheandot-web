@@ -1,6 +1,21 @@
 {
- "actualizado": 1798291211,
+ "actualizado": 1798292448,
  "items": [
+  {
+   "id": "diario-9388f0d289ee",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Trinidad rebaja lazos con Cuba por presión de EE.UU.",
+   "texto": "Trinidad y Tobago rebajó sus relaciones diplomáticas con Cuba, provocando la condena de La Habana. Por qué ocurre esto mientras aumenta la presión de EE.UU. en la región.",
+   "foto": "media/diario-9388f0d289ee.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/actualidad/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba-mientras-trump-aumenta-la-presion/",
+   "seccion": "economia",
+   "puntos": 45,
+   "fecha": 1798292448
+  },
   {
    "id": "diario-05e28abb6b09",
    "tipo": "noticia",
@@ -1876,26 +1891,6 @@
    "seccion": "dominicana",
    "puntos": 20,
    "fecha": 1798122189
-  },
-  {
-   "id": "cand-4591",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "¿Cómo erupciona un volcán? | Aprendiendo con BRECHEANDOT",
-   "texto": "¿Cómo erupciona un volcán? | Aprendiendo con BRECHEANDOT\n\nDebajo de la corteza, la roca está tan caliente que se derrite y se convierte en magma. Cuando la presión crece, el magma sube por las grietas y el volcán entra en erupción: lava, ceniza y gas. El Vesubio enterró Pompeya en el año 79, el Tambora hizo que 1816 no tuviera verano, y el Krakatoa se escuchó a 5.000 kilómetros. Al enfriarse, la lava se convierte en roca nueva: así nacen islas como Hawái y Surtsey. La mayoría de los volcanes están en el Anillo de Fuego del Pacífico, con el 75% de los volcanes y el 90% de los terremotos del planeta. ¿Qué pasaría si un volcán despertara cerca de ti?\n\n#AprendiendoConBrecheandot #Volcan #Volcanes #Magma #Lava #Hawai #Surtsey #AnilloDeFuego #Ciencia #BRECHEANDOT\n¿Qué pasaría si un volcán despertara cerca de ti?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.",
-   "foto": "media/cand-4591.jpg",
-   "video": "",
-   "youtube": "0B_rgYZz9yw",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1714519313591629/",
-    "facebook_news": "https://www.facebook.com/reel/963662863377138/",
-    "instagram": "https://www.instagram.com/reel/DhVY2IKAoqb/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722872313447730446",
-    "youtube": "https://www.youtube.com/shorts/0B_rgYZz9yw"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798121683
   }
  ]
 }
