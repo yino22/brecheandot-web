@@ -1,6 +1,21 @@
 {
- "actualizado": 1798264153,
+ "actualizado": 1798265383,
  "items": [
+  {
+   "id": "senal-5ba63450e302",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "stephen amell",
+   "texto": "El actor Stephen Amell protagoniza el adelanto del estreno de la serie 'Baywatch' programado por Fox tras un partido doble de la NFL.",
+   "foto": "media/senal-5ba63450e302.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/tv/articles/baywatch-gets-early-premiere-following-200000452.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798265383
+  },
   {
    "id": "senal-071de0ff0eeb",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798098328
-  },
-  {
-   "id": "senal-481379e20142",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nicki minaj",
-   "texto": "La exitosa canción de Nicki Minaj, «Super Freaky Girl», alcanzó el puesto número uno en las listas de popularidad.",
-   "foto": "media/senal-481379e20142.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798097097
   }
  ]
 }
