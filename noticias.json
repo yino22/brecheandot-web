@@ -1,6 +1,21 @@
 {
- "actualizado": 1798294909,
+ "actualizado": 1798296144,
  "items": [
+  {
+   "id": "diario-368946a1342b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Estudio vincula consumo de cafe con menor riesgo renal",
+   "texto": "Una nueva investigacion cientifica sobre los beneficios del cafe muestra como el consumo habitual de cafe afecta la salud y por que se relaciona con un menor riesgo de enfermedad renal cronica, explicado facil.",
+   "foto": "media/diario-368946a1342b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/salud/2026/12/26/el-cafe-se-vincula-con-menor-riesgo-de-enfermedad-renal-cronica-2195864/",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798296144
+  },
   {
    "id": "diario-25979126ae10",
    "tipo": "noticia",
@@ -1881,21 +1896,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1798127729
-  },
-  {
-   "id": "diario-90bd89c1521a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Trisha Paytas Revela Pérdida de 80 Libras",
-   "texto": "La YouTuber Trisha Paytas compartió un video de antes y después detallando cómo perdió 80 libras usando GLP-1, explicando cómo los medicamentos para bajar de peso afectan a las celebridades.",
-   "foto": "media/diario-90bd89c1521a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439069/trisha-paytas-shows-off-80-lb-weight-loss-with-glp-1-medication?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 65,
-   "fecha": 1798126234
   }
  ]
 }
