@@ -1,6 +1,21 @@
 {
- "actualizado": 1798299994,
+ "actualizado": 1798301222,
  "items": [
+  {
+   "id": "diario-78c7e1f77f79",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Rebajas del Boxing Day: Mejores Ofertas en Belleza y Moda",
+   "texto": "Las rebajas del Boxing Day y descuentos de fin de anio ofrecen ofertas en belleza, moda y hogar. Descubre cómo funcionan estas promociones para estirar tus tarjetas de regalo navideñas.",
+   "foto": "media/diario-78c7e1f77f79.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1438790/everything-to-know-about-boxing-day-2026-best-deals-sales-to-shop?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 25,
+   "fecha": 1798301222
+  },
   {
    "id": "diario-9f15858db706",
    "tipo": "noticia",
@@ -1876,21 +1891,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1798131564
-  },
-  {
-   "id": "diario-9a4aedfce121",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Bailarina de los Miami Heat colapsa en pleno show",
-   "texto": "Una bailarina de los Miami Heat se encuentra en recuperación tras sufrir una emergencia médica durante un partido de la NBA en diciembre. El incidente genera preguntas sobre la seguridad de los atletas y bailarines.",
-   "foto": "media/diario-9a4aedfce121.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439071/miami-heat-dancer-recovering-after-medical-emergency-during-bulls-game?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 52,
-   "fecha": 1798130317
   }
  ]
 }
