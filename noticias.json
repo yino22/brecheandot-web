@@ -1,6 +1,21 @@
 {
- "actualizado": 1798304929,
+ "actualizado": 1798306158,
  "items": [
+  {
+   "id": "diario-ef4daea0f27a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "FAA modifica rutas de vuelos a Miami por operaciones especiales",
+   "texto": "La Administracion Federal de Aviacion cambio temporalmente las rutas de llegada para vuelos internacionales al Aeropuerto de Miami y otros cuatro aerodromos debido a operaciones especiales no especificadas. Que esto significa para los viajeros es que las aeronaves entrantes deben usar corredores del mar Caribe hasta el sabado por la noche.",
+   "foto": "media/diario-ef4daea0f27a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/26/ee-uu-modifica-rutas-de-llegada-de-vuelos-a-miami/3758971",
+   "seccion": "dominicana",
+   "puntos": 35,
+   "fecha": 1798306158
+  },
   {
    "id": "diario-e204d6262893",
    "tipo": "noticia",
@@ -1870,21 +1885,6 @@
    "seccion": "general",
    "puntos": 75,
    "fecha": 1798137929
-  },
-  {
-   "id": "diario-c0f8b1c5e130",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Sorpresas en los mercados: acciones que subieron 600% y renta fija",
-   "texto": "Aumentos en acciones de más de 600% y oportunidades históricas en renta fija marcaron el cierre de año. Qué significa esto para tu dinero en 2027.",
-   "foto": "media/diario-c0f8b1c5e130.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/los-regalos-que-dejan-los-mercados-debajo-del-arbol-de-navidad-y-como-aprovecharlos-en-2027/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798137849
   }
  ]
 }
