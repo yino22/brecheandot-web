@@ -1,6 +1,21 @@
 {
- "actualizado": 1798286293,
+ "actualizado": 1798287522,
  "items": [
+  {
+   "id": "senal-c5ffbd90d23f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "guy ritchie",
+   "texto": "Amazon ha asegurado un acuerdo para producir una nueva serie de ocho episodios basada en una clásica franquicia bajo la dirección de Guy Ritchie.",
+   "foto": "media/senal-c5ffbd90d23f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://movieweb.com/young-sherlock-guy-ritchie-stream-prime-video-hit-2026/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798287522
+  },
   {
    "id": "senal-7f28e0f27142",
    "tipo": "tendencia",
@@ -1881,21 +1896,6 @@
    "seccion": "economia",
    "puntos": 20,
    "fecha": 1798118209
-  },
-  {
-   "id": "senal-8d8813865038",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "wade wilson",
-   "texto": "Los creadores Gerry Duggan y Scott Koblish se vuelven a reunir para la nueva obra comica titulada 'Deadpool: Days of Future Pest'.",
-   "foto": "media/senal-8d8813865038.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.marvel.com/articles/comics/deadpool-days-of-future-pest-gerry-duggan-scott-koblish-april-pools-day-2027",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798116852
   }
  ]
 }
