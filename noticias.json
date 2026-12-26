@@ -1,6 +1,21 @@
 {
- "actualizado": 1798307389,
+ "actualizado": 1798308732,
  "items": [
+  {
+   "id": "diario-9042f1a19c3a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "El Nino devasta Latinoamerica: 200 muertos",
+   "texto": "El fenomeno climatico de El Nino provoco al menos 200 muertos, inundaciones y sequias en Paraguay, Ecuador, Bolivia y Peru, afectando la agricultura y la infraestructura. Como te afecta y las consecuencias en la region.",
+   "foto": "media/diario-9042f1a19c3a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/planeta/medioambiente/2026/12/26/el-nino-golpea-a-latinoamerica/3758991",
+   "seccion": "dominicana",
+   "puntos": 85,
+   "fecha": 1798308732
+  },
   {
    "id": "diario-4a7f2cf22d04",
    "tipo": "noticia",
@@ -1868,22 +1883,6 @@
    "seccion": "nueva-york",
    "puntos": 68,
    "fecha": 1798139092
-  },
-  {
-   "id": "cand-6115",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Tormentas en Nochebuena causan caos en los viajes de millones en EE. UU.",
-   "texto": "🚨 Holiday travel plans are being ruined by severe weather across the country. Severe winter storms and heavy rain are impacting major US airports and highways during the peak holiday season. Learn how this affects your flight status and travel safety this week.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 24, 2026\n\n🚨 Los planes de viaje para Navidad se ven arruinados por el mal tiempo en el país. Fuertes tormentas invernales y lluvias afectan los principales aeropuertos y carreteras de Estados Unidos en plena temporada festiva. Descubre qué significa esto para tus vuelos y la seguridad en las rutas.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#ChristmasTravel #USWeather #WinterStorm #TravelDisruption #brecheandot",
-   "foto": "media/cand-6115.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/DhV4ifODfGK/"
-   },
-   "seccion": "clima",
-   "puntos": 75,
-   "fecha": 1798138041
   }
  ]
 }
