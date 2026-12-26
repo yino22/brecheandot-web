@@ -1,6 +1,21 @@
 {
- "actualizado": 1798289981,
+ "actualizado": 1798291211,
  "items": [
+  {
+   "id": "diario-05e28abb6b09",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Lluvias y Fuertes Vientos Afectan a la República Dominicana",
+   "texto": "El Instituto Dominicano de Meteorología Indomet informó aguaceros dispersos y ráfagas de viento en el país debido a una vaguada y al viento del noreste. Esto explica cómo afecta el clima en las zonas del sureste, noreste, norte y la cordillera Central.",
+   "foto": "media/diario-05e28abb6b09.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/planeta/clima/2026/12/26/clima-en-rd-las-lluvias-dominaran-condiciones-del-tiempo-este-sabado/3758865",
+   "seccion": "clima",
+   "puntos": 35,
+   "fecha": 1798291211
+  },
   {
    "id": "senal-ed587a19000a",
    "tipo": "tendencia",
@@ -1881,21 +1896,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798121683
-  },
-  {
-   "id": "diario-a68ae1e0c19e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Por qué The Family Stone sigue siendo una favorita navideña",
-   "texto": "E! News repasa la comedia dramática navideña de 2005 The Family Stone, explorando por qué la película sigue en la lista de deseos navideños y cómo sigue conectando con la audiencia.",
-   "foto": "media/diario-a68ae1e0c19e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1426017/the-family-stone-secrets-diane-keaton-tortured-sarah-jessica-parker-more?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 35,
-   "fecha": 1798120895
   }
  ]
 }
