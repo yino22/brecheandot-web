@@ -1,6 +1,21 @@
 {
- "actualizado": 1798262924,
+ "actualizado": 1798264153,
  "items": [
+  {
+   "id": "senal-071de0ff0eeb",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "charles bassey",
+   "texto": "Analistas y seguidores señalan que Steve Kerr y los Golden State Warriors ya no tienen justificación para no incluir a Charles Bassey en el quinteto inicial. El rendimiento del jugador genera presión sobre el cuerpo técnico para darle mayor protagonismo en el equipo.",
+   "foto": "media/senal-071de0ff0eeb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://bluemanhoop.com/steve-kerr-warriors-out-excuses-not-start-charles-bassey",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798264153
+  },
   {
    "id": "senal-b6ff0ddac614",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798097097
-  },
-  {
-   "id": "senal-247535ab461c",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "white",
-   "texto": "La antigua sede de la Cruz Roja ha sido vendida a la fundación encargada de desarrollar la biblioteca presidencial de Donald Trump.",
-   "foto": "media/senal-247535ab461c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/news/articles/c50mm0gknjn0o",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798095869
   }
  ]
 }
