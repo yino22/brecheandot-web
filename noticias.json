@@ -1,6 +1,21 @@
 {
- "actualizado": 1798296144,
+ "actualizado": 1798297373,
  "items": [
+  {
+   "id": "diario-6dc42f3e30fd",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Pink y Carey Hart se reúnen por Navidad tras su ruptura",
+   "texto": "Pink y Carey Hart se reunieron por Navidad con sus hijos tras anunciar su separación a principios de diciembre, explicando por qué las rupturas de famosos a menudo dan giros inesperados.",
+   "foto": "media/diario-6dc42f3e30fd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439090/pink-carey-hart-reunite-after-breakup-for-christmas-with-kids?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1798297373
+  },
   {
    "id": "diario-368946a1342b",
    "tipo": "noticia",
@@ -1881,21 +1896,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1798128865
-  },
-  {
-   "id": "diario-4984eb7f694b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Estrellas de Harry Potter: Antes y Ahora",
-   "texto": "E! News publico un especial que muestra a Daniel Radcliffe, Emma Watson y Rupert Grint, destacando como han evolucionado las estrellas de Harry Potter desde las adaptaciones.",
-   "foto": "media/diario-4984eb7f694b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438916/harry-potter-stars-then-now-daniel-radcliffe-emma-watson-more?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1798127729
   }
  ]
 }
