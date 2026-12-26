@@ -1,6 +1,21 @@
 {
- "actualizado": 1798288753,
+ "actualizado": 1798289981,
  "items": [
+  {
+   "id": "senal-ed587a19000a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "isabel may",
+   "texto": "La actriz Isabel May, protagonista de 'Mr. Irrelevant', reveló que encontró una mentora en Jennifer Lopez. Ambas comparten experiencias en la industria del entretenimiento.",
+   "foto": "media/senal-ed587a19000a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/interviews/article/mr-irrelevant-star-isabel-may-says-she-found-a-mentor-in-jennifer-lopez-123000542.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798289981
+  },
   {
    "id": "senal-d0aa23a60454",
    "tipo": "tendencia",
@@ -1881,21 +1896,6 @@
    "seccion": "entretenimiento",
    "puntos": 35,
    "fecha": 1798120895
-  },
-  {
-   "id": "diario-b47fce63787d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Irene Morillo encabeza encuentro con líderes en NY",
-   "texto": "Irene Morillo encabezó un encuentro con líderes comunitarias de la diáspora en Nueva York. Cómo funciona el liderazgo de la diáspora explicado fácil.",
-   "foto": "media/diario-b47fce63787d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/las-sociales/20261223/irene-morillo-encabeza-encuentro-nueva-york-lideres-comunitarias-diaspora_934894.html",
-   "seccion": "nueva-york",
-   "puntos": 15,
-   "fecha": 1798119441
   }
  ]
 }
