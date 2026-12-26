@@ -1,6 +1,21 @@
 {
- "actualizado": 1798303679,
+ "actualizado": 1798304929,
  "items": [
+  {
+   "id": "diario-e204d6262893",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "LeBron y Bronny James hacen historia en el primer duelo padre e hijo en la NBA",
+   "texto": "LeBron James y Bronny James se enfrentaron como rivales en la NBA, en el primer duelo padre e hijo de la liga. Mira qué significa esto para la historia del baloncesto.",
+   "foto": "media/diario-e204d6262893.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/26/lebron-y-bronny-james-hacen-historia-al-verse-como-rivales-en-la-nba-2195910/",
+   "seccion": "deportes",
+   "puntos": 50,
+   "fecha": 1798304929
+  },
   {
    "id": "diario-5e3e60dc8fdc",
    "tipo": "noticia",
@@ -1870,21 +1885,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798137849
-  },
-  {
-   "id": "diario-3f7310858d8d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Decomisan 1.3 toneladas de cocaina en Republica Dominicana",
-   "texto": "La DNCD incauto 1,319 paquetes de presunta cocaina y arresto a 13 sospechosos, incluyendo colombianos, dominicanos y haitianos, durante un operativo en Pedernales.",
-   "foto": "media/diario-3f7310858d8d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/sucesos/2026/12/24/dncd-realiza-incautacion-de-cocaina-en-operaciones-en-rd/3758105",
-   "seccion": "dominicana",
-   "puntos": 65,
-   "fecha": 1798136611
   }
  ]
 }
