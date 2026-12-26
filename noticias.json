@@ -1,6 +1,21 @@
 {
- "actualizado": 1798294344,
+ "actualizado": 1798294909,
  "items": [
+  {
+   "id": "diario-25979126ae10",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Inde Navarrette es la nueva It Girl de Hollywood",
+   "texto": "Inde Navarrette protagoniza como Nikki Freeman la exitosa pelicula de terror Obsession, por que se esta convirtiendo en la nueva estrella de Hollywood.",
+   "foto": "media/diario-25979126ae10.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439015/how-obsessions-inde-navarrette-became-hollywoods-it-girl?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 25,
+   "fecha": 1798294909
+  },
   {
    "id": "cand-5939",
    "tipo": "noticia",
@@ -1881,21 +1896,6 @@
    "seccion": "entretenimiento",
    "puntos": 65,
    "fecha": 1798126234
-  },
-  {
-   "id": "diario-293d0ef896f2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "La ONU pide calma por ejercicios militares de EE. UU. cerca de Cuba",
-   "texto": "El Comando Sur de Estados Unidos inició maniobras marítimas y anfibias cerca de la Bahía de Guantánamo, provocando advertencias de la ONU. Te contamos por qué los ejercicios militares de EE. UU. en el Caribe generan tensión regional.",
-   "foto": "media/diario-293d0ef896f2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/videos/mundo/estados-unidos/2026/12/24/onu-pide-calma-ante-ejercicios-militares-de-ee-uu-frente-a-cuba/3757948",
-   "seccion": "dominicana",
-   "puntos": 42,
-   "fecha": 1798124914
   }
  ]
 }
