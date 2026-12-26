@@ -1,6 +1,23 @@
 {
- "actualizado": 1798314877,
+ "actualizado": 1798315590,
  "items": [
+  {
+   "id": "cand-6131",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Deslizamiento cierra la Pacific Coast Highway en Malibu",
+   "texto": "🚨 A major landslide has shut down part of the Pacific Coast Highway. A landslide has closed a portion of the Pacific Coast Highway between Malibu and Ventura, cutting off traffic indefinitely. No one was injured in the incident. Authorities warn that the road will remain closed for an extended time period.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Malibu, United States — Dec 25, 2026\n\n🚨 Un importante deslizamiento cerró parte de la Pacific Coast Highway. Un deslizamiento de tierra cerró un tramo de la Pacific Coast Highway entre Malibu y Ventura, interrumpiendo el tráfico de forma indefinida. No se reportaron personas heridas en el incidente. Las autoridades advierten que la vía permanecerá cerrada durante un período prolongado.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Malibu #California #brecheandot",
+   "foto": "media/cand-6131.jpg",
+   "video": "media/cand-6131.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1709658234130394/",
+    "facebook_news": "https://www.facebook.com/reel/1947078736663831/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798315590
+  },
   {
    "id": "diario-430ab4ced8c4",
    "tipo": "noticia",
@@ -1858,26 +1875,6 @@
    "seccion": "dominicana",
    "puntos": 85,
    "fecha": 1798144601
-  },
-  {
-   "id": "cand-6111",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Camión choca guagua de pasajeros tras perder neumático en autopista",
-   "texto": "🚨 A truck lost a tire and crashed into a passenger bus on the Joaquín Balaguer highway. A traffic accident occurred on the Joaquín Balaguer highway near Pisano after a truck lost a tire and collided with a passenger bus. Authorities are awaiting further details regarding potential injuries and traffic impact in the area. This incident highlights ongoing safety concerns on major highways.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Autopista Joaquín Balaguer, próximo a Pisano, República Dominicana — Dec 23, 2026\n\n🚨 Un camión perdió una goma e impactó una guagua de pasajeros en la autopista Joaquín Balaguer. Un accidente de tránsito se registró en la autopista Joaquín Balaguer, próximo a Pisano, luego de que un camión perdiera un neumático e impactara una guagua de pasajeros. Las autoridades se mantienen a la espera de más detalles sobre el estado de los pasajeros y la situación del tráfico en la zona. Este hecho genera preocupación sobre la seguridad vial en las carreteras del país.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #AccidenteDeTránsito #AutopistaJoaquinBalaguer #brecheandot",
-   "foto": "media/cand-6111.jpg",
-   "video": "",
-   "youtube": "jmKcufTZ9vg",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1196233099632694/",
-    "facebook_news": "https://www.facebook.com/reel/1926765961822188/",
-    "instagram": "https://www.instagram.com/reel/DhWBcHrPTpD/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722963710934846734",
-    "youtube": "https://www.youtube.com/shorts/jmKcufTZ9vg"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798142895
   }
  ]
 }
