@@ -1,6 +1,21 @@
 {
- "actualizado": 1798266612,
+ "actualizado": 1798267846,
  "items": [
+  {
+   "id": "senal-97338d2a81d3",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "iren",
+   "texto": "Las acciones de IREN Ltd. experimentaron un fuerte incremento en su valor tras el impulso generado por el tradicional repunte bursátil de fin de año conocido como el rally de Santa Claus.",
+   "foto": "media/senal-97338d2a81d3.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798267846
+  },
   {
    "id": "senal-249b4e9fb98e",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798100792
-  },
-  {
-   "id": "senal-d8ae1a4ae76c",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "perth wildcats",
-   "texto": "Los Perth Wildcats se preparan para disputar un emocionante encuentro de baloncesto contra los Sixers en vísperas de Navidad.",
-   "foto": "media/senal-d8ae1a4ae76c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798099561
   }
  ]
 }
