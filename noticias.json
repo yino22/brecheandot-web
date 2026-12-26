@@ -1,6 +1,23 @@
 {
- "actualizado": 1798302781,
+ "actualizado": 1798302859,
  "items": [
+  {
+   "id": "cand-6136",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Rusia lanza ataque con misiles contra Kiev",
+   "texto": "🚨 Missiles hit Kyiv as the holiday truce ends. Russia launches missile attack on Kyiv after Christmas ceasefire expires. Kyiv air defense systems were activated as explosions rocked the Ukrainian capital.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Kyiv, Ukraine — Dec 26, 2026\n\n🚨 Misiles alcanzan Kiev al terminar la tregua navideña. Rusia lanza ataque con misiles contra Kiev tras expirar el alto el fuego navideño. Los sistemas de defensa aérea de Kiev se activaron mientras las explosiones sacudían la capital ucraniana.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Kyiv #Ukraine #Russia #BreakingNews #brecheandot",
+   "foto": "media/cand-6136.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122153713683142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122114665149569228"
+   },
+   "seccion": "general",
+   "puntos": 85,
+   "fecha": 1798302859
+  },
   {
    "id": "cand-6137",
    "tipo": "noticia",
@@ -1875,21 +1892,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798135880
-  },
-  {
-   "id": "diario-7e1bf804652f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Daddy Yankee dedica canción navideña a su madre",
-   "texto": "Daddy Yankee estrena un nuevo homenaje musical dedicado a su madre en esta temporada navideña, compartiendo un mensaje personal con sus seguidores.",
-   "foto": "media/diario-7e1bf804652f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/entretenimiento/musica/20261224/mejor-regalo-navidad-esta-debajo-arbol-daddy-yankee-dedica-cancion-madre_934941.html",
-   "seccion": "deportes",
-   "puntos": 45,
-   "fecha": 1798135356
   }
  ]
 }
