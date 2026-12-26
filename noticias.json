@@ -1,6 +1,21 @@
 {
- "actualizado": 1798301222,
+ "actualizado": 1798302452,
  "items": [
+  {
+   "id": "diario-cb4ab6f3a59f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Amy Schumer luce trajes de baño en viaje navideño",
+   "texto": "La comediante Amy Schumer lució trajes de baño escotados durante sus vacaciones navideñas tropicales.",
+   "foto": "media/diario-cb4ab6f3a59f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439092/amy-schumer-poses-in-bathing-suit-for-christmas-vacation-with-diane-sawyer?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 15,
+   "fecha": 1798302452
+  },
   {
    "id": "diario-78c7e1f77f79",
    "tipo": "noticia",
@@ -1876,21 +1891,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798132420
-  },
-  {
-   "id": "diario-879e0e982d21",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Fallece el actor Horacio Beamonte tras solicitar un procedimiento de muerte digna",
-   "texto": "El actor Horacio Beamonte falleció tras solicitar ortotanasia. Por qué se tomó esta decisión refleja la discusión ética y legal sobre los cuidados al final de la vida.",
-   "foto": "media/diario-879e0e982d21.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Univision Famosos",
-   "url_fuente": "https://www.univision.com/famosos/horacio-beamonte-actor-fallecio-muerte-digna-ortotanasia-quien-era",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1798131564
   }
  ]
 }
