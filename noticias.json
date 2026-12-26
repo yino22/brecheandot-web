@@ -1,6 +1,23 @@
 {
- "actualizado": 1798302459,
+ "actualizado": 1798302526,
  "items": [
+  {
+   "id": "cand-6138",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Lluvias y deslizamientos mortales golpean Ecuador en labores de rescate",
+   "texto": "🚨 Emergency teams are racing against time to find survivors. Rescuers search for survivors in Ecuador following deadly landslides caused by heavy rainfall. Search and rescue operations continue in the affected areas.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Ecuador — Dec 26, 2026\n\n🚨 Equipos de emergencia luchan contra el tiempo para hallar sobrevivientes. Rescatistas buscan sobrevivientes en Ecuador tras mortales deslizamientos causados por fuertes lluvias. Las operaciones de rescate continúan en las zonas afectadas.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ecuador #Landslides #brecheandot",
+   "foto": "media/cand-6138.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122153712687142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122114663187569228"
+   },
+   "seccion": "clima",
+   "puntos": 75,
+   "fecha": 1798302525
+  },
   {
    "id": "cand-6139",
    "tipo": "noticia",
@@ -1873,21 +1890,6 @@
    "seccion": "dominicana",
    "puntos": 65,
    "fecha": 1798134091
-  },
-  {
-   "id": "diario-e7d7e7c81aca",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "El Arsenal visita al Crystal Palace como líder de la Premier tras Navidad",
-   "texto": "El Arsenal visita al Crystal Palace en un derbi londinense clave. Este partido muestra qué significa esto para la lucha por el título de la Premier League y cómo afecta a la tabla.",
-   "foto": "media/diario-e7d7e7c81aca.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/deportes/el-lider-arsenal-visita-al-aguerrido-palace-tras-pasar-la-navidad-en-la-cima-b3108219.html",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798132842
   }
  ]
 }
