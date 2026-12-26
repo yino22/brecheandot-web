@@ -1,6 +1,21 @@
 {
- "actualizado": 1798276453,
+ "actualizado": 1798277684,
  "items": [
+  {
+   "id": "senal-2b8a25d8936d",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "yadier molina",
+   "texto": "El exreceptor de Grandes Ligas Yadier Molina denunció haber recibido amenazas de muerte tras el incidente en el que un jugador de su equipo propinó un pelotazo a Jackson Chourio durante un partido de la Liga Venezolana de Béisbol Profesional.",
+   "foto": "media/senal-2b8a25d8936d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (Rep. Dom.)",
+   "url_fuente": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo/3758274",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798277684
+  },
   {
    "id": "senal-114587138104",
    "tipo": "tendencia",
@@ -1886,21 +1901,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798109418
-  },
-  {
-   "id": "senal-8782d3bb3421",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "blade",
-   "texto": "El director de la película 'Your Mother Your Mother Your Mother' reveló cómo Mahershala Ali canaliza a Clint Eastwood y ofreció detalles sobre la frustrada producción de la cinta de 'Blade'.",
-   "foto": "media/senal-8782d3bb3421.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798108187
   }
  ]
 }
