@@ -1,6 +1,21 @@
 {
- "actualizado": 1798280147,
+ "actualizado": 1798281377,
  "items": [
+  {
+   "id": "senal-7877e4d4861d",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "warriors - nuggets",
+   "texto": "Los Golden State Warriors sufrieron una derrota ante los Denver Nuggets durante el partido disputado en el día de Navidad.",
+   "foto": "media/senal-7877e4d4861d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (Rep. Dom.)",
+   "url_fuente": "https://www.nba.com/warriors/news/gameday-recap-20261225",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798281377
+  },
   {
    "id": "senal-6bc43662809a",
    "tipo": "tendencia",
@@ -1886,21 +1901,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798113109
-  },
-  {
-   "id": "senal-7ea30eac7cdd",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "car accident lawyer",
-   "texto": "La firma legal T. Madden & Associates explicó el funcionamiento de los daños punitivos en colisiones por conducción bajo los efectos del alcohol en Decatur. La aclaración se realizó en el marco del Mes Nacional de Prevención de la Conducción Impuelta.",
-   "foto": "media/senal-7ea30eac7cdd.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://markets.financialcontent.com/wral/article/marketersmedia-2026-12-24-t-madden-and-associates-pc-decatur-car-accident-lawyer-explains-punitive-damages-in-dui-collisions-during-national-impaired-driving-prevention-month",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798111883
   }
  ]
 }
