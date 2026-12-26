@@ -1,6 +1,21 @@
 {
- "actualizado": 1798298605,
+ "actualizado": 1798299994,
  "items": [
+  {
+   "id": "diario-9f15858db706",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Familia de NY muere en accidente tras la liberación de su hijo exonerado",
+   "texto": "Integrantes de una familia de Nueva York fallecieron en un accidente automovilístico poco después de celebrar la liberación de su hijo, liberado tras una acusación falsa. Las autoridades investigan los detalles del fatal accidente en Nueva York.",
+   "foto": "media/diario-9f15858db706.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/familia-nueva-york-muere-accidente-liberacion-hijo-acusado-violacion-rcna616441",
+   "seccion": "nueva-york",
+   "puntos": 72,
+   "fecha": 1798299994
+  },
   {
    "id": "diario-b949670ad60c",
    "tipo": "noticia",
@@ -1876,21 +1891,6 @@
    "seccion": "entretenimiento",
    "puntos": 52,
    "fecha": 1798130317
-  },
-  {
-   "id": "diario-c6b363a54eb8",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Chad Lowe habla tras la trágica muerte de su hija Fiona",
-   "texto": "Chad Lowe y su esposa Kim Painter lamentan la muerte de su hija de 13 años Fiona, fallecida por suicidio, generando conciencia sobre la salud mental juvenil.",
-   "foto": "media/diario-c6b363a54eb8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439072/chad-lowe-details-search-for-meaning-after-daughter-fionas-death?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 55,
-   "fecha": 1798128959
   }
  ]
 }
