@@ -1,6 +1,22 @@
 {
- "actualizado": 1798302526,
+ "actualizado": 1798302551,
  "items": [
+  {
+   "id": "cand-6139",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Tormenta en EE. UU. sigue afectando viajes de vacaciones",
+   "texto": "🚨 Are you stuck at the airport because of the US storm? Severe winter weather across the United States is disrupting holiday travel plans, causing flight cancellations and delays nationwide. How it affects travelers depends on their airline and airport conditions.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 26, 2026\n\n🚨 ¿Estás atrapado en el aeropuerto por la tormenta en EE. UU.? Severas condiciones meteorológicas invernales en Estados Unidos continúan alterando los planes de viaje por vacaciones, provocando cancelaciones y retrasos de vuelos en todo el país. Cómo te afecta depende de tu aerolínea y del aeropuerto.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #USTravel #WinterStorm #brecheandot",
+   "foto": "media/cand-6139.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "instagram": "https://www.instagram.com/p/DhayCS7Djdj/"
+   },
+   "seccion": "clima",
+   "puntos": 65,
+   "fecha": 1798302459
+  },
   {
    "id": "cand-6138",
    "tipo": "noticia",
@@ -17,23 +33,6 @@
    "seccion": "clima",
    "puntos": 75,
    "fecha": 1798302525
-  },
-  {
-   "id": "cand-6139",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Tormenta en EE. UU. sigue afectando viajes de vacaciones",
-   "texto": "🚨 Are you stuck at the airport because of the US storm? Severe winter weather across the United States is disrupting holiday travel plans, causing flight cancellations and delays nationwide. How it affects travelers depends on their airline and airport conditions.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 26, 2026\n\n🚨 ¿Estás atrapado en el aeropuerto por la tormenta en EE. UU.? Severas condiciones meteorológicas invernales en Estados Unidos continúan alterando los planes de viaje por vacaciones, provocando cancelaciones y retrasos de vuelos en todo el país. Cómo te afecta depende de tu aerolínea y del aeropuerto.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #USTravel #WinterStorm #brecheandot",
-   "foto": "media/cand-6139.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/935239359665460_122153712405142846",
-    "facebook_news": "https://www.facebook.com/1538690892652132_122114662815569228"
-   },
-   "seccion": "clima",
-   "puntos": 65,
-   "fecha": 1798302459
   },
   {
    "id": "diario-cb4ab6f3a59f",
