@@ -1,6 +1,21 @@
 {
- "actualizado": 1798272768,
+ "actualizado": 1798273996,
  "items": [
+  {
+   "id": "senal-4d71e4581ab4",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "ascendia online codes",
+   "texto": "Se han publicado nuevos códigos de descuento y bonificaciones digitales para la plataforma Ascendia Online correspondientes al mes de diciembre de 2026.",
+   "foto": "media/senal-4d71e4581ab4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://beebom.com/ascendia-online-codes/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798273996
+  },
   {
    "id": "senal-205a1835022d",
    "tipo": "tendencia",
@@ -1891,21 +1906,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798106951
-  },
-  {
-   "id": "senal-d1f16bcf76ca",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "history",
-   "texto": "Se conmemoran los eventos historicos ocurridos en un dia como hoy, 24 de diciembre de 2026, destacados en los archivos cronologicos de la jornada.",
-   "foto": "media/senal-d1f16bcf76ca.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.baltimoresun.com/2026/12/24/today-in-history-december-24-2026/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798105720
   }
  ]
 }
