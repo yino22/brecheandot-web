@@ -1,6 +1,21 @@
 {
- "actualizado": 1798312422,
+ "actualizado": 1798313650,
  "items": [
+  {
+   "id": "diario-2a8329aacef6",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Mejora el clima en EE.UU. pero se esperan más tormentas para el lunes",
+   "texto": "Las condiciones meteorológicas mejoran en partes de Estados Unidos, pero advierten sobre cómo te afecta con el pronóstico de nuevas tormentas severas para el lunes.",
+   "foto": "media/diario-2a8329aacef6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/noticias/eeuu/mejora-el-clima-en-eeuu-pero-se-preven-mas-tormentas-para-el-lunes-b3108701.html",
+   "seccion": "clima",
+   "puntos": 65,
+   "fecha": 1798313650
+  },
   {
    "id": "diario-7aa534c7935c",
    "tipo": "noticia",
@@ -1863,21 +1878,6 @@
    "seccion": "deportes",
    "puntos": 15,
    "fecha": 1798142824
-  },
-  {
-   "id": "diario-90d87007a408",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nick Cannon habla sobre su diagnóstico de narcisismo",
-   "texto": "Nick Cannon aborda los malentendidos sobre su diagnóstico de trastorno de personalidad narcisista recibido en 2024, explicando qué significa esto para su imagen pública.",
-   "foto": "media/diario-90d87007a408.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439076/nick-cannon-details-his-place-on-narcissistic-personality-disorder-spectrum?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1798141566
   }
  ]
 }
