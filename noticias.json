@@ -1,6 +1,21 @@
 {
- "actualizado": 1798292448,
+ "actualizado": 1798293678,
  "items": [
+  {
+   "id": "diario-42c9dca0c00e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas",
+   "texto": "Al menos 17 fallecidos se reportaron en Esmeraldas, Ecuador, tras las lluvias intensas vinculadas al fenómeno de El Niño que causaron inundaciones severas y daños materiales.",
+   "foto": "media/diario-42c9dca0c00e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Acento",
+   "url_fuente": "https://acento.com.do/bbc-news-mundo/al-menos-17-muertos-en-esmeraldas-ecuador-tras-lluvias-intensas-vinculadas-a-el-nino-9813894.html",
+   "seccion": "clima",
+   "puntos": 75,
+   "fecha": 1798293678
+  },
   {
    "id": "diario-9388f0d289ee",
    "tipo": "noticia",
@@ -1876,21 +1891,6 @@
    "seccion": "entretenimiento",
    "puntos": 35,
    "fecha": 1798123421
-  },
-  {
-   "id": "diario-8f180527c244",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Oficinas de Migración en República Dominicana ajustan horario por Navidad",
-   "texto": "Las oficinas administrativas de la Dirección General de Migración en República Dominicana atenderán hasta el mediodía del 24 de diciembre y cerrarán el 25. Los servicios en aeropuertos y fronteras operarán con normalidad, indicando cómo afecta esto a los usuarios.",
-   "foto": "media/diario-8f180527c244.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/cierre-de-oficinas-de-migracion-en-navidad-y-nochebuena/3757936",
-   "seccion": "dominicana",
-   "puntos": 20,
-   "fecha": 1798122189
   }
  ]
 }
