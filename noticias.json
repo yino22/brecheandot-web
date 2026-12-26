@@ -1,6 +1,21 @@
 {
- "actualizado": 1798316105,
+ "actualizado": 1798317333,
  "items": [
+  {
+   "id": "diario-75f3eacef12a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Mujer mata de una estocada a supuesto atracador en Baní",
+   "texto": "Una mujer mató a un presunto atracador con una estocada en Baní, República Dominicana, luego de que el sospechoso intentara robarle la cartera en la calle.",
+   "foto": "media/diario-75f3eacef12a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/20261226/mujer-mata-estocada-supuesto-atracador-bani-intento-despojarla-cartera_935081.html",
+   "seccion": "dominicana",
+   "puntos": 75,
+   "fecha": 1798317333
+  },
   {
    "id": "diario-b3f8f3fe8e55",
    "tipo": "noticia",
@@ -1859,21 +1874,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798146844
-  },
-  {
-   "id": "diario-006d86d972f7",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Vaca Muerta: récord de petróleo y más de US$100.000M",
-   "texto": "Las exportaciones de petróleo de Vaca Muerta podrían crecer casi un 40% el próximo año, impulsadas por nuevos gasoductos, proyectos de GNL e inversiones. Qué significa esto para la economía argentina y regional.",
-   "foto": "media/diario-006d86d972f7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
-   "seccion": "economia",
-   "puntos": 45,
-   "fecha": 1798145833
   }
  ]
 }
