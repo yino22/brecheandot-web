@@ -1,6 +1,23 @@
 {
- "actualizado": 1798302452,
+ "actualizado": 1798302459,
  "items": [
+  {
+   "id": "cand-6139",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Tormenta en EE. UU. sigue afectando viajes de vacaciones",
+   "texto": "🚨 Are you stuck at the airport because of the US storm? Severe winter weather across the United States is disrupting holiday travel plans, causing flight cancellations and delays nationwide. How it affects travelers depends on their airline and airport conditions.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estados Unidos — Dec 26, 2026\n\n🚨 ¿Estás atrapado en el aeropuerto por la tormenta en EE. UU.? Severas condiciones meteorológicas invernales en Estados Unidos continúan alterando los planes de viaje por vacaciones, provocando cancelaciones y retrasos de vuelos en todo el país. Cómo te afecta depende de tu aerolínea y del aeropuerto.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #USTravel #WinterStorm #brecheandot",
+   "foto": "media/cand-6139.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122153712405142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122114662815569228"
+   },
+   "seccion": "clima",
+   "puntos": 65,
+   "fecha": 1798302459
+  },
   {
    "id": "diario-cb4ab6f3a59f",
    "tipo": "noticia",
@@ -1871,26 +1888,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1798132842
-  },
-  {
-   "id": "cand-6110",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Inundaciones repentinas anegan el Barrio Francés de Nueva Orleans",
-   "texto": "🚨 Streets turned into rivers overnight in Louisiana's most iconic historic district. Severe rainstorms caused flash flooding that inundated the historic French Quarter in New Orleans, Louisiana, leaving roads submerged under high floodwaters. Local authorities reported significant urban disruption as drainage systems struggled to handle the volume of water. Here is how it affects local infrastructure and residents following sudden severe weather events in coastal cities.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Nueva Orleans, Estados Unidos — Dec 23, 2026\n\n🚨 Las calles se convirtieron en ríos durante la noche en el distrito histórico de Luisiana. Fuertes tormentas causaron inundaciones repentinas que anegaron el histórico Barrio Francés en Nueva Orleans, Luisiana, dejando las calles cubiertas de agua. Las autoridades locales reportaron interrupciones urbanas mientras el sistema de drenaje colapsaba por el volumen de lluvia. Conoce cómo afecta esto a los residentes y a la infraestructura urbana tras eventos meteorológicos extremos.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #NewOrleans #Louisiana #Floods #brecheandot",
-   "foto": "media/cand-6110.jpg",
-   "video": "",
-   "youtube": "92IEowiiWA8",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1871603554074480/",
-    "facebook_news": "https://www.facebook.com/reel/3087741021573977/",
-    "instagram": "https://www.instagram.com/reel/DhVteKphQmJ/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7722918666320366879",
-    "youtube": "https://www.youtube.com/shorts/92IEowiiWA8"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798132420
   }
  ]
 }
