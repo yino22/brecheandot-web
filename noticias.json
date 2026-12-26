@@ -1,6 +1,26 @@
 {
- "actualizado": 1798293678,
+ "actualizado": 1798294344,
  "items": [
+  {
+   "id": "cand-5939",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "¿Por qué el Doctor Doom se puso la máscara aún caliente? 🔥",
+   "texto": "¿Por qué el Doctor Doom se puso la máscara aún caliente? 🔥\n\nVictor von Doom debutó en 1962 en Los Cuatro Fantásticos número 5, de Stan Lee y Jack Kirby, ya con máscara. Su origen llegó en el anual 2 de 1964: hijo de Cynthia, hechicera que pactó con Mefisto, construyó en la universidad una máquina para rescatar su alma. Reed Richards vio el error en sus cálculos y le advirtió; Victor lo echó, encendió la máquina y la explosión le marcó el rostro. Culpó a Reed de sabotaje. Pero Jack Kirby decía que solo quedó una cicatriz pequeña, casi invisible: el problema era su vanidad. Expulsado, halló monjes en el Tíbet y forjó su armadura. En 1985, John Byrne unió ambas versiones en el número 278: Victor ordenó ponerse la máscara antes de que el hierro enfriara, y ese metal caliente causó el daño grave. Imagen de portada generada por nosotros, sin arte de Marvel.\n\n¿Qué creó realmente al Doctor Doom: la explosión o su orgullo?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#DoctorDoom #Marvel #Comics #Curiosidades #AprendiendoConBrecheandot #Brecheandot #Dato3 #HistoriaDelComic #Villanos #DidYouKnow",
+   "foto": "media/cand-5939.jpg",
+   "video": "",
+   "youtube": "PJhwtXdM2oc",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1195466633475364/",
+    "facebook_news": "https://www.facebook.com/reel/979666345084058/",
+    "instagram": "https://www.instagram.com/reel/DhaiMU9Ad73/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723613743938047246",
+    "youtube": "https://www.youtube.com/shorts/PJhwtXdM2oc"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798294344
+  },
   {
    "id": "diario-42c9dca0c00e",
    "tipo": "noticia",
@@ -1876,21 +1896,6 @@
    "seccion": "dominicana",
    "puntos": 42,
    "fecha": 1798124914
-  },
-  {
-   "id": "diario-27af886d49f4",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Anna Faris comparte foto rara con Jack, hijo de Chris Pratt",
-   "texto": "Anna Faris publicó una foto poco común en redes sociales durante un viaje de fin de semana a un spa con su hijo de 14 años Jack, fruto de su relación con Chris Pratt.",
-   "foto": "media/diario-27af886d49f4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439070/anna-faris-shares-vacation-photos-with-her-chris-pratts-son-jack?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 35,
-   "fecha": 1798123421
   }
  ]
 }
