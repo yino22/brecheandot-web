@@ -1,6 +1,21 @@
 {
- "actualizado": 1798315748,
+ "actualizado": 1798316105,
  "items": [
+  {
+   "id": "diario-b3f8f3fe8e55",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "El himno de Brooke Sterling en la NFL divide opiniones",
+   "texto": "La cantante Brooke Sterling se hizo viral en Netflix por su interpretación del himno nacional antes del partido de los Green Bay Packers, explicando por qué internet está dividido sobre su actuación.",
+   "foto": "media/diario-b3f8f3fe8e55.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439104/brooke-sterlings-nation-anthem-performance-has-the-internet-divided?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "deportes",
+   "puntos": 45,
+   "fecha": 1798316105
+  },
   {
    "id": "cand-6131",
    "tipo": "noticia",
@@ -1859,21 +1874,6 @@
    "seccion": "economia",
    "puntos": 45,
    "fecha": 1798145833
-  },
-  {
-   "id": "diario-5ff92e2d83da",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Trump evalúa intervención militar en Cuba",
-   "texto": "El presidente de Estados Unidos, Donald Trump, afirmó a NBC News que decidirá en las próximas semanas sobre una intervención militar en Cuba ante el aumento de tensiones. Esto es lo que significa para las relaciones entre Estados Unidos y Cuba, mientras Washington analiza la situación.",
-   "foto": "media/diario-5ff92e2d83da.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/24/trump-evalua-intervencion-militar-en-cuba/3758181",
-   "seccion": "dominicana",
-   "puntos": 85,
-   "fecha": 1798144601
   }
  ]
 }
