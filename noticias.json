@@ -1,6 +1,21 @@
 {
- "actualizado": 1798277684,
+ "actualizado": 1798278915,
  "items": [
+  {
+   "id": "senal-fd3a2682e44b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "tiempo de mañana",
+   "texto": "Una vaguada afectará las condiciones meteorológicas del país con lluvias y ráfagas de viento en diferentes provincias.",
+   "foto": "media/senal-fd3a2682e44b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (Rep. Dom.)",
+   "url_fuente": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798278915
+  },
   {
    "id": "senal-2b8a25d8936d",
    "tipo": "tendencia",
@@ -1886,21 +1901,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798110647
-  },
-  {
-   "id": "senal-117602937064",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "pittsburgh weather",
-   "texto": "Una amenaza de tormentas severas avanza hora por hora sobre la región de Cincinnati, afectando las condiciones meteorológicas locales.",
-   "foto": "media/senal-117602937064.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.wlwt.com/article/cincinnati-severe-weather-threat-storms-tornado-wednesday/74781713",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798109418
   }
  ]
 }
