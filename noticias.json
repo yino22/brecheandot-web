@@ -1,6 +1,21 @@
 {
- "actualizado": 1798308732,
+ "actualizado": 1798309963,
  "items": [
+  {
+   "id": "diario-2c0b3af91615",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "EE.UU. despliega más de una docena de aviones cisterna en Florida ante tensiones con Cuba",
+   "texto": "Más de una docena de aviones cisterna de EE.UU. aterrizaron en Florida mientras el Pentágono no ha dado explicaciones públicas sobre estos vuelos, según Bloomberg Línea y el Miami Herald, generando dudas sobre qué significa esto para la relación bilateral.",
+   "foto": "media/diario-2c0b3af91615.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mundo/estados-unidos/cuba-bajo-presion-de-eeuu-mas-de-una-docena-de-aviones-cisterna-aterrizan-en-florida/",
+   "seccion": "economia",
+   "puntos": 65,
+   "fecha": 1798309963
+  },
   {
    "id": "diario-9042f1a19c3a",
    "tipo": "noticia",
@@ -1868,21 +1883,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798139732
-  },
-  {
-   "id": "diario-c0524a429b08",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nueva York flexibiliza la venta de gas pimienta para defensa personal",
-   "texto": "Las autoridades de Nueva York han flexibilizado las normas de venta de gas pimienta para facilitar el acceso a la defensa personal. Descubre cómo funciona la ley de gas pimienta en NY y qué significa esto para tu seguridad.",
-   "foto": "media/diario-c0524a429b08.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/shorts/nueva-york-flexibiliza-la-venta-de-gas-pimienta-tmvo13257785",
-   "seccion": "nueva-york",
-   "puntos": 68,
-   "fecha": 1798139092
   }
  ]
 }
