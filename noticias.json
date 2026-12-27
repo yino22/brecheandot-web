@@ -1,6 +1,21 @@
 {
- "actualizado": 1798392403,
+ "actualizado": 1798393634,
  "items": [
+  {
+   "id": "diario-396b5d631524",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere prospecto de los Marlins Pedro Montero en accidente de tránsito",
+   "texto": "El lanzador y prospecto de los Marlins de Miami, Pedro Montero, falleció en un accidente vehicular en San Juan, República Dominicana, según informó Noticias SIN. Qué significa esto para el deporte local y la organización deportiva representa un duro golpe.",
+   "foto": "media/diario-396b5d631524.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/beisbol/2026/12/27/muere-prospecto-dominicano-de-los-marlins-en-accidente-en-san-juan-2196206/",
+   "seccion": "deportes",
+   "puntos": 45,
+   "fecha": 1798393634
+  },
   {
    "id": "diario-e35700a19163",
    "tipo": "noticia",
@@ -1857,26 +1872,6 @@
    "seccion": "nueva-york",
    "puntos": 30,
    "fecha": 1798222447
-  },
-  {
-   "id": "cand-6127",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "El caudal invernal del rio Wildcat en New Hampshire",
-   "texto": "🚨 Nature captured in its purest winter form at Jackson Falls. Matt Herrington captured footage of the Wildcat River flowing through Jackson Falls in Jackson, New Hampshire, on December 24. The video shared via The Nature Nomad highlights the scenic landscape and current conditions of the river in New Hampshire. This visual provides an update on the natural state of the area during the winter season.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Jackson, New Hampshire, Estados Unidos — Dec 25, 2026\n\n🚨 La naturaleza capturada en su forma invernal mas pura en Jackson Falls. Matt Herrington registro imagenes del rio Wildcat fluyendo a traves de Jackson Falls en Jackson, New Hampshire, el pasado 24 de diciembre. El video compartido a traves de The Nature Nomad destaca el paisaje panoramico y las condiciones actuales del rio en New Hampshire. Este registro visual ofrece una perspectiva del estado natural de la zona durante la temporada invernal.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#WildcatRiver #JacksonFalls #NewHampshire #brecheandot",
-   "foto": "media/cand-6127.jpg",
-   "video": "",
-   "youtube": "yQKIvj-Inr0",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1880002749689275/",
-    "facebook_news": "https://www.facebook.com/reel/2742479696213962/",
-    "instagram": "https://www.instagram.com/reel/DhYYduNhuLK/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723303675610926349",
-    "youtube": "https://www.youtube.com/shorts/yQKIvj-Inr0"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798222068
   }
  ]
 }
