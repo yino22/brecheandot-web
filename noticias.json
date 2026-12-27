@@ -1,6 +1,21 @@
 {
- "actualizado": 1798403415,
+ "actualizado": 1798404651,
  "items": [
+  {
+   "id": "diario-6904170d8d45",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere Denosh Bennett, bailarina de Mariah Carey, a los 50 años",
+   "texto": "Denosh Bennett, conocida por su trabajo como bailarina de Mariah Carey, falleció a los 50 años. Seguidores y colegas buscan detalles sobre la trayectoria y la muerte de Denosh Bennett.",
+   "foto": "media/diario-6904170d8d45.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/entretenimiento/musica/20261227/denosh-bennett-bailarina-mariah-carey-muere-50-anos_935185.html",
+   "seccion": "dominicana",
+   "puntos": 55,
+   "fecha": 1798404651
+  },
   {
    "id": "diario-f0b2e1572a93",
    "tipo": "noticia",
@@ -1847,21 +1862,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1798231067
-  },
-  {
-   "id": "diario-3ff667ed431c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Tormenta navideña causa retrasos de vuelos y apagones en EE.UU.",
-   "texto": "Una potente tormenta invernal en Estados Unidos causó más de 2.000 vuelos retrasados y cortes de luz en miles de hogares durante Navidad. Cómo te afecta si viajas y el impacto en la infraestructura.",
-   "foto": "media/diario-3ff667ed431c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/mundo/2026/12/25/tormenta-de-navidad-en-ee-uu-provoca-vuelos-cancelados-y-cortes-de-luz-2195777/",
-   "seccion": "clima",
-   "puntos": 75,
-   "fecha": 1798229841
   }
  ]
 }
