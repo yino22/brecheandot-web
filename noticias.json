@@ -1,6 +1,21 @@
 {
- "actualizado": 1798390197,
+ "actualizado": 1798391174,
  "items": [
+  {
+   "id": "diario-d64388c9817d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Llegan productos oficiales de Bravo a Target",
+   "texto": "La nueva colección de mercancía de Bravo en Target incluye más de 65 artículos, mostrando cómo los fans de la telerrealidad pueden comprar productos oficiales.",
+   "foto": "media/diario-d64388c9817d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439027/the-world-of-bravo-has-landed-at-target-beauty-fashion-home-collection?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 25,
+   "fecha": 1798391174
+  },
   {
    "id": "diario-abc2736db906",
    "tipo": "noticia",
@@ -1862,21 +1877,6 @@
    "seccion": "deportes",
    "puntos": 75,
    "fecha": 1798221061
-  },
-  {
-   "id": "diario-95ffac3c3730",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Accidente de Tránsito en Santiago Deja Dos Muertos",
-   "texto": "Dos personas murieron en un accidente de tránsito en Campeche, Santiago de la Cruz, según informó Noticias SIN. Las condiciones de seguridad vial están bajo escrutinio tras este choque fatal.",
-   "foto": "media/diario-95ffac3c3730.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/pais/nacional/2026/12/25/accidente-de-transito-deja-dos-muertos-en-santiago-de-la-cruz-2195684/",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798219830
   }
  ]
 }
