@@ -1,6 +1,21 @@
 {
- "actualizado": 1798371312,
+ "actualizado": 1798372539,
  "items": [
+  {
+   "id": "senal-a1ed8cf2287d",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "marco rubio",
+   "texto": "El senador Marco Rubio genera altas expectativas entre el exilio cubano de Miami ante los crecientes rumores sobre una posible candidatura presidencial para 2028.",
+   "foto": "media/senal-a1ed8cf2287d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798372539
+  },
   {
    "id": "senal-05b90053ddc1",
    "tipo": "tendencia",
@@ -1872,21 +1887,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798202345
-  },
-  {
-   "id": "senal-b958506d2194",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "delta flight status",
-   "texto": "Un avión de Delta se salió de la calle de rodaje en el aeropuerto de MSP debido a las condiciones de nieve, sin que se reportaran personas lesionadas.",
-   "foto": "media/senal-b958506d2194.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-taxiway-at-msp-amid-snowy-conditions-no-injuries-reported/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798201117
   }
  ]
 }
