@@ -1,6 +1,21 @@
 {
- "actualizado": 1798391174,
+ "actualizado": 1798392403,
  "items": [
+  {
+   "id": "diario-e35700a19163",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Policia retiene mas de 400 motocicletas en Barahona",
+   "texto": "La policia dominicana y la Digesett retuvieron mas de 400 motocicletas en Barahona durante operativos de control de transito por circular de forma irregular.",
+   "foto": "media/diario-e35700a19163.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/pais/nacional/2026/12/27/direccion-sur-pn-retiene-400-motocicletas-en-barahona-2196198/",
+   "seccion": "dominicana",
+   "puntos": 25,
+   "fecha": 1798392403
+  },
   {
    "id": "diario-d64388c9817d",
    "tipo": "noticia",
@@ -1862,21 +1877,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798222068
-  },
-  {
-   "id": "diario-e0522f800711",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Jake Paul al hospital tras brutal nocaut en Dubái",
-   "texto": "Jake Paul fue hospitalizado tras un nocaut fulminante en un evento de boxeo en Dubái. Qué significa esto para su carrera en el deporte genera incertidumbre.",
-   "foto": "media/diario-e0522f800711.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/deportes/boxeo/jake-paul-boxeo-nocaut-dubai-hospitalizacion-proxima-pelea-b3108459.html",
-   "seccion": "deportes",
-   "puntos": 75,
-   "fecha": 1798221061
   }
  ]
 }
