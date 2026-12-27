@@ -1,6 +1,21 @@
 {
- "actualizado": 1798360142,
+ "actualizado": 1798361371,
  "items": [
+  {
+   "id": "senal-babbd2ade694",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "the rookie",
+   "texto": "El próximo spin-off de la serie 'The Rookie' ha sido anunciado oficialmente para corregir un problema importante que ha afectado a la franquicia televisiva.",
+   "foto": "media/senal-babbd2ade694.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/the-rookie-north-fixing-problem-feds-spin-off/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798361371
+  },
   {
    "id": "senal-c574054c0d4f",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798192508
-  },
-  {
-   "id": "senal-fca952d14fb6",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "sydney kings",
-   "texto": "Los Sydney Kings se enfrentan a los Illawarra Hawks en un anticipado duelo correspondiente a la decimocuarta ronda del campeonato de baloncesto.",
-   "foto": "media/senal-fca952d14fb6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.sydneykings.com/news/round-14-preview---kings-vs-hawks",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798191279
   }
  ]
 }
