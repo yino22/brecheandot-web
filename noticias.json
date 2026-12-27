@@ -1,6 +1,21 @@
 {
- "actualizado": 1798368853,
+ "actualizado": 1798370085,
  "items": [
+  {
+   "id": "senal-0c5c40273f3a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "truck",
+   "texto": "Un tractocamión robado protagonizó una persecución a alta velocidad que atravesó varios condados en el estado de Tennessee, movilizando a las autoridades locales.",
+   "foto": "media/senal-0c5c40273f3a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798370085
+  },
   {
    "id": "senal-9a0bd6f351df",
    "tipo": "tendencia",
@@ -1877,21 +1892,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1798200750
-  },
-  {
-   "id": "senal-b8e6ae7930e6",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "kate middleton",
-   "texto": "La Princesa de Gales, Kate Middleton, ha acaparado la atención pública tras la recopilación detallada de todos los atuendos festivos que ha lucido durante las celebraciones navideñas a lo largo de los años.",
-   "foto": "media/senal-b8e6ae7930e6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.vanityfair.com/photos/kate-middleton-best-dressed-christmas",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798199889
   }
  ]
 }
