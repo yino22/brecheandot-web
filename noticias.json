@@ -1,6 +1,21 @@
 {
- "actualizado": 1798398631,
+ "actualizado": 1798399882,
  "items": [
+  {
+   "id": "diario-b8392014a916",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "La inusual foto de Anna Duggar en redes genera debate",
+   "texto": "Anna Duggar fue vista con ropa casual celebrando Navidad con su familia mientras Josh Duggar sigue en prisión, qué significa esto para los seguidores del reality.",
+   "foto": "media/diario-b8392014a916.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439111/anna-duggar-makes-rare-social-media-appearance-after-debuting-new-look?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798399882
+  },
   {
    "id": "diario-93a908ac2379",
    "tipo": "noticia",
@@ -1852,21 +1867,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798227374
-  },
-  {
-   "id": "diario-db66db0d8b13",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Matan a hombre tras discusion cuando llevaba cena de Nochebuena",
-   "texto": "Aneury Cabrera murio tras recibir impactos de bala luego de una discusion personal con otro hombre en el sector Canastica de San Cristobal, Republica Dominicana.",
-   "foto": "media/diario-db66db0d8b13.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/salio-a-llevar-una-cena-en-nochebuena-y-murio-tras-una-discusion/3758611",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798226139
   }
  ]
 }
