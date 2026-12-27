@@ -1,6 +1,21 @@
 {
- "actualizado": 1798355227,
+ "actualizado": 1798356454,
  "items": [
+  {
+   "id": "senal-859b4b1a45f0",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "mason thames",
+   "texto": "Los rumores sobre una supuesta ruptura entre los actores Mckenna Grace y Mason Thames han generado gran especulación y comentarios entre sus seguidores en las redes sociales.",
+   "foto": "media/senal-859b4b1a45f0.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.geo.tv/latest/696503-mckenna-grace-mason-thames-breakup-rumours-sets-tongues-wagging",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798356454
+  },
   {
    "id": "senal-b743dd564634",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798187590
-  },
-  {
-   "id": "senal-5dacbfec4b56",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "shakira",
-   "texto": "La venta de entradas para los conciertos de Shakira en un país sudamericano fue suspendida debido a la ruptura entre las productoras y la incertidumbre sobre los permisos del estadio.",
-   "foto": "media/senal-5dacbfec4b56.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.ntn24.com/noticias-entretenimiento/suspenden-venta-de-entradas-para-conciertos-de-shakira-en-pais-sudamericano-tras-ruptura-de-productoras-y-dudas-por-el-permiso-del-estadio-674548",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798186357
   }
  ]
 }
