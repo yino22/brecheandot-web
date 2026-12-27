@@ -1,6 +1,23 @@
 {
- "actualizado": 1798347842,
+ "actualizado": 1798348593,
  "items": [
+  {
+   "id": "cand-6147",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Fuerte presencia policial en Twin Cities Premium Outlets",
+   "texto": "🚨 A reported shooting has triggered a massive police response in Minnesota. Police have deployed a heavy presence at the Twin Cities Premium Outlets in Eagan, Minnesota, following reports of an active shooting incident. Authorities are currently securing the area and investigating the scene. What this means for shoppers and residents in the area is heavy traffic delays and ongoing temporary closures while the investigation continues.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Eagan, United States — Dec 27, 2026\n\n🚨 Un reporte de tiroteo generó una masiva respuesta policial en Minnesota. La policía mantiene una fuerte presencia en los Twin Cities Premium Outlets en Eagan, Minnesota, tras reportarse un tiroteo. Las autoridades se encuentran asegurando el área e investigando los hechos en el centro comercial. Qué significa esto para quienes transitan por la zona son demoras viales y cierres temporales mientras avanza la investigación policial.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #TwinCities #Eagan #unitedstates #brecheandot",
+   "foto": "media/cand-6147.jpg",
+   "video": "media/cand-6147.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1055641604261634/",
+    "facebook_news": "https://www.facebook.com/reel/2634088560428157/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798348593
+  },
   {
    "id": "senal-0e75dbd8554a",
    "tipo": "tendencia",
@@ -1870,21 +1887,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1798178970
-  },
-  {
-   "id": "senal-6d969b3a1cdf",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "gabriel iglesias",
-   "texto": "El comediante Gabriel Iglesias presenta su décimo especial de comedia, en el cual decide mantenerse al margen de la política y bromea acerca de aparecer en los archivos de Jeffrey Epstein.",
-   "foto": "media/senal-6d969b3a1cdf.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798177735
   }
  ]
 }
