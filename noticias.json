@@ -1,6 +1,21 @@
 {
- "actualizado": 1798399882,
+ "actualizado": 1798401143,
  "items": [
+  {
+   "id": "diario-204c684df2ef",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Gafas inteligentes causan alarma por grabaciones sin consentimiento",
+   "texto": "Una reciente encuesta revela la inquietud por las gafas inteligentes y las posibles grabaciones sin consentimiento. Entérate de cómo afecta la privacidad personal y qué significa esto para el futuro de la tecnología.",
+   "foto": "media/diario-204c684df2ef.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/tecnologia/2026/12/27/gafas-inteligentes-generan-temor-por-grabaciones-sin-consentimiento-2196266/",
+   "seccion": "dominicana",
+   "puntos": 40,
+   "fecha": 1798401143
+  },
   {
    "id": "diario-b8392014a916",
    "tipo": "noticia",
@@ -1852,21 +1867,6 @@
    "seccion": "entretenimiento",
    "puntos": 55,
    "fecha": 1798228607
-  },
-  {
-   "id": "diario-39c7aa18ec43",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Por qué el desempleo en Argentina no bajaría en 2027",
-   "texto": "El economista Bulat analiza la recompra de deuda en Argentina y por qué el desempleo no bajaría en 2027, explicando cómo funciona el plan económico de Caputo.",
-   "foto": "media/diario-39c7aa18ec43.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/un-bazooka-menor-al-que-anuncia-milei-y-por-que-el-desempleo-no-bajaria-en-2027-segun-bulat/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798227374
   }
  ]
 }
