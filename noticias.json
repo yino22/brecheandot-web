@@ -1,6 +1,21 @@
 {
- "actualizado": 1798383767,
+ "actualizado": 1798384995,
  "items": [
+  {
+   "id": "diario-2e5e9ff458e2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Apresan a dos hombres por homicidio tras discusión en Santo Domingo Este",
+   "texto": "Dos hombres fueron apresados por homicidio tras una discusión en Santo Domingo Este, según informó el Listín Diario, en un caso de violencia local.",
+   "foto": "media/diario-2e5e9ff458e2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/20261227/apresan-dos-hombres-homicidio-discusion-santo-domingo_935151.html",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798384995
+  },
   {
    "id": "diario-43ba8831b8cb",
    "tipo": "noticia",
@@ -1868,21 +1883,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798215045
-  },
-  {
-   "id": "diario-6543be272124",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Pemex busca socio privado para construir biorrefinería en México",
-   "texto": "La petrolera Pemex busca asociarse con la iniciativa privada para construir una biorrefinería en México, condicionado a adaptarse a sus esquemas de financiamiento. Descubre qué significa esto para la inversión energética.",
-   "foto": "media/diario-6543be272124.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-busca-asociacion-con-empresa-privada-para-construir-biorrefineria-en-mexico/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798214897
   }
  ]
 }
