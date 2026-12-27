@@ -1,6 +1,21 @@
 {
- "actualizado": 1798358912,
+ "actualizado": 1798360142,
  "items": [
+  {
+   "id": "senal-c574054c0d4f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "zac efron",
+   "texto": "Se han revelado las primeras imágenes de la nueva película de acción protagonizada por Will Ferrell y Zac Efron para Prime Video, la cual tiene previsto su estreno en 2027.",
+   "foto": "media/senal-c574054c0d4f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://movieweb.com/judgment-day-first-look/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798360142
+  },
   {
    "id": "senal-e3f8d98614ba",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798191279
-  },
-  {
-   "id": "senal-aded37ec55b1",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "star wars",
-   "texto": "Se han anunciado nuevas opciones de transmisión para disfrutar de la primera temporada de la serie Star Wars: Ahsoka en plataformas digitales.",
-   "foto": "media/senal-aded37ec55b1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.starwars.com/news/ahsoka-special-look",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798190049
   }
  ]
 }
