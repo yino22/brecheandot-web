@@ -1,6 +1,21 @@
 {
- "actualizado": 1798356454,
+ "actualizado": 1798357683,
  "items": [
+  {
+   "id": "senal-a9cc1489d334",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "israeli military",
+   "texto": "El máximo comandante militar de Hezbolá murió como resultado de un ataque aéreo llevado a cabo por las fuerzas militares israelíes.",
+   "foto": "media/senal-a9cc1489d334.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/news/articles/cw5yy4l24873o",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798357683
+  },
   {
    "id": "senal-859b4b1a45f0",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798188817
-  },
-  {
-   "id": "senal-83177acc4c34",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "celine dion",
-   "texto": "El distrito de Fort Point acoge al nuevo bistró vecinal Celine, un establecimiento que ofrece una propuesta gastronómica con un distintivo toque canadiense.",
-   "foto": "media/senal-83177acc4c34.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bostonglobe.com/2026/12/24/lifestyle/celine-fort-point-neighborhood-bistro-canadian-flair/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798187590
   }
  ]
 }
