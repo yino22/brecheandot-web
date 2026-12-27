@@ -1,6 +1,21 @@
 {
- "actualizado": 1798363937,
+ "actualizado": 1798365166,
  "items": [
+  {
+   "id": "senal-0e815269c487",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "khloe kardashian new kittens",
+   "texto": "Khloe Kardashian presento a dos nuevos gatitos como miembros de su familia a traves de un tierno anuncio en sus redes sociales.",
+   "foto": "media/senal-0e815269c487.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.eonline.com/news/1439107/khloe-kardashian-introduces-2-new-family-members-cats-coco-bean-cutie-pie",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798365166
+  },
   {
    "id": "senal-64af175bb55b",
    "tipo": "tendencia",
@@ -1873,21 +1888,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798196194
-  },
-  {
-   "id": "senal-09c93120caa9",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "red",
-   "texto": "Los candidatos a un posible intercambio en el equipo de hockey Detroit Red Wings están incrementando su valor de mercado de cara a los próximos movimientos de la temporada.",
-   "foto": "media/senal-09c93120caa9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://octopusthrower.com/red-wings-trade-candidates-increasing-their-value-01machjdzj8b",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798194966
   }
  ]
 }
