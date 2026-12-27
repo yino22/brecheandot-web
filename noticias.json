@@ -1,6 +1,21 @@
 {
- "actualizado": 1798352766,
+ "actualizado": 1798353995,
  "items": [
+  {
+   "id": "senal-96b5718d5650",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "seahawks no 6 seed chances",
+   "texto": "Los Seattle Seahawks lograron una victoria significativa frente a los Rams que fortalece sus aspiraciones de clasificar a los playoffs como el sexto sembrado de la conferencia.",
+   "foto": "media/senal-96b5718d5650.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.seattletimes.com/sports/seahawks/takeaways-on-seahawks-playoff-picture-defense-vs-rbs-and-brian-fleury/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798353995
+  },
   {
    "id": "senal-c484ea0a33f2",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798185130
-  },
-  {
-   "id": "senal-72c93ce61d9e",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nintendo",
-   "texto": "Nintendo ha anunciado la adquisición de una nueva subsidiaria con el objetivo de fortalecer y expandir sus capacidades en el desarrollo de videojuegos.",
-   "foto": "media/senal-72c93ce61d9e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798183899
   }
  ]
 }
