@@ -1,6 +1,21 @@
 {
- "actualizado": 1798376229,
+ "actualizado": 1798377458,
  "items": [
+  {
+   "id": "diario-3fe1bb4f0261",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Millones enfrentan otra gran tormenta invernal en EE.UU.",
+   "texto": "Una nueva tormenta invernal trae fuertes nevadas, lluvias y riesgo de inundaciones en la costa este de EE.UU. hasta el martes, afectando a millones de residentes. Cómo esto afecta los viajes y la infraestructura local es clave.",
+   "foto": "media/diario-3fe1bb4f0261.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/estados-unidos/2026/12/27/nueva-tormenta-invernal-en-ee-uu-amenaza-la-costa-este-hasta-el-martes-2196108/",
+   "seccion": "clima",
+   "puntos": 75,
+   "fecha": 1798377458
+  },
   {
    "id": "senal-d2aefe0682f2",
    "tipo": "tendencia",
@@ -1872,21 +1887,6 @@
    "seccion": "deportes",
    "puntos": 75,
    "fecha": 1798207315
-  },
-  {
-   "id": "diario-61fd812b0c09",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Por qué el dólar no tocaría el techo en 2027",
-   "texto": "El economista jefe de Facimex, Adrián Yarde Buller, explicó por qué el dólar no tocaría el techo de la banda en 2027, analizando tasas, reservas y cómo armar una cartera según el riesgo electoral.",
-   "foto": "media/diario-61fd812b0c09.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/por-que-el-dolar-no-tocaria-el-techo-de-la-banda-en-2027-y-los-bonos-que-recomienda-facimex/",
-   "seccion": "economia",
-   "puntos": 15,
-   "fecha": 1798206084
   }
  ]
 }
