@@ -1,6 +1,21 @@
 {
- "actualizado": 1798357683,
+ "actualizado": 1798358912,
  "items": [
+  {
+   "id": "senal-e3f8d98614ba",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "ai mathematics",
+   "texto": "Sistemas de inteligencia artificial podrian haber resuelto uno de los mayores misterios de las matematicas, aunque la demostracion generada resulta incomprensible para los expertos humanos.",
+   "foto": "media/senal-e3f8d98614ba.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798358912
+  },
   {
    "id": "senal-a9cc1489d334",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798190049
-  },
-  {
-   "id": "senal-73bcbe52af18",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "terremoto",
-   "texto": "Un terremoto de magnitud 3.9 sacudió la zona cercana a Anchor Point, en la península de Kenai, Alaska.",
-   "foto": "media/senal-73bcbe52af18.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.volcanodiscovery.com/es/sismos/noticias/456959/terremoto-de-magnitud-3-9-cerca-de-anchor-point-peninsula-de-kenai-alaska.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798188817
   }
  ]
 }
