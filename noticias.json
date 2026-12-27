@@ -1,6 +1,21 @@
 {
- "actualizado": 1798350308,
+ "actualizado": 1798351537,
  "items": [
+  {
+   "id": "senal-0786fe7cd3ff",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "kendall jenner",
+   "texto": "Kendall Jenner deslumbró en la fiesta de Nochebuena de su familia al lucir una llamativa chaqueta azul de la firma Schiaparelli.",
+   "foto": "media/senal-0786fe7cd3ff.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.elle.com/culture/celebrities/a74687303/kendall-jenner-schiaparelli-jacket-kardashian-jenner-christmas-eve-party-2026-photos/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798351537
+  },
   {
    "id": "senal-bad494d9e21d",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798182666
-  },
-  {
-   "id": "senal-2846e77b60b7",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "bowl game",
-   "texto": "Un nuevo informe señala que la mayoría de los partidos de postemporada del fútbol americano universitario (bowl games) podrían ser cancelados debido a la implementación de un nuevo formato de playoffs de 24 equipos.",
-   "foto": "media/senal-2846e77b60b7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798181435
   }
  ]
 }
