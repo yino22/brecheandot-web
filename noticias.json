@@ -1,6 +1,23 @@
 {
- "actualizado": 1798382538,
+ "actualizado": 1798382991,
  "items": [
+  {
+   "id": "cand-6145",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Fuerte operativo policial en American Dream Mall tras reportes no confirmados",
+   "texto": "🚨 Massive police presence surrounds the American Dream Mall following active shooter reports. Law enforcement agencies deployed a heavy response at the American Dream Mall in East Rutherford, New Jersey, following unconfirmed reports of shots fired and an armed individual. Authorities are currently investigating the scene to ensure public safety. What this means for visitors is temporary closures and restricted access to the area while police secure the premises.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 East Rutherford, New Jersey, United States — Dec 27, 2026\n\n🚨 Masiva presencia policial rodea el centro comercial American Dream tras reportes de disparos. Las fuerzas del orden desplegaron una fuerte respuesta en el centro comercial American Dream en East Rutherford, New Jersey, tras reportes no confirmados de disparos y un individuo armado. Las autoridades se encuentran investigando la escena para garantizar la seguridad pública. Cómo te afecta esto es que se registran cierres temporales y acceso restringido mientras la policía asegura el lugar.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #AmericanDreamMall #NewJersey #brecheandot",
+   "foto": "media/cand-6145.jpg",
+   "video": "media/cand-6145.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/watch/?v=1093165280464612",
+    "facebook_news": "https://www.facebook.com/reel/2111209962776573/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798382990
+  },
   {
    "id": "diario-6c0fc733b05c",
    "tipo": "noticia",
@@ -1867,21 +1884,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1798213623
-  },
-  {
-   "id": "diario-179119354c35",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Familia dominicana de Moca muere en accidente en NY tras liberación de su hijo",
-   "texto": "Cuatro miembros de una familia dominicana de Moca fallecieron en un accidente de tránsito en la autopista Interestatal 87 en Saugerties, Nueva York. La familia retornaba a Brooklyn tras la liberación de Jordy López, de 26 años, exonerado de cargos injustos.",
-   "foto": "media/diario-179119354c35.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/25/cuatro-dominicanos-de-moca-mueren-en-accidente-en-nueva-york/3758489",
-   "seccion": "nueva-york",
-   "puntos": 70,
-   "fecha": 1798212393
   }
  ]
 }
