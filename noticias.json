@@ -1,6 +1,21 @@
 {
- "actualizado": 1798381300,
+ "actualizado": 1798382538,
  "items": [
+  {
+   "id": "diario-6c0fc733b05c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Estudio estima 34.800 muertos por sismos en Venezuela",
+   "texto": "Un nuevo estudio de Bloomberg Línea estima 34.800 muertes por terremotos en Venezuela, cinco veces la cifra oficial del gobierno de 6.509 fallecidos tras el doble sismo.",
+   "foto": "media/diario-6c0fc733b05c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/venezuela/estudio-privado-estima-34800-fallecidos-por-terremotos-en-venezuela-cinco-veces-mas-que-la-cifra-oficial/",
+   "seccion": "economia",
+   "puntos": 75,
+   "fecha": 1798382538
+  },
   {
    "id": "diario-b4ee4e49e7a5",
    "tipo": "noticia",
@@ -1867,21 +1882,6 @@
    "seccion": "nueva-york",
    "puntos": 70,
    "fecha": 1798212393
-  },
-  {
-   "id": "diario-162f8d69acc0",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Karl-Anthony Towns renueva con los Knicks por US$220 millones",
-   "texto": "Karl-Anthony Towns firmó una extensión de contrato por cuatro años y 220 millones de dólares con los New York Knicks, asegurando su permanencia en la franquicia de la NBA hasta 2031. Qué significa esto para el equipo es la consolidación de su estrella tras el reciente campeonato.",
-   "foto": "media/diario-162f8d69acc0.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/karl-anthony-towns-renueva-con-los-knicks-por-us220-millones/3758439",
-   "seccion": "deportes",
-   "puntos": 75,
-   "fecha": 1798211050
   }
  ]
 }
