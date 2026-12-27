@@ -1,6 +1,21 @@
 {
- "actualizado": 1798353995,
+ "actualizado": 1798355227,
  "items": [
+  {
+   "id": "senal-b743dd564634",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "california lottery",
+   "texto": "Un boleto de lotería valorado en 25 millones de dólares fue vendido en el estado de California. Las autoridades del sorteo anunciaron la venta del boleto premiado.",
+   "foto": "media/senal-b743dd564634.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.ktvu.com/news/25-million-lottery-ticket-california",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798355227
+  },
   {
    "id": "senal-96b5718d5650",
    "tipo": "tendencia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798186357
-  },
-  {
-   "id": "senal-1b828bb20df7",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "emma watson",
-   "texto": "La reaparición pública de Emma Watson junto a Daniel Radcliffe y otros compañeros del elenco de Harry Potter genera gran interés al recordar la evolución física y artística de las estrellas de la saga a través de los años.",
-   "foto": "media/senal-1b828bb20df7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.eonline.com/news/1438916/harry-potter-stars-then-now-daniel-radcliffe-emma-watson-more",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798185130
   }
  ]
 }
