@@ -1,6 +1,21 @@
 {
- "actualizado": 1798393634,
+ "actualizado": 1798394867,
  "items": [
+  {
+   "id": "diario-dc9e054dfcda",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Ministerio de Trabajo prohíbe a Jostin La Voz actuar en bares",
+   "texto": "El Ministerio de Trabajo en República Dominicana reitera las restricciones para el artista Jostin La Voz sobre presentaciones en bares y discotecas, explicando el marco legal de la medida.",
+   "foto": "media/diario-dc9e054dfcda.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/entretenimiento/musica/20261227/ministro-trabajo-reitera-jostin-voz-presentarse-bares-discotecas_935166.html",
+   "seccion": "dominicana",
+   "puntos": 15,
+   "fecha": 1798394867
+  },
   {
    "id": "diario-396b5d631524",
    "tipo": "noticia",
@@ -1857,21 +1872,6 @@
    "seccion": "economia",
    "puntos": 45,
    "fecha": 1798223679
-  },
-  {
-   "id": "diario-62b47ad65ada",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nueva York crea fondo de $25M para proteger a la comunidad asiática",
-   "texto": "Autoridades anunciaron un fondo de 25 millones de dólares en Nueva York para prevenir ataques de odio, ampliar la vigilancia en el metro y apoyar a víctimas. Qué significa esto para la seguridad pública local.",
-   "foto": "media/diario-62b47ad65ada.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/25/crean-en-nueva-york-fondo-de-25-millones-para-reforzar-la-seguridad-de-la-comunidad-asiatica/",
-   "seccion": "nueva-york",
-   "puntos": 30,
-   "fecha": 1798222447
   }
  ]
 }
