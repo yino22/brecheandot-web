@@ -1,6 +1,21 @@
 {
- "actualizado": 1798396160,
+ "actualizado": 1798397400,
  "items": [
+  {
+   "id": "diario-634cd96b0f16",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Navidad en Colombia: cae gasto en restaurantes y entretenimiento",
+   "texto": "BBVA Research reporta que el gasto en restaurantes cayó 8,6% y el entretenimiento bajó 7,6% en Colombia. Así es como esta desaceleración económica afecta el comercio local y el bolsillo.",
+   "foto": "media/diario-634cd96b0f16.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/la-navidad-en-colombia-se-modera-cae-gasto-en-restaurantes-y-entretenimiento-y-el-black-friday-perdio-fuerza/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798397400
+  },
   {
    "id": "diario-02abfcc836f7",
    "tipo": "noticia",
@@ -1857,21 +1872,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798225721
-  },
-  {
-   "id": "diario-92eaddeeaf58",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Así fue la fiesta de Nochebuena 2026 de las Kardashian-Jenner",
-   "texto": "Encabezadas por Kris Jenner, Kourtney, Kim, Khloe y Kendall, la familia Kardashian-Jenner celebró su tradicional fiesta de Nochebuena en Los Ángeles, destacando por sus lujosas decoraciones.",
-   "foto": "media/diario-92eaddeeaf58.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439012/kardashian-jenner-family-hosts-2026-christmas-eve-party-all-the-details?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 35,
-   "fecha": 1798224910
   }
  ]
 }
