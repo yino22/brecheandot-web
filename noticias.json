@@ -1,6 +1,21 @@
 {
- "actualizado": 1798394867,
+ "actualizado": 1798396160,
  "items": [
+  {
+   "id": "diario-02abfcc836f7",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Colts mantienen a Anthony Richardson para las dos ultimas semanas",
+   "texto": "Los Indianapolis Colts anunciaron su plan en la NFL con Anthony Richardson para las dos semanas finales, explicando por que esta decision afecta el futuro del equipo.",
+   "foto": "media/diario-02abfcc836f7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/deportes/colts-no-cambian-de-plan-para-2-semanas-finales-y-seguira-con-anthony-richardson-b3108864.html",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1798396160
+  },
   {
    "id": "diario-dc9e054dfcda",
    "tipo": "noticia",
@@ -1857,21 +1872,6 @@
    "seccion": "entretenimiento",
    "puntos": 35,
    "fecha": 1798224910
-  },
-  {
-   "id": "diario-596dc759aef5",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Juego de cartas supera a Barbie en Wall Street",
-   "texto": "El auge de los juegos de cartas coleccionables y tres años de caída en ventas de Barbie explican el desempeño bursátil de Mattel frente a Hasbro. Por qué las cartas ganan esta Navidad explicado fácil.",
-   "foto": "media/diario-596dc759aef5.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/mattel-vs-hasbro-un-juego-de-cartas-le-gana-la-partida-a-barbie-en-wall-street-esta-navidad/",
-   "seccion": "economia",
-   "puntos": 45,
-   "fecha": 1798223679
   }
  ]
 }
