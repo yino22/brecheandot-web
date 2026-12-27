@@ -1,6 +1,21 @@
 {
- "actualizado": 1798348758,
+ "actualizado": 1798349077,
  "items": [
+  {
+   "id": "senal-8b7ce7a82e04",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "sean o'malley",
+   "texto": "Khamzat Chimaev derrotó a la leyenda de la UFC Rashad Evans en solo 42 segundos durante el evento RAF Wrestling 16.",
+   "foto": "media/senal-8b7ce7a82e04.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://bloodyelbow.com/2026/12/19/khamzat-chimaev-blasts-out-ufc-legend-rashad-evans-in-42-seconds-at-raf-wrestling-16/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798349077
+  },
   {
    "id": "cand-6147",
    "tipo": "noticia",
@@ -1871,21 +1886,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798180206
-  },
-  {
-   "id": "senal-bf30c5d920d4",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "power outage nyc",
-   "texto": "Un cable de servicio bajo provocó un apagón eléctrico en la ciudad de Nueva York, afectando el suministro de energía en la zona.",
-   "foto": "media/senal-bf30c5d920d4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.newsbreak.com/new-york-city-ny/crime/9951-20701_1798123088_spjpgnsi-low-hanging-service-line-and-area-power-outage",
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1798178970
   }
  ]
 }
