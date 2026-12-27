@@ -1,6 +1,21 @@
 {
- "actualizado": 1798380771,
+ "actualizado": 1798381300,
  "items": [
+  {
+   "id": "diario-b4ee4e49e7a5",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "El Niño en Ecuador: 101 muertos y más de 372.000 afectados por lluvias",
+   "texto": "Reportes oficiales confirman 101 fallecidos y miles de damnificados por deslaves en Esmeraldas. Entiende por qué las lluvias de El Niño están golpeando con fuerza el litoral.",
+   "foto": "media/diario-b4ee4e49e7a5.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-suma-101-muertos-por-las-lluvias-asociadas-a-el-nino-y-supera-los-372000-afectados/",
+   "seccion": "economia",
+   "puntos": 70,
+   "fecha": 1798381300
+  },
   {
    "id": "cand-6142",
    "tipo": "noticia",
@@ -1867,21 +1882,6 @@
    "seccion": "deportes",
    "puntos": 75,
    "fecha": 1798211050
-  },
-  {
-   "id": "diario-a996a852634c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "FMI y Cepal revelan proyecciones de crecimiento económico para América Latina en 2027",
-   "texto": "Proyecciones económicas de FMI y Cepal para América Latina en 2027, qué significa esto para el desarrollo regional con Guyana y Venezuela a la cabeza, mientras Cuba sigue en contracción.",
-   "foto": "media/diario-a996a852634c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798209822
   }
  ]
 }
