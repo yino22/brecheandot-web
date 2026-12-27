@@ -1,6 +1,21 @@
 {
- "actualizado": 1798378703,
+ "actualizado": 1798380031,
  "items": [
+  {
+   "id": "diario-7fac8a1b1650",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Domingo soleado: disminuyen las lluvias en República Dominicana",
+   "texto": "El pronóstico del tiempo indica una reducción de la humedad y las lluvias en República Dominicana. Qué significa esto para tus planes del fin de semana y actividades al aire libre.",
+   "foto": "media/diario-7fac8a1b1650.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/20261227/domingo-reduciran-lluvias-humedad-preve-ambiente-mayormente-soleado_935142.html",
+   "seccion": "clima",
+   "puntos": 18,
+   "fecha": 1798380031
+  },
   {
    "id": "diario-ab51c9d7c492",
    "tipo": "noticia",
@@ -1867,26 +1882,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798208432
-  },
-  {
-   "id": "cand-5941",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "¿Ya encontraron vida en Marte? 🔴",
-   "texto": "¿Ya encontraron vida en Marte? 🔴\n\nRespuesta corta: no. Nadie ha confirmado vida marciana, ni hoy ni en el pasado, y un titular que diga «vida confirmada» es falso. Lo verdadero es que hay pistas serias. Marte hoy es un desierto frío con atmósfera muy fina y agua sobre todo como hielo polar, pero el Marte antiguo dejó ríos, deltas, lagos y minerales formados con agua líquida. El cráter Jezero guardó un lago de unos 35 km de ancho, y Perseverance busca allí señales de microbios antiguos desde 2021. Curiosity halló en Gale moléculas orgánicas de unos 3.000 millones de años y metano que sube en verano y baja en invierno, sin demostrar origen biológico. La mejor pista es Cheyava Falls: sus manchas de leopardo, con vivianita, greigita y carbono orgánico, son posibles biofirmas según el análisis publicado en Nature en septiembre de 2025, pero la NASA no descarta una formación sin vida. Habitable no es lo mismo que habitado.\n\n¿Crees que esa roca guarda huellas de microbios antiguos o solo química sin vida?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Marte #VidaEnMarte #NASA #Perseverance #Ciencia #Espacio #AprendiendoConBrecheandot #Brecheandot #Curiosidades #Astronomia",
-   "foto": "media/cand-5941.jpg",
-   "video": "",
-   "youtube": "AVr3khrnuIo",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1121938190889098/",
-    "facebook_news": "https://www.facebook.com/reel/983788594817184/",
-    "instagram": "https://www.instagram.com/reel/DhX9ZoWBNEA/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723242756243492110",
-    "youtube": "https://www.youtube.com/shorts/AVr3khrnuIo"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798207971
   }
  ]
 }
