@@ -1,6 +1,24 @@
 {
- "actualizado": 1798414897,
+ "actualizado": 1798415637,
  "items": [
+  {
+   "id": "cand-4664",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "¿Por qué Japón es uno de los países más tecnológicos? Sin casi petróleo, gas ni minerales, Japón invirtió en la mente de",
+   "texto": "¿Por qué Japón es uno de los países más tecnológicos? Sin casi petróleo, gas ni minerales, Japón invirtió en la mente de su gente: dedica alrededor del 3,4 % de su economía a investigación. Fabrica cerca del 45 % de los robots industriales del mundo, y su tren bala circula desde 1964 a 320 km/h, con menos de un minuto de retraso y cero muertes de pasajeros en 60 años. Hasta el código QR nació allí. 📚 Aprendiendo con Brecheandot\n\n#AprendiendoConBrecheandot #Japon #Tecnologia #Shinkansen #TrenBala #Robots #Sociedad50 #BRECHEANDOT\n\n¿Qué invento japonés usas todos los días sin darte cuenta?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.",
+   "foto": "media/cand-4664.jpg",
+   "video": "media/cand-4664.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1226310153299216/",
+    "instagram": "https://www.instagram.com/reel/DheJlk_BszS/",
+    "tiktok": "https://www.tiktok.com/@aprendiendooficial/video/7723983871301274894"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798380291
+  },
   {
    "id": "cand-6150",
    "tipo": "noticia",
@@ -388,22 +406,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798380771
-  },
-  {
-   "id": "cand-4664",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "¿Por qué Japón es uno de los países más tecnológicos? Sin casi petróleo, gas ni minerales, Japón invirtió en la mente de",
-   "texto": "¿Por qué Japón es uno de los países más tecnológicos? Sin casi petróleo, gas ni minerales, Japón invirtió en la mente de su gente: dedica alrededor del 3,4 % de su economía a investigación. Fabrica cerca del 45 % de los robots industriales del mundo, y su tren bala circula desde 1964 a 320 km/h, con menos de un minuto de retraso y cero muertes de pasajeros en 60 años. Hasta el código QR nació allí. 📚 Aprendiendo con Brecheandot\n\n#AprendiendoConBrecheandot #Japon #Tecnologia #Shinkansen #TrenBala #Robots #Sociedad50 #BRECHEANDOT\n\n¿Qué invento japonés usas todos los días sin darte cuenta?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.",
-   "foto": "media/cand-4664.jpg",
-   "video": "media/cand-4664.mp4",
-   "youtube": "",
-   "redes": {
-    "tiktok": "https://www.tiktok.com/@aprendiendooficial/video/7723983871301274894"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798380291
   },
   {
    "id": "diario-7fac8a1b1650",
