@@ -1,6 +1,26 @@
 {
- "actualizado": 1798372539,
+ "actualizado": 1798373561,
  "items": [
+  {
+   "id": "cand-6141",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Ferry Choca Contra el Muelle en Trinidad",
+   "texto": "🚨 A mechanical failure sent a ferry crashing into the waterfront in Trinidad. The Saint Vincent and the Grenadines-flagged ferry Admiral Bay II suffered a mechanical failure, causing it to crash into the quay wall outside the Hyatt Regency in Port of Spain, Trinidad and Tobago. Dramatic footage captured the moment the vessel struck the waterfront bulkhead. Authorities are assessing the structural damage and reviewing the cause of the incident.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Port of Spain, Trinidad and Tobago — Dec 26, 2026\n\n🚨 Un fallo mecanico provoco que un ferry chocara contra el muelle en Trinidad. El ferry Admiral Bay II, con bandera de San Vicente y las Granadinas, sufrio un fallo mecanico que lo llevo a chocar contra el muro del muelle frente al hotel Hyatt Regency en Puerto Espana, Trinidad y Tobago. Un video capturo el momento en que la embarcacion impacto el rompeolas. Las autoridades se encuentran evaluando los danos estructurales y revisando las causas del incidente.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Trinidad #FerryAccident #MaritimeIncident #brecheandot",
+   "foto": "media/cand-6141.jpg",
+   "video": "",
+   "youtube": "PkjqDdp-NvE",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/29621238734152524/",
+    "facebook_news": "https://www.facebook.com/reel/1746388340388709/",
+    "instagram": "https://www.instagram.com/reel/Dhc5a0gJg4i/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723954149158571278",
+    "youtube": "https://www.youtube.com/shorts/PkjqDdp-NvE"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798373561
+  },
   {
    "id": "senal-a1ed8cf2287d",
    "tipo": "tendencia",
@@ -1872,21 +1892,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798203575
-  },
-  {
-   "id": "senal-055f481049e6",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "survivor 51",
-   "texto": "Dos participantes de la temporada 51 de Survivor expresaron su frustración porque la verdadera historia detrás de la jugada más importante del ciclo no fue incluida en la edición final transmitida.",
-   "foto": "media/senal-055f481049e6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/entertainment/tv/articles/two-survivor-51-players-mad-150350070.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798202345
   }
  ]
 }
