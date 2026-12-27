@@ -1,6 +1,21 @@
 {
- "actualizado": 1798386392,
+ "actualizado": 1798387620,
  "items": [
+  {
+   "id": "diario-4cee224a71d1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Heredera de McCain atrapada en disputa familiar por acciones",
+   "texto": "Eleanor McCain afirma que sus familiares en McCain Foods la marginaron y se negaron a comprarle sus acciones a un precio justo o permitirle venderlas a terceros, lo que explica por qué los conflictos en empresas familiares llegan a tribunales.",
+   "foto": "media/diario-4cee224a71d1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/negocios/la-multimillonaria-heredera-de-una-empresa-de-papas-fritas-quiere-abandonar-la-empresa-por-tensiones-familiares/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798387620
+  },
   {
    "id": "diario-068de545c4ea",
    "tipo": "noticia",
@@ -1863,21 +1878,6 @@
    "seccion": "deportes",
    "puntos": 75,
    "fecha": 1798217365
-  },
-  {
-   "id": "diario-5fb777ac5392",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Wall Street sube en Nochebuena",
-   "texto": "Las acciones de Wall Street subieron en Nochebuena cuando el Dow Jones gano un 0.86 por ciento, sumando su segunda semana consecutiva al alza. Esto es como afecta al rendimiento del mercado al cierre del anio.",
-   "foto": "media/diario-5fb777ac5392.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Yahoo Finanzas",
-   "url_fuente": "https://www.comercio.tv/p/wall-street-cierre-24-diciembre-nochebuena?.tsrc=rss",
-   "seccion": "economia",
-   "puntos": 15,
-   "fecha": 1798216131
   }
  ]
 }
