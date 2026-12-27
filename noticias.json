@@ -1,6 +1,25 @@
 {
- "actualizado": 1798380291,
+ "actualizado": 1798380771,
  "items": [
+  {
+   "id": "cand-6142",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Tormenta de Nochebuena derriba árbol gigante en Brooklyn",
+   "texto": "🚨 Severe weather struck Brooklyn just in time for Christmas. Heavy rain and strong winds in Williamsburg knocked down a massive tree on Christmas Eve, triggering an emergency response in the neighborhood. Authorities responded quickly to secure the area and handle the obstruction caused by the severe weather in NYC. How this storm affects local holiday travel remains a concern for residents.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Brooklyn, United States — Dec 26, 2026\n\n🚨 El mal tiempo golpeó Brooklyn justo a tiempo para Navidad. Fuertes lluvias y vientos derribaron un árbol gigante en Williamsburg durante la Nochebuena, lo que provocó una respuesta de emergencia en el vecindario. Las autoridades acudieron rápidamente para asegurar la zona y atender la obstrucción causada por el clima severo en Nueva York. Cómo afecta esta tormenta a los desplazamientos locales en plena fiesta preocupa a los vecinos.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Brooklyn #NYCStorm #ChristmasEve #brecheandot",
+   "foto": "media/cand-6142.jpg",
+   "video": "media/cand-6142.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1747804553527225/",
+    "facebook_news": "https://www.facebook.com/reel/2193607164572442/",
+    "instagram": "https://www.instagram.com/reel/DhdHI-aBe80/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723985185003375885"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798380771
+  },
   {
    "id": "cand-4664",
    "tipo": "noticia",
@@ -1863,21 +1882,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798209822
-  },
-  {
-   "id": "diario-e31826c35016",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Pediatras lanzan alerta navideña por dengue y virus",
-   "texto": "La Sociedad Dominicana de Pediatras Neumólogos advierte sobre la propagación de influenza, COVID-19, VSR y dengue durante las reuniones navideñas en República Dominicana. Cómo afecta esto a los menores de cinco años, especialmente lactantes.",
-   "foto": "media/diario-e31826c35016.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/salud/2026/12/25/dengue-y-virus-respiratorios-neumologos-pediatras-alertan-en-navidad/3758466",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798208544
   }
  ]
 }
