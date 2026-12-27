@@ -1,6 +1,21 @@
 {
- "actualizado": 1798377458,
+ "actualizado": 1798378703,
  "items": [
+  {
+   "id": "diario-ab51c9d7c492",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Por qué la nueva exención del 4x1000 sí podría funcionar",
+   "texto": "Cómo funciona el nuevo 4x1000 en Colombia y por qué esta exención entre cuentas propias dependerá de cada banco.",
+   "foto": "media/diario-ab51c9d7c492.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/por-que-el-nuevo-4x1000-si-podria-funcionar-donde-fracaso-la-reforma-de-2022/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798378703
+  },
   {
    "id": "diario-3fe1bb4f0261",
    "tipo": "noticia",
@@ -1872,21 +1887,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798207971
-  },
-  {
-   "id": "diario-5e48f4f47d3b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Jake Paul derrotado por nocaut en boxeo",
-   "texto": "El influencer y boxeador Jake Paul sufrió una sorprendente derrota por nocaut en su regreso al boxeo, lo que explica cómo este resultado afecta su carrera deportiva. Los usuarios buscan el nocaut de Jake Paul.",
-   "foto": "media/diario-5e48f4f47d3b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/video/jake-paul-fue-derrotado-por-nocaut-en-su-regreso-al-boxeo-tmvo13258034",
-   "seccion": "deportes",
-   "puntos": 75,
-   "fecha": 1798207315
   }
  ]
 }
