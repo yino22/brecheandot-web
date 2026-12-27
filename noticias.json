@@ -1,6 +1,21 @@
 {
- "actualizado": 1798401143,
+ "actualizado": 1798402180,
  "items": [
+  {
+   "id": "diario-88ce858bc509",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "¡Livvy Dunne y la estrella de la MLB Paul Skenes se comprometen!",
+   "texto": "Livvy Dunne y la estrella de la MLB Paul Skenes anunciaron su compromiso tras tres años de relación, consolidando su romance como una de las parejas más famosas del deporte.",
+   "foto": "media/diario-88ce858bc509.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439116/livvy-dunne-engaged-to-paul-skenes-after-3-years-of-dating?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "deportes",
+   "puntos": 65,
+   "fecha": 1798402180
+  },
   {
    "id": "diario-204c684df2ef",
    "tipo": "noticia",
@@ -1852,21 +1867,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798229622
-  },
-  {
-   "id": "diario-a0dae81672f1",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Hilary Swank da a luz a su tercer hijo",
-   "texto": "La ganadora del Óscar Hilary Swank y su esposo Philip Schneider anunciaron el nacimiento de su tercer hijo el 25 de diciembre, sumando una nueva alegría a su familia.",
-   "foto": "media/diario-a0dae81672f1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438736/hilary-swank-gives-birth-welcomes-baby-no-3-with-philip-schneider-at-52?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 55,
-   "fecha": 1798228607
   }
  ]
 }
