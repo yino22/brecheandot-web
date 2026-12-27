@@ -1,6 +1,21 @@
 {
- "actualizado": 1798383132,
+ "actualizado": 1798383767,
  "items": [
+  {
+   "id": "diario-43ba8831b8cb",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere a los 79 años Tatiana Tarásova, legendaria entrenadora rusa",
+   "texto": "Murió Tatiana Tarásova, entrenadora de patinaje artístico cuyos pupilos ganaron siete medallas de oro olímpicas. Busca Tatiana Tarásova fallecimiento y patinaje sobre hielo.",
+   "foto": "media/diario-43ba8831b8cb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/mas-deportes/2026/12/27/muere-tatiana-tarasova-leyenda-del-patinaje-ruso-a-los-79-anos-2196148/",
+   "seccion": "deportes",
+   "puntos": 55,
+   "fecha": 1798383766
+  },
   {
    "id": "cand-6145",
    "tipo": "noticia",
@@ -1868,21 +1883,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798214897
-  },
-  {
-   "id": "diario-df8f65d896e0",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "COE reporta nueve muertes durante el asueto navideño en República Dominicana",
-   "texto": "El Centro de Operaciones de Emergencias COE de República Dominicana informó sobre nueve fallecimientos durante el operativo del asueto navideño. Palabras clave: COE, muertes navidad Republica Dominicana, accidentes transito.",
-   "foto": "media/diario-df8f65d896e0.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/gobierno/20261225/nueve-personas-han-muerto-asueto-navideno_934998.html",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798213623
   }
  ]
 }
