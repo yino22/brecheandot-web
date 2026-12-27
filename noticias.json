@@ -1,6 +1,25 @@
 {
- "actualizado": 1798405885,
+ "actualizado": 1798414897,
  "items": [
+  {
+   "id": "cand-6150",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Cierran la Interestatal 80 por intensa nevada y tormenta",
+   "texto": "🚨 Hundreds of drivers were left stranded for hours on Interstate 80. Heavy snowfall rates, whiteout conditions, and strong wind gusts made Interstate 80 completely impassable on Saturday. Team coverage footage captured hundreds of vehicles stuck in deep snow before road crews managed to reopen the highway late Saturday night. How winter storms affect major highway travel.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Interstate 80, Estados Unidos — Dec 27, 2026\n\n🚨 Cientos de conductores quedaron varados por horas en la Interestatal 80. Fuertes nevadas, condiciones de visibilidad nula y ráfagas de viento impidieron el tránsito en la Interestatal 80 el sábado. Imágenes exclusivas captaron a cientos de vehículos atrapados en la nieve profunda antes de que las cuadrillas reabrieran la autopista tarde en la noche. Cómo te afecta el cierre de rutas por tormentas.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Interstate80 #SnowStorm #brecheandot",
+   "foto": "media/cand-6150.jpg",
+   "video": "media/cand-6150.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1872962597189506/",
+    "facebook_news": "https://www.facebook.com/reel/1172547161817098/",
+    "instagram": "https://www.instagram.com/reel/DheIOP6SX3a/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724131799147859213"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798414897
+  },
   {
    "id": "diario-5aca3fe6412a",
    "tipo": "noticia",
@@ -1847,21 +1866,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798232983
-  },
-  {
-   "id": "diario-0c69f3826154",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere miembro del Ejército en accidente de tránsito en Jimaní",
-   "texto": "Un miembro del Ejército falleció tras un accidente de tránsito en Jimaní, República Dominicana. Las autoridades investigan las causas del choque vehicular.",
-   "foto": "media/diario-0c69f3826154.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/provincias/20261225/fallece-miembro-ejercito-sufrir-accidente-transito-jimani_935020.html",
-   "seccion": "dominicana",
-   "puntos": 35,
-   "fecha": 1798232299
   }
  ]
 }
