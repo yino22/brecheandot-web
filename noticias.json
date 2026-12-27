@@ -1,6 +1,21 @@
 {
- "actualizado": 1798374997,
+ "actualizado": 1798376229,
  "items": [
+  {
+   "id": "senal-d2aefe0682f2",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "daytona 500",
+   "texto": "El piloto Carson Hocevar ha generado especulación en el mundo automovilístico tras sugerir de manera accidental quién sería su patrocinador principal para la edición 2027 del Daytona 500.",
+   "foto": "media/senal-d2aefe0682f2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://heavy.com/sports/nascar/carson-hocevar-daytona-500-sponsor/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798376229
+  },
   {
    "id": "senal-c3238d60e026",
    "tipo": "tendencia",
@@ -1872,21 +1887,6 @@
    "seccion": "economia",
    "puntos": 15,
    "fecha": 1798206084
-  },
-  {
-   "id": "diario-7fa978d41063",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Tasas e inflación en Colombia: pronóstico hasta 2028",
-   "texto": "Según analistas del Banco de la República, la inflación en Colombia seguirá lejos de la meta del 3 por ciento y las tasas de interés se mantendrán en dos dígitos. Qué significa esto para la economía, la inflación y el dólar en Colombia.",
-   "foto": "media/diario-7fa978d41063.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
-   "seccion": "economia",
-   "puntos": 15,
-   "fecha": 1798204822
   }
  ]
 }
