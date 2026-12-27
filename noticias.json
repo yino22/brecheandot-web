@@ -1,6 +1,21 @@
 {
- "actualizado": 1798404651,
+ "actualizado": 1798405885,
  "items": [
+  {
+   "id": "diario-5aca3fe6412a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Poderosa tormenta amenaza la Costa Este",
+   "texto": "Se esperan condiciones meteorológicas severas que incluyen inundaciones costeras, fuertes vientos y nevadas en la Costa Este. Cómo te afecta en los viajes y servicios es la principal preocupación mientras las autoridades emiten alertas.",
+   "foto": "media/diario-5aca3fe6412a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/clima/otra-poderosa-tormenta-amenaza-a-la-costa-este-con-inundaciones-fuerte-rcna616616",
+   "seccion": "clima",
+   "puntos": 75,
+   "fecha": 1798405885
+  },
   {
    "id": "diario-6904170d8d45",
    "tipo": "noticia",
@@ -1847,21 +1862,6 @@
    "seccion": "dominicana",
    "puntos": 35,
    "fecha": 1798232299
-  },
-  {
-   "id": "diario-0bd63ed202f1",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Cuba despide a la leyenda del béisbol Pedro Chávez",
-   "texto": "Pedro Chávez, leyenda del béisbol en Cuba, falleció a los 90 años tras una enfermedad renal. Su muerte enluta a los aficionados del deporte en Cuba y recuerda su gran legado.",
-   "foto": "media/diario-0bd63ed202f1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/mundo/cuba/2026/12/25/cuba-despide-a-pedro-chavez-leyenda-del-beisbol-nacional-2195778/",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798231067
   }
  ]
 }
