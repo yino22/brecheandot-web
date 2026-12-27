@@ -1,6 +1,21 @@
 {
- "actualizado": 1798373561,
+ "actualizado": 1798373768,
  "items": [
+  {
+   "id": "senal-267157e72c18",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "the queen's gambit",
+   "texto": "A seis años de su estreno, la miniserie dramática de siete partes de Netflix continúa siendo aclamada por la crítica como una obra maestra perfecta.",
+   "foto": "media/senal-267157e72c18.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://movieweb.com/queens-gambit-streaming-recommendation/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798373768
+  },
   {
    "id": "cand-6141",
    "tipo": "noticia",
@@ -1877,21 +1892,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798204235
-  },
-  {
-   "id": "senal-12e28992ddaa",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "apple iphone update security",
-   "texto": "Una vulnerabilidad en el certificado de iOS permite que atacantes cercanos fuercen a los iPhone a abrir archivos PDF a través de AirDrop sin necesidad de interacción del usuario.",
-   "foto": "media/senal-12e28992ddaa.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798203575
   }
  ]
 }
