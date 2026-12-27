@@ -1,6 +1,21 @@
 {
- "actualizado": 1798366112,
+ "actualizado": 1798366397,
  "items": [
+  {
+   "id": "senal-bea631669ada",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "browns vs ravens",
+   "texto": "Shedeur Sanders se enfoca en perfeccionar pequeños detalles para los partidos como visitante de cara a la Semana 16, en medio del interés por el enfrentamiento entre los Browns y los Ravens.",
+   "foto": "media/senal-bea631669ada.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.clevelandbrowns.com/news/shedeur-sanders-focused-on-improving-small-details-on-the-road-in-week-16",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798366397
+  },
   {
    "id": "cand-6140",
    "tipo": "noticia",
@@ -1878,21 +1893,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798198658
-  },
-  {
-   "id": "senal-64192936e001",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "buffalo weather",
-   "texto": "Se han emitido avisos de viaje para la ciudad de Buffalo y el condado de Erie debido a las condiciones meteorológicas adversas.",
-   "foto": "media/senal-64192936e001.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.wivb.com/news/local-news/buffalo/travel-advisory-to-take-effect-at-midnight-in-buffalo/",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798197427
   }
  ]
 }
