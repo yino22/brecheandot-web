@@ -1,6 +1,21 @@
 {
- "actualizado": 1798472165,
+ "actualizado": 1798473460,
  "items": [
+  {
+   "id": "diario-6bdba7f2e5e6",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York 2026: Entre el progreso urbano y la inseguridad",
+   "texto": "Las administraciones estatal y municipal reportan mejoras en transporte y vivienda. Descubre por qué la seguridad en Nueva York sigue preocupando y cómo te afecta el plan 2026.",
+   "foto": "media/diario-6bdba7f2e5e6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/28/nueva-york-en-2026-entre-el-progreso-y-la-sombra-de-la-inseguridad/",
+   "seccion": "nueva-york",
+   "puntos": 25,
+   "fecha": 1798473460
+  },
   {
    "id": "diario-f73f4e1db9d5",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1798296144
-  },
-  {
-   "id": "diario-25979126ae10",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Inde Navarrette es la nueva It Girl de Hollywood",
-   "texto": "Inde Navarrette protagoniza como Nikki Freeman la exitosa pelicula de terror Obsession, por que se esta convirtiendo en la nueva estrella de Hollywood.",
-   "foto": "media/diario-25979126ae10.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439015/how-obsessions-inde-navarrette-became-hollywoods-it-girl?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 25,
-   "fecha": 1798294909
   }
  ]
 }
