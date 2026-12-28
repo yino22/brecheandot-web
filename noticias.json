@@ -1,6 +1,21 @@
 {
- "actualizado": 1798438430,
+ "actualizado": 1798439660,
  "items": [
+  {
+   "id": "senal-cca759b1df9b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "costco anywhere visa rewards expire",
+   "texto": "Los titulares de la tarjeta de crédito de Costco tienen pocos días para reclamar sus recompensas antes de que llegue la fecha límite de vencimiento.",
+   "foto": "media/senal-cca759b1df9b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxbusiness.com/lifestyle/costco-credit-card-holders-days-left-claim-rewards-deadline",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798439660
+  },
   {
    "id": "senal-c011dd3ffdd8",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798264153
-  },
-  {
-   "id": "senal-b6ff0ddac614",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "anya taylor-joy",
-   "texto": "La aclamada miniserie de tres partes protagonizada por Anya Taylor-Joy ha capturado la atención mundial por su impecable desarrollo de principio a fin, convirtiéndose en uno de los contenidos más buscados del momento.",
-   "foto": "media/senal-b6ff0ddac614.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798262924
   }
  ]
 }
