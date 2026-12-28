@@ -1,6 +1,21 @@
 {
- "actualizado": 1798466427,
+ "actualizado": 1798467803,
  "items": [
+  {
+   "id": "diario-a0bda4125596",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Milei viaja a EE.UU. para cenar con Trump tras criticar a Cuba",
+   "texto": "El presidente argentino Javier Milei viaja a Estados Unidos para participar en una cena de la iniciativa Escudo de las Américas impulsada por Donald Trump, tras los ataques de EE.UU. en La Habana y las críticas de Milei al socialismo. Qué significa esto para la seguridad regional y las relaciones bilaterales.",
+   "foto": "media/diario-a0bda4125596.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-vuelve-a-viajar-a-estados-unidos-tras-sus-criticas-al-regimen-cubano-y-al-socialismo/",
+   "seccion": "economia",
+   "puntos": 45,
+   "fecha": 1798467803
+  },
   {
    "id": "diario-228303bcb338",
    "tipo": "noticia",
@@ -1847,21 +1862,6 @@
    "seccion": "economia",
    "puntos": 45,
    "fecha": 1798292448
-  },
-  {
-   "id": "diario-05e28abb6b09",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Lluvias y Fuertes Vientos Afectan a la República Dominicana",
-   "texto": "El Instituto Dominicano de Meteorología Indomet informó aguaceros dispersos y ráfagas de viento en el país debido a una vaguada y al viento del noreste. Esto explica cómo afecta el clima en las zonas del sureste, noreste, norte y la cordillera Central.",
-   "foto": "media/diario-05e28abb6b09.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/planeta/clima/2026/12/26/clima-en-rd-las-lluvias-dominaran-condiciones-del-tiempo-este-sabado/3758865",
-   "seccion": "clima",
-   "puntos": 35,
-   "fecha": 1798291211
   }
  ]
 }
