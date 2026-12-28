@@ -1,6 +1,21 @@
 {
- "actualizado": 1798450786,
+ "actualizado": 1798452014,
  "items": [
+  {
+   "id": "senal-d54962a63507",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "the guardian",
+   "texto": "El diario The Guardian ha publicado un artículo de opinión titulado «Can we just not? A manifesto on defeating the AI apocalypse with laziness», en el cual se reflexiona sobre cómo afrontar el avance de la inteligencia artificial.",
+   "foto": "media/senal-d54962a63507.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798452014
+  },
   {
    "id": "senal-40e31018e68d",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798276453
-  },
-  {
-   "id": "senal-52f16a33d0e8",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "artificial intelligence",
-   "texto": "La publicación de una composición poética generada por sistemas automatizados bajo el título 'A Sonnet for Another Machine' ha generado un gran interés global en el ámbito tecnológico.",
-   "foto": "media/senal-52f16a33d0e8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798275224
   }
  ]
 }
