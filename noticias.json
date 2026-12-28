@@ -1,6 +1,21 @@
 {
- "actualizado": 1798448324,
+ "actualizado": 1798449554,
  "items": [
+  {
+   "id": "senal-5f22abe5db14",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "brad pitt movies cliff booth",
+   "texto": "La actriz Elizabeth Debicki reveló detalles sobre su participación junto a Brad Pitt en 'The Further Mis-Adventures of Cliff Booth', incluyendo una escena de bofetada y un momento improvisado.",
+   "foto": "media/senal-5f22abe5db14.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798449554
+  },
   {
    "id": "senal-1582534c6bfd",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798273996
-  },
-  {
-   "id": "senal-205a1835022d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "sa vs eng",
-   "texto": "Comienza el primer día del segundo partido de prueba de críquet entre las selecciones de Sudáfrica e Inglaterra en el estadio de Centurion, con marcadores y actualizaciones en directo.",
-   "foto": "media/senal-205a1835022d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798272768
   }
  ]
 }
