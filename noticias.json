@@ -1,6 +1,21 @@
 {
- "actualizado": 1798459398,
+ "actualizado": 1798460632,
  "items": [
+  {
+   "id": "senal-afb067e9da27",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "cbs news",
+   "texto": "Se anunciaron los invitados oficiales que participarán en el programa dominical de entrevistas politiques y actualidad Face the Nation, conducido por Margaret Brennan.",
+   "foto": "media/senal-afb067e9da27.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cbsnews.com/news/face-the-nation-with-margaret-brennan-guests-dec-27-2026/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798460632
+  },
   {
    "id": "senal-77d5081b6a67",
    "tipo": "tendencia",
@@ -1847,21 +1862,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798286293
-  },
-  {
-   "id": "senal-92ffbf3952bc",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "pointclickcare outage",
-   "texto": "La plataforma de atención médica PointClickCare desconectó su sistema de forma preventiva debido a preocupaciones de seguridad cibernética.",
-   "foto": "media/senal-92ffbf3952bc.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://dysruptionhub.com/pointclickcare-senior-care-records-outage/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798285066
   }
  ]
 }
