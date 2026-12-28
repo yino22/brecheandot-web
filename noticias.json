@@ -1,6 +1,24 @@
 {
- "actualizado": 1798491875,
+ "actualizado": 1798491967,
  "items": [
+  {
+   "id": "cand-4862",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Did you know that a NASA invention for astronauts ended up inside your toothpaste?",
+   "texto": "Did you know that a NASA invention for astronauts ended up inside your toothpaste?\n\nIn space there is no gravity and bones carry no weight: astronauts lose between 1 and 1.5 percent of bone density every month, roughly what is lost in a year on Earth. They train about two hours a day, but exercise only slows the loss. The answer was in the mineral being lost: hydroxyapatite, the same mineral as your teeth. Enamel is almost 96 percent hydroxyapatite, the hardest substance in the human body, but it has no living cells and cannot grow back. In the nineteen sixties, NASA scientist Bernard Rubin grew crystals in a gel and realized that gel mimicked how hydroxyapatite forms in bones and teeth. In 1972 he patented a method to grow those crystals on a damaged tooth. The patent reached Japan: Shuji Sakuma founded Sangi and in 1980 launched the world's first hydroxyapatite toothpaste; in 1993 Japan recognized it as an anti-cavity agent. In your mouth, bacteria eat sugar and release acid: if the pH drops below 5.5, enamel loses minerals, but saliva returns calcium and phosphate and can reverse the earliest damage. Fluoride helps, and hydroxyapatite fills the microscopic pores of enamel. And sugar-free gum does not rebuild the tooth: it only stimulates saliva, which is what repairs, twenty minutes after eating, according to the American Dental Association. No gum and no toothpaste gives back a lost tooth or cures a cavity that is already there: that already needs a dentist.\n\nDid you know your toothpaste came from space?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n#NASA #Hydroxyapatite #DentalHealth #ToothEnamel #Teeth #Space #Astronauts #Science #DidYouKnow #LearningWithBrecheandot #Brecheandot #LearnEveryDay #OralHealth #Japan #SpaceTechnology",
+   "foto": "media/cand-4862.jpg",
+   "video": "",
+   "youtube": "1ifLEPVMbPc",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/4735626160047784/",
+    "tiktok": "https://www.tiktok.com/@learningwithbrecheandot/video/7724463715562589454",
+    "youtube": "https://www.youtube.com/shorts/1ifLEPVMbPc"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798491967
+  },
   {
    "id": "diario-346b767b0961",
    "tipo": "noticia",
@@ -1842,21 +1860,6 @@
    "seccion": "clima",
    "puntos": 65,
    "fecha": 1798313650
-  },
-  {
-   "id": "diario-7aa534c7935c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Zach Ertz ignorado en derrota navideña de Eagles",
-   "texto": "Zach Ertz fue sorpresivamente ignorado durante la derrota de los Philadelphia Eagles contra los Houston Texans en Nochebuena, generando debate sobre la estrategia del equipo.",
-   "foto": "media/diario-7aa534c7935c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/deportes/zach-ertz-sorprendentemente-ignorado-en-la-derrota-de-eagles-ante-texans-en-nochebuena-b3108689.html",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798312422
   }
  ]
 }
