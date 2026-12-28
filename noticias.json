@@ -1,6 +1,21 @@
 {
- "actualizado": 1798474829,
+ "actualizado": 1798476555,
  "items": [
+  {
+   "id": "diario-d90ab100c1ba",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "La confianza en el gobierno de Milei cae al nivel más bajo de su gestión",
+   "texto": "El Índice de Confianza en el Gobierno elaborado por la Universidad Torcuato Di Tella sufrió una fuerte caída en diciembre y borró los repuntes previos. Te explicamos qué significa esto para las reformas económicas de Javier Milei en Argentina.",
+   "foto": "media/diario-d90ab100c1ba.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/confianza-en-el-gobierno-de-milei-se-hunde-en-diciembre-y-vuelve-al-piso-de-su-gestion/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798476555
+  },
   {
    "id": "diario-eafde122d55e",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "entretenimiento",
    "puntos": 15,
    "fecha": 1798298605
-  },
-  {
-   "id": "diario-6dc42f3e30fd",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Pink y Carey Hart se reúnen por Navidad tras su ruptura",
-   "texto": "Pink y Carey Hart se reunieron por Navidad con sus hijos tras anunciar su separación a principios de diciembre, explicando por qué las rupturas de famosos a menudo dan giros inesperados.",
-   "foto": "media/diario-6dc42f3e30fd.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439090/pink-carey-hart-reunite-after-breakup-for-christmas-with-kids?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1798297373
   }
  ]
 }
