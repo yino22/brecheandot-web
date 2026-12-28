@@ -1,6 +1,21 @@
 {
- "actualizado": 1798473460,
+ "actualizado": 1798474829,
  "items": [
+  {
+   "id": "diario-eafde122d55e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Miley y Billy Ray Cyrus celebran Navidad en familia y enternecen las redes",
+   "texto": "Billy Ray Cyrus y Miley Cyrus aparecen en nuevas imágenes navideñas publicadas por Elizabeth Hurley. Busca noticias de la familia Miley Cyrus para ver cómo funciona la reunión de la familia Cyrus en vacaciones.",
+   "foto": "media/diario-eafde122d55e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439126/miley-cyrus-celebrates-christmas-with-billy-ray-cyrus-elizabeth-hurley?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 68,
+   "fecha": 1798474829
+  },
   {
    "id": "diario-6bdba7f2e5e6",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1798297373
-  },
-  {
-   "id": "diario-368946a1342b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Estudio vincula consumo de cafe con menor riesgo renal",
-   "texto": "Una nueva investigacion cientifica sobre los beneficios del cafe muestra como el consumo habitual de cafe afecta la salud y por que se relaciona con un menor riesgo de enfermedad renal cronica, explicado facil.",
-   "foto": "media/diario-368946a1342b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/salud/2026/12/26/el-cafe-se-vincula-con-menor-riesgo-de-enfermedad-renal-cronica-2195864/",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798296144
   }
  ]
 }
