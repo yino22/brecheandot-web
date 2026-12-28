@@ -1,6 +1,21 @@
 {
- "actualizado": 1798443406,
+ "actualizado": 1798444635,
  "items": [
+  {
+   "id": "senal-772fee1e585c",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "msnbc",
+   "texto": "Una ley de hace 50 años está siendo utilizada para poner a prueba las medidas de control migratorio impulsadas por Donald Trump.",
+   "foto": "media/senal-772fee1e585c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.ms.now/news/news-analysis/trump-immigration-crackdown-doj-ice-lawsuit",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798444635
+  },
   {
    "id": "senal-ff4ae1762718",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798269076
-  },
-  {
-   "id": "senal-97338d2a81d3",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "iren",
-   "texto": "Las acciones de IREN Ltd. experimentaron un fuerte incremento en su valor tras el impulso generado por el tradicional repunte bursátil de fin de año conocido como el rally de Santa Claus.",
-   "foto": "media/senal-97338d2a81d3.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798267846
   }
  ]
 }
