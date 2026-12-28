@@ -1,6 +1,21 @@
 {
- "actualizado": 1798490457,
+ "actualizado": 1798491875,
  "items": [
+  {
+   "id": "diario-346b767b0961",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York reacciona al ataque a Cuba: exiliados y debate legal",
+   "texto": "Exiliados cubanos en Nueva York celebran la intervención mientras líderes demócratas cuestionan la legalidad del ataque. Entérate de qué significa esto para las relaciones entre Cuba y Estados Unidos.",
+   "foto": "media/diario-346b767b0961.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/28/nueva-york-reacciona-al-ataque-a-cuba-entre-lagrimas-de-esperanza-y-denuncias-de-una-guerra-ilegal/",
+   "seccion": "nueva-york",
+   "puntos": 55,
+   "fecha": 1798491875
+  },
   {
    "id": "diario-4a4b8d36ecc5",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1798312422
-  },
-  {
-   "id": "diario-4aaa00a6f5d6",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Incendio en subestacion electrica ilumina el cielo de NY",
-   "texto": "Un incendio en una subestacion electrica de Nueva York illumino el cielo nocturno, generando preocupacion entre los residentes. Las autoridades investigan como afecta el suministro electrico local.",
-   "foto": "media/diario-4aaa00a6f5d6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/estados-unidos/video/un-incendio-en-una-subestacion-electrica-ilumina-el-cielo-de-nueva-york-tmvo13258213",
-   "seccion": "nueva-york",
-   "puntos": 75,
-   "fecha": 1798311193
   }
  ]
 }
