@@ -1,6 +1,22 @@
 {
- "actualizado": 1798495670,
+ "actualizado": 1798499407,
  "items": [
+  {
+   "id": "cand-6156",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Daños por tormenta golpean Sheepshead Bay en Brooklyn",
+   "texto": "🚨 Trees and power lines are down in Brooklyn after a powerful storm. A powerful nor'easter has caused significant storm damage in Sheepshead Bay, Brooklyn, where numerous trees and power lines have come down. Emergency crews are responding to the hazards as residents deal with the severe weather impacts. How this affects local traffic and power restoration remains a priority for authorities in the area.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Brooklyn, New York, Estados Unidos — Dec 28, 2026\n\n🚨 Árboles y cables caídos en Brooklyn tras una potente tormenta. Un potente nor'easter provocó daños significativos por tormenta en Sheepshead Bay, Brooklyn, donde numerosos árboles y cables eléctricos cayeron a las calles. Los equipos de emergencia atienden los incidentes mientras los residentes enfrentan las consecuencias del severo clima. Cómo esto afecta el tráfico local y la restauración del servicio eléctrico sigue siendo prioridad para las autoridades.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #BrooklynStorm #SheepsheadBay #lovestory #christmasmealdeals #traffic #brecheandot",
+   "foto": "media/cand-6156.jpg",
+   "video": "",
+   "youtube": "AZsRGkXwPz8",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/AZsRGkXwPz8"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798499407
+  },
   {
    "id": "diario-5446054732a4",
    "tipo": "noticia",
@@ -1844,21 +1860,6 @@
    "seccion": "dominicana",
    "puntos": 75,
    "fecha": 1798317333
-  },
-  {
-   "id": "diario-b3f8f3fe8e55",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "El himno de Brooke Sterling en la NFL divide opiniones",
-   "texto": "La cantante Brooke Sterling se hizo viral en Netflix por su interpretación del himno nacional antes del partido de los Green Bay Packers, explicando por qué internet está dividido sobre su actuación.",
-   "foto": "media/diario-b3f8f3fe8e55.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439104/brooke-sterlings-nation-anthem-performance-has-the-internet-divided?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "deportes",
-   "puntos": 45,
-   "fecha": 1798316105
   }
  ]
 }
