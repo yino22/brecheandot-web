@@ -1,6 +1,21 @@
 {
- "actualizado": 1798458162,
+ "actualizado": 1798459398,
  "items": [
+  {
+   "id": "senal-77d5081b6a67",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "michael morales",
+   "texto": "El peleador Michael Morales admitió públicamente que le quedan pocas peleas en la categoría de peso wélter y expresó su desconcierto sobre cómo logra dar las 170 libras para sus combates.",
+   "foto": "media/senal-77d5081b6a67.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798459398
+  },
   {
    "id": "senal-9928c048dae9",
    "tipo": "tendencia",
@@ -1847,21 +1862,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798285066
-  },
-  {
-   "id": "senal-3bc7b3feb2f3",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "michigan wolverines football",
-   "texto": "El programa de fútbol americano de los Michigan Wolverines recibió una actualización sobre el reclutamiento del destacado pateador Ryan Jung, quien se ha comprometido con el equipo.",
-   "foto": "media/senal-3bc7b3feb2f3.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.on3.com/teams/michigan-wolverines/news/michigan-recruiting-intel-update-on-elite-kicker-ryan-jung/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798283834
   }
  ]
 }
