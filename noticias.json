@@ -1,6 +1,22 @@
 {
- "actualizado": 1798486653,
+ "actualizado": 1798487192,
  "items": [
+  {
+   "id": "cand-6155",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Love Music comparte un emotivo mensaje musical de Navidad",
+   "texto": "🚨 A special musical gift to celebrate the holiday season. The musical project Love Music released a heartfelt video message to send holiday wishes to their global audience. This festive performance highlights how music connects people during Christmas celebrations around the world. Why holiday music matters is explained through this simple gesture of love and peace.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Global — Dec 24, 2026\n\n🚨 Un regalo musical especial para celebrar las fiestas decembrinas. El proyecto Love Music publicó un emotivo mensaje en video para enviar deseos navideños a su audiencia global. Esta interpretación festiva resalta cómo la música une a las personas durante las celebraciones de Navidad en todo el mundo. Por qué la música navideña es importante se explica a través de este sencillo gesto de amor y paz.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#LoveMusic #Christmas2024 #HolidaySeason #targetaudience #lovestory #christmasmealdeals #brecheandot",
+   "foto": "media/cand-6155.jpg",
+   "video": "",
+   "youtube": "ntIdLdwWsDE",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/ntIdLdwWsDE"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798487192
+  },
   {
    "id": "diario-1371d4b9c70b",
    "tipo": "noticia",
@@ -1841,21 +1857,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1798307389
-  },
-  {
-   "id": "diario-ef4daea0f27a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "FAA modifica rutas de vuelos a Miami por operaciones especiales",
-   "texto": "La Administracion Federal de Aviacion cambio temporalmente las rutas de llegada para vuelos internacionales al Aeropuerto de Miami y otros cuatro aerodromos debido a operaciones especiales no especificadas. Que esto significa para los viajeros es que las aeronaves entrantes deben usar corredores del mar Caribe hasta el sabado por la noche.",
-   "foto": "media/diario-ef4daea0f27a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/26/ee-uu-modifica-rutas-de-llegada-de-vuelos-a-miami/3758971",
-   "seccion": "dominicana",
-   "puntos": 35,
-   "fecha": 1798306158
   }
  ]
 }
