@@ -1,6 +1,21 @@
 {
- "actualizado": 1798485419,
+ "actualizado": 1798486653,
  "items": [
+  {
+   "id": "diario-1371d4b9c70b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Como cuidar tu estomago en Navidad",
+   "texto": "Consejos de salud de Listin Diario explican como la temporada navideña afecta la digestion y como funcionan los buenos habitos alimenticios para prevenir problemas estomacales.",
+   "foto": "media/diario-1371d4b9c70b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/sector-salud/20261228/como-cuidar-estomago-festividades-navidenas_935272.html",
+   "seccion": "dominicana",
+   "puntos": 25,
+   "fecha": 1798486653
+  },
   {
    "id": "diario-8c2e57ebfb42",
    "tipo": "noticia",
@@ -1841,21 +1856,6 @@
    "seccion": "dominicana",
    "puntos": 35,
    "fecha": 1798306158
-  },
-  {
-   "id": "diario-e204d6262893",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "LeBron y Bronny James hacen historia en el primer duelo padre e hijo en la NBA",
-   "texto": "LeBron James y Bronny James se enfrentaron como rivales en la NBA, en el primer duelo padre e hijo de la liga. Mira qué significa esto para la historia del baloncesto.",
-   "foto": "media/diario-e204d6262893.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/26/lebron-y-bronny-james-hacen-historia-al-verse-como-rivales-en-la-nba-2195910/",
-   "seccion": "deportes",
-   "puntos": 50,
-   "fecha": 1798304929
   }
  ]
 }
