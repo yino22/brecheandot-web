@@ -1,6 +1,21 @@
 {
- "actualizado": 1798484905,
+ "actualizado": 1798485419,
  "items": [
+  {
+   "id": "diario-8c2e57ebfb42",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cómo gastar tus tarjetas de regalo navideñas",
+   "texto": "E! News publicó una guía de compras sobre tarjetas de regalo navideñas y cómo usarlas en compras de lujo, explicando qué significa esto para las tendencias de consumo.",
+   "foto": "media/diario-8c2e57ebfb42.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439130/what-to-buy-with-your-holiday-gift-cards-for-a-more-luxurious-2027?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 15,
+   "fecha": 1798485419
+  },
   {
    "id": "cand-6154",
    "tipo": "noticia",
@@ -1841,21 +1856,6 @@
    "seccion": "deportes",
    "puntos": 50,
    "fecha": 1798304929
-  },
-  {
-   "id": "diario-5e3e60dc8fdc",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Feriado de Navidad deja 19 fallecidos en Republica Dominicana",
-   "texto": "El centro de operaciones de emergencia de Republica Dominicana reporto 16 muertes por accidentes de motocicleta y tres en vehiculos livianos en Navidad.",
-   "foto": "media/diario-5e3e60dc8fdc.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/sucesos/2026/12/26/feriado-de-navidad-deja-19-fallecidos-en-republica-dominicana/3758952",
-   "seccion": "dominicana",
-   "puntos": 55,
-   "fecha": 1798303679
   }
  ]
 }
