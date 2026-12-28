@@ -1,6 +1,21 @@
 {
- "actualizado": 1798480287,
+ "actualizado": 1798481680,
  "items": [
+  {
+   "id": "diario-f71c24661630",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Lucero Mijares enseña cómo lucir una blusa blanca con elegancia",
+   "texto": "La celebridad Lucero Mijares compartió sus consejos de estilo sobre la blusa blanca para tendencias de invierno. Te mostramos cómo funciona combinar prendas básicas de forma elegante.",
+   "foto": "media/diario-f71c24661630.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "¡HOLA! Américas",
+   "url_fuente": "https://www.hola.com/us-es/moda/20261228943248/lucero-mijares-clave-lucir-blusa-blanca-forma-mas-elegante-diciembre-2026-enero-2027/",
+   "seccion": "entretenimiento",
+   "puntos": 12,
+   "fecha": 1798481680
+  },
   {
    "id": "diario-ec8a5b640505",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "clima",
    "puntos": 65,
    "fecha": 1798302459
-  },
-  {
-   "id": "diario-cb4ab6f3a59f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Amy Schumer luce trajes de baño en viaje navideño",
-   "texto": "La comediante Amy Schumer lució trajes de baño escotados durante sus vacaciones navideñas tropicales.",
-   "foto": "media/diario-cb4ab6f3a59f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439092/amy-schumer-poses-in-bathing-suit-for-christmas-vacation-with-diane-sawyer?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 15,
-   "fecha": 1798302452
   }
  ]
 }
