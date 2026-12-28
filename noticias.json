@@ -1,6 +1,21 @@
 {
- "actualizado": 1798487887,
+ "actualizado": 1798489116,
  "items": [
+  {
+   "id": "diario-874913e53764",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Rams descartan al WR Davante Adams para Tampa Bay",
+   "texto": "El receptor abierto de los Los Angeles Rams, Davante Adams, no volverá para el partido contra Tampa Bay. Qué significa esto para la estrategia ofensiva del equipo y cómo afecta sus aspiraciones.",
+   "foto": "media/diario-874913e53764.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/deportes/rams-no-esperan-que-el-wr-davante-adams-vuelva-para-juego-clave-en-tampa-bay-b3109285.html",
+   "seccion": "deportes",
+   "puntos": 35,
+   "fecha": 1798489116
+  },
   {
    "id": "diario-37ee7397074f",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "economia",
    "puntos": 65,
    "fecha": 1798309963
-  },
-  {
-   "id": "diario-9042f1a19c3a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "El Nino devasta Latinoamerica: 200 muertos",
-   "texto": "El fenomeno climatico de El Nino provoco al menos 200 muertos, inundaciones y sequias en Paraguay, Ecuador, Bolivia y Peru, afectando la agricultura y la infraestructura. Como te afecta y las consecuencias en la region.",
-   "foto": "media/diario-9042f1a19c3a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/planeta/medioambiente/2026/12/26/el-nino-golpea-a-latinoamerica/3758991",
-   "seccion": "dominicana",
-   "puntos": 85,
-   "fecha": 1798308732
   }
  ]
 }
