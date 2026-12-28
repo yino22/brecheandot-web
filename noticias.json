@@ -1,6 +1,21 @@
 {
- "actualizado": 1798456933,
+ "actualizado": 1798458162,
  "items": [
+  {
+   "id": "senal-9928c048dae9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
+   "texto": "Una serie de nevadas y lluvias sin precedentes en el Himalaya ha incrementado de forma crítica el peligro de avalanches y deslizamientos de tierra en la región de Cachemira.",
+   "foto": "media/senal-9928c048dae9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798458162
+  },
   {
    "id": "senal-f40048e42433",
    "tipo": "tendencia",
@@ -1847,21 +1862,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798283834
-  },
-  {
-   "id": "senal-e0ab9bf632a1",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "philadelphia phillies",
-   "texto": "El ex lanzador de los San Francisco Giants, con una trayectoria de 11 temporadas en la MLB, ha anunciado su retiro oficial del béisbol profesional.",
-   "foto": "media/senal-e0ab9bf632a1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://aroundthefoghorn.com/former-sf-giants-pitcher-announces-retirement-after-11-year-mlb-career-01mamw2j47c6",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798282604
   }
  ]
 }
