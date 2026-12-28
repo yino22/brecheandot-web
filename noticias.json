@@ -1,6 +1,21 @@
 {
- "actualizado": 1798493105,
+ "actualizado": 1798494688,
  "items": [
+  {
+   "id": "diario-b436d9533283",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Carrera San Silvestre adelanta su salida por ola de calor",
+   "texto": "La emblemática carrera de San Silvestre en Brasil modificó su horario de salida debido a una severa ola de calor que afecta al país. Por qué se modificó el evento por las altas temperaturas.",
+   "foto": "media/diario-b436d9533283.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/olimpismo/20261228/carrera-san-silvestre-adelanta-salida-ola-calor-pone-alerta-brasil_935325.html",
+   "seccion": "clima",
+   "puntos": 45,
+   "fecha": 1798494688
+  },
   {
    "id": "diario-875c44dff033",
    "tipo": "noticia",
@@ -1845,21 +1860,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798315590
-  },
-  {
-   "id": "diario-430ab4ced8c4",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Ahorra hasta 70% en ropa deportiva lululemon y Vuori",
-   "texto": "E! News reporta grandes ofertas de hasta 70% de descuento en ropa deportiva de marcas como lululemon, Vuori y Aritzia. Cómo aplican estos descuentos a tus propósitos de año nuevo y cómo te afecta al presupuesto.",
-   "foto": "media/diario-430ab4ced8c4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439093/best-activewear-athleisure-boxing-day-deals-lululemon-aritzia-more?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 15,
-   "fecha": 1798314877
   }
  ]
 }
