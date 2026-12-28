@@ -1,6 +1,23 @@
 {
- "actualizado": 1798455703,
+ "actualizado": 1798456369,
  "items": [
+  {
+   "id": "cand-6152",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Ataque del Ejército de EE.UU. en La Habana: Pánico en las calles de Cuba",
+   "texto": "🚨 Chaos erupts in Havana as the U.S. Army launches an offensive on the Cuban capital. Civilians are seen running for safety in Havana as U.S. Army forces initiate an attack on the city. The move is described as an attempt by Donald Trump to seize control of the nation. Here is why the U.S. military intervention in Cuba is happening now.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 La Habana, Cuba — Dec 28, 2026\n\n🚨 Caos en La Habana tras el inicio de un ataque del Ejército de EE.UU. contra la capital. Habitantes de La Habana escapan entre el pánico ante el inicio de un ataque del Ejército de EE.UU. en la capital cubana. La acción se reporta como un intento de Donald Trump por tomar el poder en la isla. Te contamos por qué el ataque a Cuba está ocurriendo en este momento.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Cuba #Havana #USArmy #CubaNoEsUnaAmenaza #snow #brecheandot",
+   "foto": "media/cand-6152.jpg",
+   "video": "media/cand-6152.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/watch/?v=2407353133002041",
+    "facebook_news": "https://www.facebook.com/reel/1193933836446404/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798456369
+  },
   {
    "id": "senal-deb1a37f7344",
    "tipo": "tendencia",
@@ -1846,21 +1863,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798281377
-  },
-  {
-   "id": "senal-6bc43662809a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "weather tomorrow",
-   "texto": "La peregrinación a Vaishno Devi fue suspendida temporalmente y todos los vuelos hacia y desde Srinagar fueron cancelados debido a las malas condiciones meteorológicas.",
-   "foto": "media/senal-6bc43662809a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (Rep. Dom.)",
-   "url_fuente": "https://www.indiatvnews.com/jammu-and-kashmir/vaishno-devi-yatra-suspended-until-further-notice-all-flights-to-and-from-srinagar-cancelled-2026-12-26-1062898",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798280147
   }
  ]
 }
