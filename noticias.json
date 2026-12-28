@@ -1,6 +1,21 @@
 {
- "actualizado": 1798463096,
+ "actualizado": 1798464330,
  "items": [
+  {
+   "id": "diario-fc18e7ee558e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Concejo de NYC enfocado en asequibilidad para 2027",
+   "texto": "La presidenta del Concejo Municipal de Nueva York, Julie Menin, y el lider de la mayoria, Shaun Abreu, discutieron la asequibilidad en la ciudad y los retos futuros, explicando como afecta a los residentes locales.",
+   "foto": "media/diario-fc18e7ee558e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/28/julie-menin-estamos-comprometidos-con-la-asequibilidad/",
+   "seccion": "nueva-york",
+   "puntos": 15,
+   "fecha": 1798464330
+  },
   {
    "id": "senal-861a852a76ce",
    "tipo": "tendencia",
@@ -1847,21 +1862,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798289981
-  },
-  {
-   "id": "senal-d0aa23a60454",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "fox & friends",
-   "texto": "Durante una aparición en el programa Fox & Friends, Santa Claus afirmó haber entregado regalos a 700 millones de niños en 400 millones de hogares.",
-   "foto": "media/senal-d0aa23a60454.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/video/6410190258112",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798288753
   }
  ]
 }
