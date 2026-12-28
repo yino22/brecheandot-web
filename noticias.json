@@ -1,6 +1,21 @@
 {
- "actualizado": 1798452014,
+ "actualizado": 1798453243,
  "items": [
+  {
+   "id": "senal-531221d8bc56",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "covid symptoms",
+   "texto": "La nueva variante PJ.2.1 «Perijove» de COVID-19 se ha convertido en la cepa dominante en Estados Unidos, lo que ha generado un aumento en las consultas sobre sus síntomas característicos.",
+   "foto": "media/senal-531221d8bc56.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798453243
+  },
   {
    "id": "senal-d54962a63507",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798277684
-  },
-  {
-   "id": "senal-114587138104",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "x-men",
-   "texto": "Un actor de 'Avengers: Doomsday' compartió su experiencia emocional al trabajar junto a leyendas de los X-Men en el set de filmación.",
-   "foto": "media/senal-114587138104.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-star-opens-emotional-170016427.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798276453
   }
  ]
 }
