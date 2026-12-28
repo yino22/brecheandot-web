@@ -1,6 +1,21 @@
 {
- "actualizado": 1798444635,
+ "actualizado": 1798445865,
  "items": [
+  {
+   "id": "senal-d79e1ce69349",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "美国 古巴",
+   "texto": "El presidente electo de Estados Unidos, Donald Trump, afirmó que su país ha lanzado un ataque contra Cuba, en medio de crecientes tensiones bilaterales.",
+   "foto": "media/senal-d79e1ce69349.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/simp",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798445865
+  },
   {
    "id": "senal-772fee1e585c",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798270313
-  },
-  {
-   "id": "senal-1c2324452629",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "martin short",
-   "texto": "El actor Martin Short reveló en una reciente entrevista que existe un alimento específico que se niega rotundamente a consumir, incluso bajo la tentación de recibir una suma de diez mil dólares.",
-   "foto": "media/senal-1c2324452629.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.allrecipes.com/martin-short-raw-tomatoes-12393119",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798269076
   }
  ]
 }
