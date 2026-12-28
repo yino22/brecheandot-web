@@ -1,6 +1,21 @@
 {
- "actualizado": 1798494688,
+ "actualizado": 1798495670,
  "items": [
+  {
+   "id": "diario-5446054732a4",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "MrBeast revela cuánto ganó tras 1.000 millones de vistas",
+   "texto": "El YouTuber Jimmy Donaldson, conocido como MrBeast, compartió sus ganancias después de que uno de sus videos de gran producción superara los mil millones de reproducciones. Descubre cómo funciona la monetización de YouTube y qué significa esto para los creadores.",
+   "foto": "media/diario-5446054732a4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439139/mrbeast-reveals-money-made-on-youtube-from-first-video-with-1-billion-views?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 65,
+   "fecha": 1798495670
+  },
   {
    "id": "diario-b436d9533283",
    "tipo": "noticia",
@@ -1844,22 +1859,6 @@
    "seccion": "deportes",
    "puntos": 45,
    "fecha": 1798316105
-  },
-  {
-   "id": "cand-6131",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Deslizamiento cierra la Pacific Coast Highway en Malibu",
-   "texto": "🚨 A major landslide has shut down part of the Pacific Coast Highway. A landslide has closed a portion of the Pacific Coast Highway between Malibu and Ventura, cutting off traffic indefinitely. No one was injured in the incident. Authorities warn that the road will remain closed for an extended time period.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Malibu, United States — Dec 25, 2026\n\n🚨 Un importante deslizamiento cerró parte de la Pacific Coast Highway. Un deslizamiento de tierra cerró un tramo de la Pacific Coast Highway entre Malibu y Ventura, interrumpiendo el tráfico de forma indefinida. No se reportaron personas heridas en el incidente. Las autoridades advierten que la vía permanecerá cerrada durante un período prolongado.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Malibu #California #brecheandot",
-   "foto": "media/cand-6131.jpg",
-   "video": "media/cand-6131.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhbLJ5BgVG_/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798315590
   }
  ]
 }
