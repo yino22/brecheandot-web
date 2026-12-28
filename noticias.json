@@ -1,6 +1,21 @@
 {
- "actualizado": 1798454472,
+ "actualizado": 1798455703,
  "items": [
+  {
+   "id": "senal-deb1a37f7344",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "notam",
+   "texto": "Fuerzas de Estados Unidos llevaron a cabo ataques contra Cuba dirigidos específicamente a su programa de misiles y drones.",
+   "foto": "media/senal-deb1a37f7344.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.huffpost.com/entry/us-attacks-cuba_n_6b3211c3e4b08ac84095df87",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798455703
+  },
   {
    "id": "senal-43e671bdb82a",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798280147
-  },
-  {
-   "id": "senal-fd3a2682e44b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "tiempo de mañana",
-   "texto": "Una vaguada afectará las condiciones meteorológicas del país con lluvias y ráfagas de viento en diferentes provincias.",
-   "foto": "media/senal-fd3a2682e44b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (Rep. Dom.)",
-   "url_fuente": "https://elnacional.com.do/nacionales/vaguada-provocara-lluvias-rafagas-viento-provincias_589665.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798278915
   }
  ]
 }
