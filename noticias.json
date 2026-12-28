@@ -1,6 +1,21 @@
 {
- "actualizado": 1798449554,
+ "actualizado": 1798450786,
  "items": [
+  {
+   "id": "senal-40e31018e68d",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "venezuela",
+   "texto": "El jurista y académico Allan Brewer Carías regresó a Venezuela tras más de veinte años de exilio, convirtiéndose en un acontecimiento clave en el contexto de la transición política del país.",
+   "foto": "media/senal-40e31018e68d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.elnacional.com/2026/12/el-regreso-de-brewer-carias-a-venezuela-un-simbolo-de-la-transicion-tras-dos-decadas-de-exilio/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798450786
+  },
   {
    "id": "senal-5f22abe5db14",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798275224
-  },
-  {
-   "id": "senal-4d71e4581ab4",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "ascendia online codes",
-   "texto": "Se han publicado nuevos códigos de descuento y bonificaciones digitales para la plataforma Ascendia Online correspondientes al mes de diciembre de 2026.",
-   "foto": "media/senal-4d71e4581ab4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://beebom.com/ascendia-online-codes/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798273996
   }
  ]
 }
