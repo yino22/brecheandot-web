@@ -1,6 +1,21 @@
 {
- "actualizado": 1798464330,
+ "actualizado": 1798466427,
  "items": [
+  {
+   "id": "diario-228303bcb338",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Futuros de Wall Street caen tras anuncio de Trump de ataque a Cuba y ley de chips",
+   "texto": "Los futuros del Nasdaq-100 bajaron un 1.2% tras el anuncio de Donald Trump sobre un ataque a Cuba y cambios en la ley de chips de IA. Descubre qué significa esto para las acciones de Nvidia y Micron ante la incertidumbre en el sector tecnológico.",
+   "foto": "media/diario-228303bcb338.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Yahoo Finanzas",
+   "url_fuente": "https://www.comercio.tv/p/futuros-wall-street-28-diciembre-cuba-chips?.tsrc=rss",
+   "seccion": "economia",
+   "puntos": 85,
+   "fecha": 1798466427
+  },
   {
    "id": "diario-fc18e7ee558e",
    "tipo": "noticia",
@@ -1847,21 +1862,6 @@
    "seccion": "clima",
    "puntos": 35,
    "fecha": 1798291211
-  },
-  {
-   "id": "senal-ed587a19000a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "isabel may",
-   "texto": "La actriz Isabel May, protagonista de 'Mr. Irrelevant', reveló que encontró una mentora en Jennifer Lopez. Ambas comparten experiencias en la industria del entretenimiento.",
-   "foto": "media/senal-ed587a19000a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/interviews/article/mr-irrelevant-star-isabel-may-says-she-found-a-mentor-in-jennifer-lopez-123000542.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798289981
   }
  ]
 }
