@@ -1,6 +1,21 @@
 {
- "actualizado": 1798460632,
+ "actualizado": 1798461861,
  "items": [
+  {
+   "id": "senal-1b3370908de2",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "49ers loss impacts detroit lions",
+   "texto": "La derrota de los 49ers de San Francisco ante los Chiefs de Kansas City altera la lucha directa por el primer puesto y la ventaja de localía en la conferencia NFC.",
+   "foto": "media/senal-1b3370908de2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/nfl/articles/49ers-loss-chiefs-means-chances-120432733.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798461861
+  },
   {
    "id": "senal-afb067e9da27",
    "tipo": "tendencia",
@@ -1847,21 +1862,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798287522
-  },
-  {
-   "id": "senal-7f28e0f27142",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "aston villa vs leeds",
-   "texto": "El Aston Villa y el Leeds United se enfrentan en un nuevo partido de la Premier League, con expectativas altas sobre las alineaciones y las estadísticas previas al encuentro.",
-   "foto": "media/senal-7f28e0f27142.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/sport/football/live/cwkggn2xvxzxt",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798286293
   }
  ]
 }
