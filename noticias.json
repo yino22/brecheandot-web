@@ -1,6 +1,21 @@
 {
- "actualizado": 1798461861,
+ "actualizado": 1798463096,
  "items": [
+  {
+   "id": "senal-861a852a76ce",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "rwanda",
+   "texto": "Ruanda ha implementado nuevas normativas destinadas a fortalecer la protección de la salud vegetal en el país.",
+   "foto": "media/senal-861a852a76ce.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.newtimes.co.rw/article/41520/news/agriculture/five-things-to-know-about-rwandas-new-plant-health-protection-rules",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798463096
+  },
   {
    "id": "senal-1b3370908de2",
    "tipo": "tendencia",
@@ -1847,21 +1862,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798288753
-  },
-  {
-   "id": "senal-c5ffbd90d23f",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "guy ritchie",
-   "texto": "Amazon ha asegurado un acuerdo para producir una nueva serie de ocho episodios basada en una clásica franquicia bajo la dirección de Guy Ritchie.",
-   "foto": "media/senal-c5ffbd90d23f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://movieweb.com/young-sherlock-guy-ritchie-stream-prime-video-hit-2026/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798287522
   }
  ]
 }
