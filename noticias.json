@@ -1,6 +1,21 @@
 {
- "actualizado": 1798431203,
+ "actualizado": 1798434740,
  "items": [
+  {
+   "id": "senal-e7fb5e258ba2",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "jaguars nfl standings",
+   "texto": "Los Denver Broncos aseguraron su clasificación a los playoffs de la temporada 2026-27 de la NFL, lo que provocó una actualización en el panorama de la tabla de posiciones y el cuadro de la postemporada.",
+   "foto": "media/senal-e7fb5e258ba2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://bleacherreport.com/articles/25545753-updated-2026-27-nfl-playoffs-bracket-picture-and-standings-after-bo-nix-broncos-clinch-berth",
+   "seccion": "deportes",
+   "puntos": null,
+   "fecha": 1798434740
+  },
   {
    "id": "cand-6151",
    "tipo": "noticia",
@@ -1850,21 +1865,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798234591
-  },
-  {
-   "id": "diario-b8b6a30e789b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nueva York enfrenta riesgos de recesión y bajas reservas",
-   "texto": "Nueva York enfrenta riesgo de recesión y falta de reservas por el impacto de la inteligencia artificial en los empleos. Qué significa esto para la economía local.",
-   "foto": "media/diario-b8b6a30e789b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/25/nueva-york-enfrenta-riesgo-de-recesion-y-falta-de-reservas-para-afrontar-una-crisis-economica/",
-   "seccion": "nueva-york",
-   "puntos": 45,
-   "fecha": 1798233535
   }
  ]
 }
