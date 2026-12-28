@@ -1,6 +1,21 @@
 {
- "actualizado": 1798487369,
+ "actualizado": 1798487887,
  "items": [
+  {
+   "id": "diario-37ee7397074f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Rubio advierte que EE. UU. no tolerará amenazas desde Cuba",
+   "texto": "Marco Rubio sostuvo que EE. UU. no tolerará amenazas a su seguridad nacional desde Cuba y defendió la acción de Donald Trump. Por qué esto importa para las relaciones bilaterales y la política exterior.",
+   "foto": "media/diario-37ee7397074f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/estados-unidos/2026/12/28/rubio-dice-que-ee-uu-no-tolerara-amenazas-desde-cuba-2196794/",
+   "seccion": "dominicana",
+   "puntos": 52,
+   "fecha": 1798487887
+  },
   {
    "id": "cand-6155",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "dominicana",
    "puntos": 85,
    "fecha": 1798308732
-  },
-  {
-   "id": "diario-4a7f2cf22d04",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Kailyn Lowry revela su sorpresivo y bajo sueldo en Teen Mom",
-   "texto": "La estrella de reality Kailyn Lowry compartió que ganó solo $5,000 antes de impuestos en 16 and Pregnant de MTV en 2010, explicando cómo funcionaban los pagos iniciales.",
-   "foto": "media/diario-4a7f2cf22d04.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439097/kailyn-lowry-reveals-teen-mom-16-and-pregnant-paychecks?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1798307389
   }
  ]
 }
