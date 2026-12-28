@@ -1,6 +1,21 @@
 {
- "actualizado": 1798479053,
+ "actualizado": 1798480287,
  "items": [
+  {
+   "id": "diario-ec8a5b640505",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Latinoamérica reacciona a operación militar de EEUU en Cuba",
+   "texto": "Acción militar de EEUU en Cuba genera debate en Latinoamérica, alterando la política regional y planteando interrogantes sobre qué significa esto para la estabilidad regional.",
+   "foto": "media/diario-ec8a5b640505.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/las-mundiales/20261228/latinoamerica-estupor-apoyo-operacion-militar-eeuu-cuba_935297.html",
+   "seccion": "dominicana",
+   "puntos": 85,
+   "fecha": 1798480287
+  },
   {
    "id": "diario-7451b1a9c7eb",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "entretenimiento",
    "puntos": 15,
    "fecha": 1798302452
-  },
-  {
-   "id": "diario-78c7e1f77f79",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Rebajas del Boxing Day: Mejores Ofertas en Belleza y Moda",
-   "texto": "Las rebajas del Boxing Day y descuentos de fin de anio ofrecen ofertas en belleza, moda y hogar. Descubre cómo funcionan estas promociones para estirar tus tarjetas de regalo navideñas.",
-   "foto": "media/diario-78c7e1f77f79.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1438790/everything-to-know-about-boxing-day-2026-best-deals-sales-to-shop?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 25,
-   "fecha": 1798301222
   }
  ]
 }
