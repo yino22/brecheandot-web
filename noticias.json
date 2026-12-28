@@ -1,6 +1,21 @@
 {
- "actualizado": 1798456550,
+ "actualizado": 1798456933,
  "items": [
+  {
+   "id": "senal-f40048e42433",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "state of emergency nj",
+   "texto": "Una fuerte tormenta de tipo 'nor'easter' se aproxima durante la noche y amenaza con complicar severamente los desplazamientos y el tráfico en Nueva Jersey para el lunes.",
+   "foto": "media/senal-f40048e42433.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.nbcnewyork.com/news/local/nyc-sunday-noreaster-flood-watch-wind-gusts/6588891/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798456933
+  },
   {
    "id": "cand-6152",
    "tipo": "noticia",
@@ -1847,21 +1862,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798282604
-  },
-  {
-   "id": "senal-7877e4d4861d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "warriors - nuggets",
-   "texto": "Los Golden State Warriors sufrieron una derrota ante los Denver Nuggets durante el partido disputado en el día de Navidad.",
-   "foto": "media/senal-7877e4d4861d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (Rep. Dom.)",
-   "url_fuente": "https://www.nba.com/warriors/news/gameday-recap-20261225",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798281377
   }
  ]
 }
