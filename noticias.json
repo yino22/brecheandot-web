@@ -1,6 +1,21 @@
 {
- "actualizado": 1798477795,
+ "actualizado": 1798479053,
  "items": [
+  {
+   "id": "diario-7451b1a9c7eb",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Kim Kardashian y Foodgod se reúnen en foto rara",
+   "texto": "Kim Kardashian y Jonathan Foodgod Cheban posaron juntos en una foto rara, meses después de aclarar los rumores sobre un distanciamiento.",
+   "foto": "media/diario-7451b1a9c7eb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439125/kim-kardashian-jonathan-foodgod-cheban-pose-in-rare-photo?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 25,
+   "fecha": 1798479053
+  },
   {
    "id": "diario-da46dbce6e17",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "entretenimiento",
    "puntos": 25,
    "fecha": 1798301222
-  },
-  {
-   "id": "diario-9f15858db706",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Familia de NY muere en accidente tras la liberación de su hijo exonerado",
-   "texto": "Integrantes de una familia de Nueva York fallecieron en un accidente automovilístico poco después de celebrar la liberación de su hijo, liberado tras una acusación falsa. Las autoridades investigan los detalles del fatal accidente en Nueva York.",
-   "foto": "media/diario-9f15858db706.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/familia-nueva-york-muere-accidente-liberacion-hijo-acusado-violacion-rcna616441",
-   "seccion": "nueva-york",
-   "puntos": 72,
-   "fecha": 1798299994
   }
  ]
 }
