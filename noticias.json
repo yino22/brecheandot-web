@@ -1,6 +1,21 @@
 {
- "actualizado": 1798482913,
+ "actualizado": 1798484147,
  "items": [
+  {
+   "id": "diario-88752af17a0d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Alerta de viaje en NY por tormenta invernal e inundaciones",
+   "texto": "Una nueva tormenta invernal en Nueva York y Nueva Jersey provoca retrasos en vuelos e inundaciones costeras. Aquí te contamos cómo te afecta hoy.",
+   "foto": "media/diario-88752af17a0d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/28/nueva-york-emite-alerta-de-viaje-por-segunda-tormenta-invernal-lluvias-fuertes-vientos-e-inundaciones/",
+   "seccion": "clima",
+   "puntos": 65,
+   "fecha": 1798484146
+  },
   {
    "id": "diario-50ac3d2b568e",
    "tipo": "noticia",
@@ -1840,22 +1855,6 @@
    "seccion": "general",
    "puntos": 75,
    "fecha": 1798302760
-  },
-  {
-   "id": "cand-6138",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Lluvias y deslizamientos mortales golpean Ecuador en labores de rescate",
-   "texto": "🚨 Emergency teams are racing against time to find survivors. Rescuers search for survivors in Ecuador following deadly landslides caused by heavy rainfall. Search and rescue operations continue in the affected areas.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Ecuador — Dec 26, 2026\n\n🚨 Equipos de emergencia luchan contra el tiempo para hallar sobrevivientes. Rescatistas buscan sobrevivientes en Ecuador tras mortales deslizamientos causados por fuertes lluvias. Las operaciones de rescate continúan en las zonas afectadas.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ecuador #Landslides #brecheandot",
-   "foto": "media/cand-6138.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/DhayKgsoKSL/"
-   },
-   "seccion": "clima",
-   "puntos": 75,
-   "fecha": 1798302525
   }
  ]
 }
