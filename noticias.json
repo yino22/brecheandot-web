@@ -1,6 +1,21 @@
 {
- "actualizado": 1798476555,
+ "actualizado": 1798477795,
  "items": [
+  {
+   "id": "diario-da46dbce6e17",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Marilee Fiebig rompe el silencio sobre su boda con Andrew Shue",
+   "texto": "Marilee Fiebig rompió el silencio sobre su matrimonio con Andrew Shue, ex esposo de Amy Robach, explicando qué significa esto para su familia.",
+   "foto": "media/diario-da46dbce6e17.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439128/marilee-fiebig-breaks-silence-on-marriage-with-andrew-shue?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798477795
+  },
   {
    "id": "diario-d90ab100c1ba",
    "tipo": "noticia",
@@ -1842,21 +1857,6 @@
    "seccion": "nueva-york",
    "puntos": 72,
    "fecha": 1798299994
-  },
-  {
-   "id": "diario-b949670ad60c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Revelan secretos de la película The Holiday",
-   "texto": "E! News comparte secretos detrás de cámaras de la comedia romántica The Holiday de 2006 protagonizada por Cameron Diaz y Kate Winslet, explicando por qué sigue siendo una favorita navideña.",
-   "foto": "media/diario-b949670ad60c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1312613/were-staging-a-meet-cute-between-you-and-these-15-secrets-about-the-holiday?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 15,
-   "fecha": 1798298605
   }
  ]
 }
