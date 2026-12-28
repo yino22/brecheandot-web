@@ -1,6 +1,21 @@
 {
- "actualizado": 1798439660,
+ "actualizado": 1798440890,
  "items": [
+  {
+   "id": "senal-162804e56325",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "sam elliott",
+   "texto": "El actor Sam Elliott destacó su experiencia al montar un caballo de paso fino en una miniserie del género del oeste de los años ochenta.",
+   "foto": "media/senal-162804e56325.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.tvline.com/2353770/sam-elliott-forgotten-80s-western-miniseries-wild-times/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798440890
+  },
   {
    "id": "senal-cca759b1df9b",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798265383
-  },
-  {
-   "id": "senal-071de0ff0eeb",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "charles bassey",
-   "texto": "Analistas y seguidores señalan que Steve Kerr y los Golden State Warriors ya no tienen justificación para no incluir a Charles Bassey en el quinteto inicial. El rendimiento del jugador genera presión sobre el cuerpo técnico para darle mayor protagonismo en el equipo.",
-   "foto": "media/senal-071de0ff0eeb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://bluemanhoop.com/steve-kerr-warriors-out-excuses-not-start-charles-bassey",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798264153
   }
  ]
 }
