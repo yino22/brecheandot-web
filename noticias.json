@@ -1,6 +1,21 @@
 {
- "actualizado": 1798453243,
+ "actualizado": 1798454472,
  "items": [
+  {
+   "id": "senal-43e671bdb82a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "cobalt in cuba",
+   "texto": "La congresista Marjorie Taylor Greene cuestionó al expresidente Donald Trump respecto a su postura sobre Cuba, preguntando qué sucedió con la política de 'Estados Unidos Primero'.",
+   "foto": "media/senal-43e671bdb82a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/mtg-hits-trump-serious-questions-144457002.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798454472
+  },
   {
    "id": "senal-531221d8bc56",
    "tipo": "tendencia",
@@ -1846,21 +1861,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798278915
-  },
-  {
-   "id": "senal-2b8a25d8936d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "yadier molina",
-   "texto": "El exreceptor de Grandes Ligas Yadier Molina denunció haber recibido amenazas de muerte tras el incidente en el que un jugador de su equipo propinó un pelotazo a Jackson Chourio durante un partido de la Liga Venezolana de Béisbol Profesional.",
-   "foto": "media/senal-2b8a25d8936d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (Rep. Dom.)",
-   "url_fuente": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/yadier-molina-denuncia-amenazas-de-muerte-tras-polemica-del-pelotazo/3758274",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798277684
   }
  ]
 }
