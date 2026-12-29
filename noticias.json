@@ -1,6 +1,21 @@
 {
- "actualizado": 1798542345,
+ "actualizado": 1798543574,
  "items": [
+  {
+   "id": "senal-7a1a94084ce7",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "marilee fiebig",
+   "texto": "Marilee Fiebig, la exesposa de TJ Holmes, ha roto el silencio para hablar públicamente sobre su romance con Andrew Shue, el esposo de Amy Robach.",
+   "foto": "media/senal-7a1a94084ce7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.newsbreak.com/daily-mail-560402/5095474206529-tj-holmes-ex-wife-breaks-silence-on-her-romance-with-amy-robach-s-husband",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798543574
+  },
   {
    "id": "senal-96f3a001f712",
    "tipo": "tendencia",
@@ -1834,21 +1849,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798362540
-  },
-  {
-   "id": "senal-babbd2ade694",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "the rookie",
-   "texto": "El próximo spin-off de la serie 'The Rookie' ha sido anunciado oficialmente para corregir un problema importante que ha afectado a la franquicia televisiva.",
-   "foto": "media/senal-babbd2ade694.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://collider.com/the-rookie-north-fixing-problem-feds-spin-off/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798361371
   }
  ]
 }
