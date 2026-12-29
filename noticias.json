@@ -1,6 +1,25 @@
 {
- "actualizado": 1798559871,
+ "actualizado": 1798561025,
  "items": [
+  {
+   "id": "cand-6161",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "FAA suspende vuelos a Miami por amenaza de bomba",
+   "texto": "🚨 Hundreds of flights to Miami were temporarily grounded after a bomb threat on an Air France plane. The Federal Aviation Administration ordered the temporary halt of flights heading to Miami International Airport following a security alert on an Air France flight that safely landed this Monday. Law enforcement agencies deployed a massive police response to secure the area and investigate the potential explosive device. This security measure highlights how airport security protocols are activated to handle potential threats in major aviation hubs.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Miami, Estados Unidos — Dec 29, 2026\n\n🚨 Cientos de vuelos hacia Miami fueron detenidos temporalmente tras una amenaza de bomba en un avión de Air France. La Administración Federal de Aviación ordenó detener temporalmente los vuelos con destino al Aeropuerto Internacional de Miami tras una alerta de seguridad en un avión de Air France que aterrizó este lunes. Las autoridades desplegaron un amplio operativo policial para asegurar la zona e investigar la posible amenaza de bomba. Esta medida muestra cómo funcionan los protocolos de seguridad aeroportuaria ante alertas en terminales aéreas principales.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Miami #AirFrance #snow #brecheandot",
+   "foto": "media/cand-6161.jpg",
+   "video": "media/cand-6161.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1937565287245094/",
+    "facebook_news": "https://www.facebook.com/reel/2226246381601907/",
+    "instagram": "https://www.instagram.com/reel/Dhie8GyBRec/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724759435851091213"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798561025
+  },
   {
    "id": "diario-2db932f3930f",
    "tipo": "noticia",
@@ -1833,21 +1852,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798378703
-  },
-  {
-   "id": "diario-3fe1bb4f0261",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Millones enfrentan otra gran tormenta invernal en EE.UU.",
-   "texto": "Una nueva tormenta invernal trae fuertes nevadas, lluvias y riesgo de inundaciones en la costa este de EE.UU. hasta el martes, afectando a millones de residentes. Cómo esto afecta los viajes y la infraestructura local es clave.",
-   "foto": "media/diario-3fe1bb4f0261.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/estados-unidos/2026/12/27/nueva-tormenta-invernal-en-ee-uu-amenaza-la-costa-este-hasta-el-martes-2196108/",
-   "seccion": "clima",
-   "puntos": 75,
-   "fecha": 1798377458
   }
  ]
 }
