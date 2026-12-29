@@ -1,23 +1,20 @@
 {
- "actualizado": 1798563753,
+ "actualizado": 1798563962,
  "items": [
   {
-   "id": "cand-6162",
+   "id": "diario-103ee3b5ae62",
    "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Tiroteo en templo sij de California deja un muerto y cinco heridos",
-   "texto": "🚨 A tragic shooting at a California Sikh temple has shaken the community. One person was killed and five others were injured following a shooting at a Sikh temple in California. Authorities are investigating the incident as details emerge regarding public safety and community impact.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 California, Estados Unidos — Dec 29, 2026\n\n🚨 Un trágico tiroteo en un templo sij de California sacude a la comunidad. Una persona murió y otras cinco resultaron heridas tras un tiroteo en un templo sij en California. Las autoridades investigan el incidente mientras surgen detalles sobre la seguridad pública y el impacto en la comunidad.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #California #SikhTemple #snow #brecheandot",
-   "foto": "media/cand-6162.jpg",
+   "origen": "diario",
+   "titular": "La semana 16 de la NFL trae 5 días seguidos de partidos y polémica arbitral",
+   "texto": "El calendario de la semana 16 de la NFL incluye partidos durante cinco días consecutivos mientras los equipos buscan su pase a los playoffs entre arbitrajes polémicos. Te explicamos qué significa esto para la clasificación a la postemporada.",
+   "foto": "media/diario-103ee3b5ae62.jpg",
    "video": "",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/935239359665460_122154031815142846",
-    "facebook_news": "https://www.facebook.com/1538690892652132_122115702075569228",
-    "instagram": "https://www.instagram.com/p/DhikPUaju7c/"
-   },
-   "seccion": "general",
-   "puntos": 75,
-   "fecha": 1798563753
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/deportes/la-semana-16-trae-5-dias-seguidos-de-nfl-fallos-arbitrales-y-decisiones-clave-b3109687.html",
+   "seccion": "deportes",
+   "puntos": 32,
+   "fecha": 1798563962
   },
   {
    "id": "diario-826994701fb3",
