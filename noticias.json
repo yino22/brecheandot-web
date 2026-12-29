@@ -1,6 +1,21 @@
 {
- "actualizado": 1798572367,
+ "actualizado": 1798573737,
  "items": [
+  {
+   "id": "diario-f0bb2edb9e2d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cómo reaccionó Wall Street y el S&P 500 ante conflictos militares históricos",
+   "texto": "Bloomberg Línea analiza el comportamiento de Wall Street y el S&P 500 durante crisis geopolíticas, explicando cómo te afecta en las inversiones y los mercados.",
+   "foto": "media/diario-f0bb2edb9e2d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/wall-street-tras-el-ataque-a-cuba-como-reacciono-el-sp-500-ante-nueve-conflictos-militares/",
+   "seccion": "economia",
+   "puntos": 45,
+   "fecha": 1798573737
+  },
   {
    "id": "diario-6ad335b1aaac",
    "tipo": "noticia",
@@ -1831,25 +1846,6 @@
    "seccion": "deportes",
    "puntos": 20,
    "fecha": 1798388963
-  },
-  {
-   "id": "cand-6149",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Guardia Nacional Desplegada en Texas",
-   "texto": "🚨 Texas Governor Greg Abbott just deployed 5,000 National Guard troops. Governor Greg Abbott has deployed 5,000 National Guard troops to Texas, stating that the state will not tolerate lawlessness. This deployment involves military personnel securing key areas within the state. Why Abbott took this action involves rising security concerns and border enforcement measures.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Texas, Estados Unidos — Dec 27, 2026\n\n🚨 El gobernador de Texas, Greg Abbott, acaba de desplegar 5.000 soldados de la Guardia Nacional. El gobernador Greg Abbott ha desplegado 5.000 soldados de la Guardia Nacional en Texas, afirmando que el estado no tolerará la ilegalidad. Este despliegue involucra a personal militar asegurando áreas clave dentro de la región. Por qué Abbott tomó esta medida se debe al aumento de las preocupaciones de seguridad y las medidas de control.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Texas #NationalGuard #GregAbbott #unitedstates #brecheandot",
-   "foto": "media/cand-6149.jpg",
-   "video": "media/cand-6149.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1662023221687782/",
-    "facebook_news": "https://www.facebook.com/reel/2319676878817057/",
-    "instagram": "https://www.instagram.com/reel/DhdUjvLp5OV/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724015260784528653"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798387818
   }
  ]
 }
