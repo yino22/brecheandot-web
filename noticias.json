@@ -1,6 +1,21 @@
 {
- "actualizado": 1798557202,
+ "actualizado": 1798558637,
  "items": [
+  {
+   "id": "diario-2361e0c8564e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Wall Street opera plano tras tensiones con China y minutas de la Fed",
+   "texto": "La bolsa de Wall Street registró pocos cambios mientras inversores evalúan restricciones de chips a China y riesgos geopolíticos. Descubre qué significa esto para la economía a la espera de las minutas de la Reserva Federal.",
+   "foto": "media/diario-2361e0c8564e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/wall-street-opera-con-pocos-cambios-tras-ataque-a-cuba-y-tensiones-comerciales-con-china/",
+   "seccion": "economia",
+   "puntos": 40,
+   "fecha": 1798558636
+  },
   {
    "id": "diario-035031ee20ce",
    "tipo": "noticia",
@@ -1833,21 +1848,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798376229
-  },
-  {
-   "id": "senal-c3238d60e026",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "new york lottery",
-   "texto": "Se han anunciado los números ganadores de los sorteos de la Lotería de Nueva York, incluyendo NY Lotto, Win 4 y Take 5, correspondientes al sábado 26 de diciembre.",
-   "foto": "media/senal-c3238d60e026.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/news/articles/ny-lotto-win-4-5-040101658.html",
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1798374997
   }
  ]
 }
