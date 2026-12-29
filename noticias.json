@@ -1,6 +1,21 @@
 {
- "actualizado": 1798577580,
+ "actualizado": 1798578809,
  "items": [
+  {
+   "id": "diario-0fb0fd308f9d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Times Square revela la Constellation Ball para 2027",
+   "texto": "Times Square reveló el nuevo diseño de cristal Waterford de la Constellation Ball para la Nochevieja 2027, inspirado en la conexión humana. Descubre cómo funciona la icónica celebración de Nueva York y qué significa esto para la cuenta regresiva.",
+   "foto": "media/diario-0fb0fd308f9d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/29/times-square-revelo-la-constelation-ball-para-recibir-2027-asi-sera-su-diseno/",
+   "seccion": "nueva-york",
+   "puntos": 35,
+   "fecha": 1798578808
+  },
   {
    "id": "diario-faf6971d45ae",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "deportes",
    "puntos": 45,
    "fecha": 1798393634
-  },
-  {
-   "id": "diario-e35700a19163",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Policia retiene mas de 400 motocicletas en Barahona",
-   "texto": "La policia dominicana y la Digesett retuvieron mas de 400 motocicletas en Barahona durante operativos de control de transito por circular de forma irregular.",
-   "foto": "media/diario-e35700a19163.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/pais/nacional/2026/12/27/direccion-sur-pn-retiene-400-motocicletas-en-barahona-2196198/",
-   "seccion": "dominicana",
-   "puntos": 25,
-   "fecha": 1798392403
   }
  ]
 }
