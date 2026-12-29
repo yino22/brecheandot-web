@@ -1,6 +1,21 @@
 {
- "actualizado": 1798567737,
+ "actualizado": 1798568118,
  "items": [
+  {
+   "id": "diario-07d7c498dac2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Guionista de King of Queens critica a Kevin James",
+   "texto": "La exguionista de King of Queens Michelle Nader reveló por qué trabajar en la clásica comedia de CBS con Kevin James fue una experiencia terrible. Por qué la exguionista de King of Queens Michelle Nader calificó el programa como una pesadilla.",
+   "foto": "media/diario-07d7c498dac2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Us Weekly",
+   "url_fuente": "https://www.usmagazine.com/entertainment/news/king-of-queens-writer-did-not-get-along-with-kevin-james/",
+   "seccion": "nueva-york",
+   "puntos": 35,
+   "fecha": 1798568118
+  },
   {
    "id": "cand-6163",
    "tipo": "noticia",
@@ -1835,21 +1850,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1798384995
-  },
-  {
-   "id": "diario-43ba8831b8cb",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere a los 79 años Tatiana Tarásova, legendaria entrenadora rusa",
-   "texto": "Murió Tatiana Tarásova, entrenadora de patinaje artístico cuyos pupilos ganaron siete medallas de oro olímpicas. Busca Tatiana Tarásova fallecimiento y patinaje sobre hielo.",
-   "foto": "media/diario-43ba8831b8cb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/mas-deportes/2026/12/27/muere-tatiana-tarasova-leyenda-del-patinaje-ruso-a-los-79-anos-2196148/",
-   "seccion": "deportes",
-   "puntos": 55,
-   "fecha": 1798383766
   }
  ]
 }
