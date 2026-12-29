@@ -1,6 +1,21 @@
 {
- "actualizado": 1798537420,
+ "actualizado": 1798538651,
  "items": [
+  {
+   "id": "senal-fb099dbea4ab",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "mona kimura",
+   "texto": "Mona Kimura y SAHO cumplieron con el pesaje oficial previo a su combate por el campeonato de peso mosca de K-1.",
+   "foto": "media/senal-fb099dbea4ab.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://bvmsports.com/2026/12/28/mona-kimura-saho-make-weight-for-k-1-flyweight-title-fight/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798538651
+  },
   {
    "id": "senal-4f62234dfd7a",
    "tipo": "tendencia",
@@ -1826,21 +1841,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798355227
-  },
-  {
-   "id": "senal-96b5718d5650",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "seahawks no 6 seed chances",
-   "texto": "Los Seattle Seahawks lograron una victoria significativa frente a los Rams que fortalece sus aspiraciones de clasificar a los playoffs como el sexto sembrado de la conferencia.",
-   "foto": "media/senal-96b5718d5650.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.seattletimes.com/sports/seahawks/takeaways-on-seahawks-playoff-picture-defense-vs-rbs-and-brian-fleury/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798353995
   }
  ]
 }
