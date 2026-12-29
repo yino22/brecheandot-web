@@ -1,6 +1,21 @@
 {
- "actualizado": 1798580040,
+ "actualizado": 1798581273,
  "items": [
+  {
+   "id": "diario-7753c16d4eb8",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Águilas reconocen a empleados con más de 20 años",
+   "texto": "El equipo de béisbol Águilas Cibaeñas en República Dominicana reconoció a empleados con más de 20 años de servicio, destacando la lealtad laboral en el deporte.",
+   "foto": "media/diario-7753c16d4eb8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/beisbol/20261229/aguilas-reconocen-empleados-mas-20-anos-servicio-equipo_935448.html",
+   "seccion": "deportes",
+   "puntos": 15,
+   "fecha": 1798581273
+  },
   {
    "id": "diario-1b378cea86ea",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1798396160
-  },
-  {
-   "id": "diario-dc9e054dfcda",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Ministerio de Trabajo prohíbe a Jostin La Voz actuar en bares",
-   "texto": "El Ministerio de Trabajo en República Dominicana reitera las restricciones para el artista Jostin La Voz sobre presentaciones en bares y discotecas, explicando el marco legal de la medida.",
-   "foto": "media/diario-dc9e054dfcda.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/entretenimiento/musica/20261227/ministro-trabajo-reitera-jostin-voz-presentarse-bares-discotecas_935166.html",
-   "seccion": "dominicana",
-   "puntos": 15,
-   "fecha": 1798394867
   }
  ]
 }
