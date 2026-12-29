@@ -1,6 +1,21 @@
 {
- "actualizado": 1798522405,
+ "actualizado": 1798523742,
  "items": [
+  {
+   "id": "senal-437d4e8aefdb",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "druski",
+   "texto": "El comediante Mike Epps rechazó inicialmente participar en la comedia de la megainglesia de Druski, pero este último volvió a llamarlo con una oferta económica para asegurar su colaboración.",
+   "foto": "media/senal-437d4e8aefdb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mike-epps-said-no-druski-204522907.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798523742
+  },
   {
    "id": "senal-468ad1b97220",
    "tipo": "tendencia",
@@ -1840,26 +1855,6 @@
    "seccion": "nueva-york",
    "puntos": 65,
    "fecha": 1798319800
-  },
-  {
-   "id": "cand-4749",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Your tire blows at 75 mph… do you brake?",
-   "texto": "Your tire blows at 75 mph… do you brake?\n\nYou are doing seventy-five miles an hour, there is a loud bang, and the car pulls hard to one side: it is a blowout, the tire loses all its air in one second. Your first instinct will be to slam on the brakes. Do not do it: hard braking with a blown tire can make the car spin, swerve across the road, or even roll over, and Michelin warns about this very clearly. Grip the steering wheel with both hands, firmly, at nine and three, and do not let go. Do not brake: keep your foot on the accelerator for a moment, gently, so the car steadies itself. It sounds backwards, but a little throttle keeps the car straight while the blown tire drags on one side only. Look ahead, correct the wheel with small, smooth movements, and no sudden jerks. Ease off the accelerator little by little and let the car slow down on its own. Once you are slow and the car is tracking straight, switch on your hazard lights, brake gently only once you are below thirty miles an hour, and guide the car onto the shoulder. Never stop in a live lane or on a curve, and if the flat is on the traffic side, do not change it there: call roadside assistance. A blown tire cannot be repaired, it must be replaced, and the donut spare only goes up to fifty miles an hour and only to get you to the shop. The number one cause of blowouts is driving with low pressure: in the United States, flat tires and blowouts cause about 78,392 crashes a year, with more than 414 deaths. Check your pressure once a month: with 25 percent less air, a tire is three times more likely to fail.\n\nDid you know that braking is the worst thing you can do with a blown tire?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n#TireBlowout #FlatTire #TireSafety #Car #Driving #DrivingTips #RoadSafety #Cars #LearnEveryDay #LearningWithBrecheandot #Brecheandot #DidYouKnow #CarCare #Emergency #HowTo",
-   "foto": "media/cand-4749.jpg",
-   "video": "",
-   "youtube": "eNKgAZcefec",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1184841250597020/",
-    "facebook_news": "https://www.facebook.com/reel/1706169327716866/",
-    "instagram": "https://www.instagram.com/reel/DhbR7L0ycuW/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723721349369236750",
-    "youtube": "https://www.youtube.com/shorts/eNKgAZcefec"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798319349
   }
  ]
 }
