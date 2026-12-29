@@ -1,6 +1,21 @@
 {
- "actualizado": 1798578809,
+ "actualizado": 1798580040,
  "items": [
+  {
+   "id": "diario-1b378cea86ea",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Carrie Ann Inaba revela el cambio que quiere para DWTS Temporada 36",
+   "texto": "La jueza de Dancing With the Stars, Carrie Ann Inaba, discutió posibles cambios para la temporada 36, explicando por qué quiere subir la temperatura en el exitoso programa de baile.",
+   "foto": "media/diario-1b378cea86ea.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439162/dancing-with-the-stars-carrie-ann-inaba-wants-season-36-latin-theme-night?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 25,
+   "fecha": 1798580040
+  },
   {
    "id": "diario-0fb0fd308f9d",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "dominicana",
    "puntos": 15,
    "fecha": 1798394867
-  },
-  {
-   "id": "diario-396b5d631524",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere prospecto de los Marlins Pedro Montero en accidente de tránsito",
-   "texto": "El lanzador y prospecto de los Marlins de Miami, Pedro Montero, falleció en un accidente vehicular en San Juan, República Dominicana, según informó Noticias SIN. Qué significa esto para el deporte local y la organización deportiva representa un duro golpe.",
-   "foto": "media/diario-396b5d631524.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/beisbol/2026/12/27/muere-prospecto-dominicano-de-los-marlins-en-accidente-en-san-juan-2196206/",
-   "seccion": "deportes",
-   "puntos": 45,
-   "fecha": 1798393634
   }
  ]
 }
