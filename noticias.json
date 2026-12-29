@@ -1,6 +1,21 @@
 {
- "actualizado": 1798553441,
+ "actualizado": 1798553734,
  "items": [
+  {
+   "id": "diario-62a78cae9e7e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Escogido arranca 2-0 en Round Robin",
+   "texto": "Leones del Escogido ganó sus primeros dos partidos en el Round Robin de la pelota invernal dominicana. Qué significa esto para el equipo es que revive su ruta hacia la Serie Final.",
+   "foto": "media/diario-62a78cae9e7e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/beisbol/2026/12/29/escogido-repite-su-2-0-y-apunta-a-la-serie-final-2197230/",
+   "seccion": "deportes",
+   "puntos": 15,
+   "fecha": 1798553734
+  },
   {
    "id": "cand-4734",
    "tipo": "noticia",
@@ -1838,21 +1853,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798373561
-  },
-  {
-   "id": "senal-a1ed8cf2287d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "marco rubio",
-   "texto": "El senador Marco Rubio genera altas expectativas entre el exilio cubano de Miami ante los crecientes rumores sobre una posible candidatura presidencial para 2028.",
-   "foto": "media/senal-a1ed8cf2287d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798372539
   }
  ]
 }
