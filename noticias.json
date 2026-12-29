@@ -1,6 +1,21 @@
 {
- "actualizado": 1798534957,
+ "actualizado": 1798536190,
  "items": [
+  {
+   "id": "senal-57a13c4a1829",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nuggets - timberwolves",
+   "texto": "Los Minnesota Timberwolves rompieron su racha de dos derrotas consecutivas tras imponerse a Denver gracias a un sólido esfuerzo colectivo en la duela.",
+   "foto": "media/senal-57a13c4a1829.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (Rep. Dom.)",
+   "url_fuente": "https://sports.yahoo.com/general/videos/wolves-snap-two-game-skid-064101298.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798536190
+  },
   {
    "id": "senal-fe787d882af4",
    "tipo": "tendencia",
@@ -1826,21 +1841,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798352766
-  },
-  {
-   "id": "senal-0786fe7cd3ff",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "kendall jenner",
-   "texto": "Kendall Jenner deslumbró en la fiesta de Nochebuena de su familia al lucir una llamativa chaqueta azul de la firma Schiaparelli.",
-   "foto": "media/senal-0786fe7cd3ff.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.elle.com/culture/celebrities/a74687303/kendall-jenner-schiaparelli-jacket-kardashian-jenner-christmas-eve-party-2026-photos/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798351537
   }
  ]
 }
