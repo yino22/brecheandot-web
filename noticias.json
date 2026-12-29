@@ -1,6 +1,21 @@
 {
- "actualizado": 1798568118,
+ "actualizado": 1798569351,
  "items": [
+  {
+   "id": "diario-da07eb662b56",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York reduce casos de ITS en 2025 pero persisten brechas",
+   "texto": "Un informe de salud en Nueva York muestra una baja en los casos de clamidia, gonorrea y sífilis en 2025, explicando cómo las disparidades sanitarias siguen afectando a grupos vulnerables.",
+   "foto": "media/diario-da07eb662b56.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/29/nueva-york-reduce-los-casos-de-its-en-2025-pero-persisten-desigualdades-en-comunidades-vulnerables/",
+   "seccion": "nueva-york",
+   "puntos": 35,
+   "fecha": 1798569351
+  },
   {
    "id": "diario-07d7c498dac2",
    "tipo": "noticia",
@@ -1835,21 +1850,6 @@
    "seccion": "nueva-york",
    "puntos": 35,
    "fecha": 1798386392
-  },
-  {
-   "id": "diario-2e5e9ff458e2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Apresan a dos hombres por homicidio tras discusión en Santo Domingo Este",
-   "texto": "Dos hombres fueron apresados por homicidio tras una discusión en Santo Domingo Este, según informó el Listín Diario, en un caso de violencia local.",
-   "foto": "media/diario-2e5e9ff458e2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/20261227/apresan-dos-hombres-homicidio-discusion-santo-domingo_935151.html",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798384995
   }
  ]
 }
