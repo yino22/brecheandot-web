@@ -1,6 +1,21 @@
 {
- "actualizado": 1798576303,
+ "actualizado": 1798577580,
  "items": [
+  {
+   "id": "diario-faf6971d45ae",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Mexico registra deficit petrolero record",
+   "texto": "Mexico registro un deficit petrolero historico de 25.684 millones de dolares entre enero y noviembre de 2026, encendiendo alarmas sobre la balanza comercial y energetica.",
+   "foto": "media/diario-faf6971d45ae.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-se-aproxima-a-cerrar-el-ano-con-deficit-petrolero-record/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798577580
+  },
   {
    "id": "diario-a7ccd9422838",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "dominicana",
    "puntos": 25,
    "fecha": 1798392403
-  },
-  {
-   "id": "diario-d64388c9817d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Llegan productos oficiales de Bravo a Target",
-   "texto": "La nueva colección de mercancía de Bravo en Target incluye más de 65 artículos, mostrando cómo los fans de la telerrealidad pueden comprar productos oficiales.",
-   "foto": "media/diario-d64388c9817d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439027/the-world-of-bravo-has-landed-at-target-beauty-fashion-home-collection?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 25,
-   "fecha": 1798391174
   }
  ]
 }
