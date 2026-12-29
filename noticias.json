@@ -1,6 +1,24 @@
 {
- "actualizado": 1798566884,
+ "actualizado": 1798567737,
  "items": [
+  {
+   "id": "cand-6163",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Piloto ucraniano entre cuatro muertos en accidente aéreo en Nigeria",
+   "texto": "🚨 Four dead, including a Ukrainian pilot, in a tragic plane crash near a Nigerian airport. A plane crash near a Nigerian airport resulted in four fatalities, including a Ukrainian pilot. Authorities are investigating the cause of the aviation accident.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Near Nigerian airport, Nigeria — Dec 29, 2026\n\n🚨 Cuatro muertos, incluido un piloto ucraniano, en un trágico accidente aéreo cerca de un aeropuerto en Nigeria. Un accidente aéreo cerca de un aeropuerto en Nigeria dejó cuatro víctimas mortales, incluido un piloto ucraniano. Las autoridades investigan las causas del siniestro.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Nigeria #Planecrash #Aviation #brecheandot",
+   "foto": "media/cand-6163.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122154037785142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122115716769569228",
+    "instagram": "https://www.instagram.com/p/Dhir1E1DaIh/"
+   },
+   "seccion": "general",
+   "puntos": 65,
+   "fecha": 1798567737
+  },
   {
    "id": "diario-5eee8fa0da69",
    "tipo": "noticia",
@@ -1832,22 +1850,6 @@
    "seccion": "deportes",
    "puntos": 55,
    "fecha": 1798383766
-  },
-  {
-   "id": "cand-6145",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Fuerte operativo policial en American Dream Mall tras reportes no confirmados",
-   "texto": "🚨 Massive police presence surrounds the American Dream Mall following active shooter reports. Law enforcement agencies deployed a heavy response at the American Dream Mall in East Rutherford, New Jersey, following unconfirmed reports of shots fired and an armed individual. Authorities are currently investigating the scene to ensure public safety. What this means for visitors is temporary closures and restricted access to the area while police secure the premises.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 East Rutherford, New Jersey, United States — Dec 27, 2026\n\n🚨 Masiva presencia policial rodea el centro comercial American Dream tras reportes de disparos. Las fuerzas del orden desplegaron una fuerte respuesta en el centro comercial American Dream en East Rutherford, New Jersey, tras reportes no confirmados de disparos y un individuo armado. Las autoridades se encuentran investigando la escena para garantizar la seguridad pública. Cómo te afecta esto es que se registran cierres temporales y acceso restringido mientras la policía asegura el lugar.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #AmericanDreamMall #NewJersey #brecheandot",
-   "foto": "media/cand-6145.jpg",
-   "video": "media/cand-6145.mp4",
-   "youtube": "",
-   "redes": {
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723996262797724941"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798382990
   }
  ]
 }
