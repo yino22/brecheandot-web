@@ -1,6 +1,21 @@
 {
- "actualizado": 1798526201,
+ "actualizado": 1798527497,
  "items": [
+  {
+   "id": "senal-650905dcf74f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "san francisco weather",
+   "texto": "El área de la bahía de San Francisco se encuentra bajo vigilancia por inundaciones debido a una fuerte tormenta, mientras que en la Sierra Nevada rige una advertencia de ventisca.",
+   "foto": "media/senal-650905dcf74f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798527497
+  },
   {
    "id": "senal-523e9696bdef",
    "tipo": "tendencia",
@@ -1830,26 +1845,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798338141
-  },
-  {
-   "id": "cand-6135",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Bocina de auto espanta a masiva plaga de ratas en basura de NYC",
-   "texto": "🚨 Just honking a car horn in NYC was enough to expose a massive rat infestation hiding in the trash. A resident in New York recorded the moment they approached a pile of garbage on the street and honked their horn, causing dozens of rats to scurry out of the waste. This video highlights the ongoing sanitation and rodent crisis affecting New York City. Why this garbage crisis is worsening the rat population remains a major concern for local residents.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, USA — Dec 25, 2026\n\n🚨 Solo bastó tocar la bocina en Nueva York para dejar al descubierto una plaga masiva de ratas escondidas en la basura. Un residente en Nueva York grabó el momento en que se acercó a una pila de basura en la calle y tocó la bocina, provocando que decenas de ratas salieran corriendo de los desperdicios. Este video expone la crisis persistente de saneamiento y roedores que afecta a la ciudad de Nueva York. Por qué esta acumulación de basura alimenta la plaga de ratas es la gran preocupación de los vecinos.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#NewYork #NYC #Rats #brecheandot",
-   "foto": "media/cand-6135.jpg",
-   "video": "",
-   "youtube": "zUPNfeuM_Kw",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1832954421254473/",
-    "facebook_news": "https://www.facebook.com/reel/2603147520195098/",
-    "instagram": "https://www.instagram.com/reel/Dhbjwlsu2e2/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723761491106598157",
-    "youtube": "https://www.youtube.com/shorts/zUPNfeuM_Kw"
-   },
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1798328676
   }
  ]
 }
