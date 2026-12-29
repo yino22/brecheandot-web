@@ -1,6 +1,21 @@
 {
- "actualizado": 1798581273,
+ "actualizado": 1798582503,
  "items": [
+  {
+   "id": "diario-deedfdaf8a59",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Llega a Venezuela central eléctrica flotante",
+   "texto": "Una nueva central eléctrica flotante llegó a Venezuela para aportar 80 megavatios al sistema eléctrico nacional, en medio de una crisis de apagones de más de una década. Cómo funciona esta planta para aliviar la escasez de energía.",
+   "foto": "media/diario-deedfdaf8a59.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/mundo/venezuela/2026/12/29/venezuela-recibe-central-flotante-que-sumara-80-megavatios-2197628/",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798582503
+  },
   {
    "id": "diario-7753c16d4eb8",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798397400
-  },
-  {
-   "id": "diario-02abfcc836f7",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Colts mantienen a Anthony Richardson para las dos ultimas semanas",
-   "texto": "Los Indianapolis Colts anunciaron su plan en la NFL con Anthony Richardson para las dos semanas finales, explicando por que esta decision afecta el futuro del equipo.",
-   "foto": "media/diario-02abfcc836f7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/deportes/colts-no-cambian-de-plan-para-2-semanas-finales-y-seguira-con-anthony-richardson-b3108864.html",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798396160
   }
  ]
 }
