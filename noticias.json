@@ -1,6 +1,21 @@
 {
- "actualizado": 1798539226,
+ "actualizado": 1798539885,
  "items": [
+  {
+   "id": "senal-7a33b4a939ae",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "snowfall",
+   "texto": "Nevadas y lluvias récord en la región del Himalaya han incrementado de manera significativa el peligro de avalanchas y deslizamientos de tierra.",
+   "foto": "media/senal-7a33b4a939ae.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798539885
+  },
   {
    "id": "cand-6158",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798357683
-  },
-  {
-   "id": "senal-859b4b1a45f0",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "mason thames",
-   "texto": "Los rumores sobre una supuesta ruptura entre los actores Mckenna Grace y Mason Thames han generado gran especulación y comentarios entre sus seguidores en las redes sociales.",
-   "foto": "media/senal-859b4b1a45f0.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.geo.tv/latest/696503-mckenna-grace-mason-thames-breakup-rumours-sets-tongues-wagging",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798356454
   }
  ]
 }
