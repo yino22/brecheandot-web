@@ -1,6 +1,21 @@
 {
- "actualizado": 1798539885,
+ "actualizado": 1798541118,
  "items": [
+  {
+   "id": "senal-2a70d667aaed",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "cramer urges buying tech stock",
+   "texto": "El analista financiero Jim Cramer recomendó enfáticamente adquirir acciones de una importante compañía tecnológica. En su pronóstico, instó a los inversores a realizar compras inmediatas de este valor.",
+   "foto": "media/senal-2a70d667aaed.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-major-tech-040700907.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798541118
+  },
   {
    "id": "senal-7a33b4a939ae",
    "tipo": "tendencia",
@@ -1831,21 +1846,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798358912
-  },
-  {
-   "id": "senal-a9cc1489d334",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "israeli military",
-   "texto": "El máximo comandante militar de Hezbolá murió como resultado de un ataque aéreo llevado a cabo por las fuerzas militares israelíes.",
-   "foto": "media/senal-a9cc1489d334.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/news/articles/cw5yy4l24873o",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798357683
   }
  ]
 }
