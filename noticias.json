@@ -1,6 +1,21 @@
 {
- "actualizado": 1798528804,
+ "actualizado": 1798530033,
  "items": [
+  {
+   "id": "senal-bf4ea2ec5661",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "2026 movies",
+   "texto": "La cartelera cinematográfica de 2026 destaca por el estreno de producciones aclamadas que han pasado desapercibidas para el gran público en las salas de cine.",
+   "foto": "media/senal-bf4ea2ec5661.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798530033
+  },
   {
    "id": "senal-3af3f7967af8",
    "tipo": "tendencia",
@@ -1827,23 +1842,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798347842
-  },
-  {
-   "id": "cand-6146",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Reportan disparos en el centro comercial American Dream en NJ",
-   "texto": "🚨 Heavy police presence and SWAT teams respond to an active incident at American Dream Mall. Police officers and SWAT teams are working the scene of a reported shots fired incident at American Dream Mall in East Rutherford, New Jersey, on Saturday, December 26, 2026. Multiple law enforcement agencies have deployed to the property to secure the area. Authorities have not yet released official details regarding potential injuries or suspects.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 East Rutherford, New Jersey, United States — Dec 27, 2026\n\n🚨 Fuerte presencia policial y equipos SWAT responden a un incidente en el centro comercial American Dream. La policía y equipos SWAT trabajan en la escena tras reportarse disparos en el centro comercial American Dream en East Rutherford, Nueva Jersey, este sábado 26 de diciembre de 2026. Múltiples agencias de seguridad se han desplegado en el lugar para asegurar la zona. Las autoridades aún no han informado oficialmente sobre posibles heridos o sospechosos.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #AmericanDreamMall #NewJersey #brecheandot",
-   "foto": "media/cand-6146.jpg",
-   "video": "media/cand-6146.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/Dhb_tLcBTkW/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723821225964883213"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798342185
   }
  ]
 }
