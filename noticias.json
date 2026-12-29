@@ -1,6 +1,25 @@
 {
- "actualizado": 1798552501,
+ "actualizado": 1798553441,
  "items": [
+  {
+   "id": "cand-4734",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "¿Qué aceite va en tu motor? El manual o el mecánico",
+   "texto": "¿Qué aceite va en tu motor? El manual o el mecánico\n\nLa tapa dice 0W-20 y el mecánico dice 10W-30, que es más grueso y protege más. ¿A quién le haces caso? El primer número es cómo fluye el aceite en frío y el segundo es qué tan grueso es a 100 grados. El aceite grueso tarda más en llegar a las piezas al encender, y los motores modernos tienen tolerancias cerradas para el aceite fino del fabricante. Toyota pide 0W-16 y solo permite 0W-20 hasta el próximo cambio; Hyundai exige sintético total API SN PLUS o superior, cada 8,000 millas o 12 meses, y cada 5,000 millas o 6 meses con uso severo. La regla es simple: primero el manual, segundo la tapa, tercero el sello API de la botella.\n\n¿Tú le echabas a tu carro lo que decía la tapa o lo que decía el mecánico? Sigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#AprendiendoConBrecheandot #Brecheandot #AceiteDeMotor #MantenimientoAuto #ManualDelAuto #Mecanica #Toyota #Hyundai #AceiteSintetico #AprendeAlgoNuevo",
+   "foto": "media/cand-4734.jpg",
+   "video": "",
+   "youtube": "IpMeRFLTBjw",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/2160110071357841/",
+    "instagram": "https://www.instagram.com/reel/DhiQUmhhp9q/",
+    "tiktok": "https://www.tiktok.com/@aprendiendooficial/video/7724726499231714574",
+    "youtube": "https://www.youtube.com/shorts/IpMeRFLTBjw"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798553440
+  },
   {
    "id": "diario-b87343c5838a",
    "tipo": "noticia",
@@ -1834,21 +1853,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798372539
-  },
-  {
-   "id": "senal-05b90053ddc1",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "wnba",
-   "texto": "La jugadora de la WNBA Sophie Cunningham quedó fuera de la lista anual de atletas femeninas más virales publicada por un medio especializado en deportes.",
-   "foto": "media/senal-05b90053ddc1.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/outkick-sports/womens-sports-outlet-leaves-sophie-cunningham-off-list-years-most-viral-female-athletes",
-   "seccion": "deportes",
-   "puntos": null,
-   "fecha": 1798371312
   }
  ]
 }
