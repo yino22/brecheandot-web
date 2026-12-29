@@ -1,6 +1,21 @@
 {
- "actualizado": 1798573737,
+ "actualizado": 1798575074,
  "items": [
+  {
+   "id": "diario-e03ba415f500",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Justicia inhibe bienes y prohíbe salida del país por presunta evasión",
+   "texto": "El juez Javier López Biscayart ordenó la inhibición de bienes y prohibición de salida de Argentina para Bettina Angeletti tras una denuncia de la DGI. Explicamos por qué este caso genera repercusión política.",
+   "foto": "media/diario-e03ba415f500.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/justicia-inhibe-los-bienes-de-adorni-y-le-prohibe-salir-de-argentina-por-presunta-evasion/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798575074
+  },
   {
    "id": "diario-f0bb2edb9e2d",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "economia",
    "puntos": 65,
    "fecha": 1798390197
-  },
-  {
-   "id": "diario-cb68b7d73135",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Comienza hoy la semifinal del béisbol dominicano",
-   "texto": "Los Leones del Escogido, Estrellas Orientales, Águilas Cibaeñas y Tigres del Licey inician la fase semifinal de la LIDOM. Te explicamos qué significa esto para las posiciones del béisbol dominicano.",
-   "foto": "media/diario-cb68b7d73135.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/beisbol/2026/12/27/leones-estrellas-aguilas-y-tigres-inician-semifinal-dominicana-2196173/",
-   "seccion": "deportes",
-   "puntos": 20,
-   "fecha": 1798388963
   }
  ]
 }
