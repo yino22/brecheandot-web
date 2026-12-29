@@ -1,6 +1,21 @@
 {
- "actualizado": 1798499591,
+ "actualizado": 1798521176,
  "items": [
+  {
+   "id": "senal-44c5064fecbb",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nate bargatze",
+   "texto": "El comediante Nate Bargatze abordó detalles sobre un récord mundial en la comedia en vivo y su próximo especial para Netflix.",
+   "foto": "media/senal-44c5064fecbb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.broadwayworld.com/bwwtv/article/Nate-Bargatze-Discusses-Stand-Up-World-Record-Netflix-Special-20261226",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798521176
+  },
   {
    "id": "cand-6156",
    "tipo": "noticia",
@@ -1845,21 +1860,6 @@
    "seccion": "deportes",
    "puntos": 35,
    "fecha": 1798318571
-  },
-  {
-   "id": "diario-75f3eacef12a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Mujer mata de una estocada a supuesto atracador en Baní",
-   "texto": "Una mujer mató a un presunto atracador con una estocada en Baní, República Dominicana, luego de que el sospechoso intentara robarle la cartera en la calle.",
-   "foto": "media/diario-75f3eacef12a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/20261226/mujer-mata-estocada-supuesto-atracador-bani-intento-despojarla-cartera_935081.html",
-   "seccion": "dominicana",
-   "puntos": 75,
-   "fecha": 1798317333
   }
  ]
 }
