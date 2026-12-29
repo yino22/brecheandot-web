@@ -1,6 +1,21 @@
 {
- "actualizado": 1798551172,
+ "actualizado": 1798552501,
  "items": [
+  {
+   "id": "diario-b87343c5838a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Curry evita una lesión grave tras la derrota de los Warriors en Phoenix",
+   "texto": "Stephen Curry será evaluado día a día tras el susto por su lesión en el partido de Golden State Warriors contra Phoenix Suns. Este reporte detalla qué significa esto para la rotación de los Warriors en la NBA.",
+   "foto": "media/diario-b87343c5838a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/29/golden-state-cae-en-phoenix-y-curry-evita-una-lesion-grave-2197206/",
+   "seccion": "deportes",
+   "puntos": 45,
+   "fecha": 1798552500
+  },
   {
    "id": "diario-5e29423def74",
    "tipo": "noticia",
@@ -1834,21 +1849,6 @@
    "seccion": "deportes",
    "puntos": null,
    "fecha": 1798371312
-  },
-  {
-   "id": "senal-0c5c40273f3a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "truck",
-   "texto": "Un tractocamión robado protagonizó una persecución a alta velocidad que atravesó varios condados en el estado de Tennessee, movilizando a las autoridades locales.",
-   "foto": "media/senal-0c5c40273f3a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798370085
   }
  ]
 }
