@@ -1,6 +1,21 @@
 {
- "actualizado": 1798533725,
+ "actualizado": 1798534957,
  "items": [
+  {
+   "id": "senal-fe787d882af4",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "sofia vergara",
+   "texto": "La actriz Sofía Vergara acaparó la atención mediática tras lucir un vestido de encaje amarillo en una fotografía junto a su presunta nueva pareja.",
+   "foto": "media/senal-fe787d882af4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-stuns-lacy-yellow-073900236.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798534957
+  },
   {
    "id": "senal-0fe7b8540181",
    "tipo": "tendencia",
@@ -1826,21 +1841,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798351537
-  },
-  {
-   "id": "senal-bad494d9e21d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "mariana echeverría",
-   "texto": "La conductora Mariana Echeverría informó que su bebé sufrió un accidente doméstico en el que casi se estrangula con un objeto, aunque afortunadamente la situación no pasó a mayores.",
-   "foto": "media/senal-bad494d9e21d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.univision.com/famosos/hijo-mariana-echeverria-estrangula-accidente-domestico-bebe",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798350308
   }
  ]
 }
