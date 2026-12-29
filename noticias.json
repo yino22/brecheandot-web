@@ -1,6 +1,21 @@
 {
- "actualizado": 1798565576,
+ "actualizado": 1798566884,
  "items": [
+  {
+   "id": "diario-5eee8fa0da69",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Wall Street abre plana mientras IonQ sube 13% al entrar al S&P MidCap 400",
+   "texto": "Los mercados de Wall Street iniciaron sin grandes cambios mientras el bono a 10 años superó el 5%. La empresa de computación cuántica IonQ subió tras su inclusión en el S&P MidCap 400, mostrando qué significa esto para los inversores en tecnología.",
+   "foto": "media/diario-5eee8fa0da69.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Yahoo Finanzas",
+   "url_fuente": "https://www.comercio.tv/p/wall-street-apertura-29-diciembre-ionq-bono-5?.tsrc=rss",
+   "seccion": "economia",
+   "puntos": 22,
+   "fecha": 1798566884
+  },
   {
    "id": "diario-94b21cfd6311",
    "tipo": "noticia",
@@ -1833,21 +1848,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798382990
-  },
-  {
-   "id": "diario-6c0fc733b05c",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Estudio estima 34.800 muertos por sismos en Venezuela",
-   "texto": "Un nuevo estudio de Bloomberg Línea estima 34.800 muertes por terremotos en Venezuela, cinco veces la cifra oficial del gobierno de 6.509 fallecidos tras el doble sismo.",
-   "foto": "media/diario-6c0fc733b05c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/venezuela/estudio-privado-estima-34800-fallecidos-por-terremotos-en-venezuela-cinco-veces-mas-que-la-cifra-oficial/",
-   "seccion": "economia",
-   "puntos": 75,
-   "fecha": 1798382538
   }
  ]
 }
