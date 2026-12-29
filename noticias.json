@@ -1,6 +1,21 @@
 {
- "actualizado": 1798556745,
+ "actualizado": 1798557202,
  "items": [
+  {
+   "id": "diario-035031ee20ce",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "LeBron James cumple 42 años mientras busca otro título en la NBA",
+   "texto": "LeBron James celebra sus 42 años con cuatro anillos de campeón mientras busca un nuevo título. Expertos analizan qué significa esto para la carrera del campeonato de la NBA esta temporada.",
+   "foto": "media/diario-035031ee20ce.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/29/lebron-james-cumple-42-anos-y-busca-el-anillo-con-los-sixers-2197273/",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1798557202
+  },
   {
    "id": "cand-6159",
    "tipo": "noticia",
@@ -1833,21 +1848,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1798374997
-  },
-  {
-   "id": "senal-267157e72c18",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "the queen's gambit",
-   "texto": "A seis años de su estreno, la miniserie dramática de siete partes de Netflix continúa siendo aclamada por la crítica como una obra maestra perfecta.",
-   "foto": "media/senal-267157e72c18.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://movieweb.com/queens-gambit-streaming-recommendation/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798373768
   }
  ]
 }
