@@ -1,6 +1,21 @@
 {
- "actualizado": 1798563962,
+ "actualizado": 1798565576,
  "items": [
+  {
+   "id": "diario-94b21cfd6311",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Colombia facilitará importación de paneles solares",
+   "texto": "El gobierno de Colombia busca eliminar certificaciones redundantes, reducir costos de importación y simplificar beneficios tributarios para equipos solares. Así funciona la importación de paneles solares en Colombia.",
+   "foto": "media/diario-94b21cfd6311.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-facilitara-la-importacion-de-paneles-solares-los-cambios-que-ordeno-de-la-espriella/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798565576
+  },
   {
    "id": "diario-103ee3b5ae62",
    "tipo": "noticia",
@@ -1833,21 +1848,6 @@
    "seccion": "economia",
    "puntos": 75,
    "fecha": 1798382538
-  },
-  {
-   "id": "diario-b4ee4e49e7a5",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "El Niño en Ecuador: 101 muertos y más de 372.000 afectados por lluvias",
-   "texto": "Reportes oficiales confirman 101 fallecidos y miles de damnificados por deslaves en Esmeraldas. Entiende por qué las lluvias de El Niño están golpeando con fuerza el litoral.",
-   "foto": "media/diario-b4ee4e49e7a5.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-suma-101-muertos-por-las-lluvias-asociadas-a-el-nino-y-supera-los-372000-afectados/",
-   "seccion": "economia",
-   "puntos": 70,
-   "fecha": 1798381300
   }
  ]
 }
