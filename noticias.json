@@ -1,6 +1,21 @@
 {
- "actualizado": 1798521176,
+ "actualizado": 1798522405,
  "items": [
+  {
+   "id": "senal-468ad1b97220",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "justin hartley",
+   "texto": "La serie 'Tracker' confirmó oficialmente el regreso del invitado especial favorito de Justin Hartley para una aparición programada en el año 2027.",
+   "foto": "media/senal-468ad1b97220.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/tracker-season-4-sofia-pernas-justin-hartley-return-january-2027/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798522405
+  },
   {
    "id": "senal-44c5064fecbb",
    "tipo": "tendencia",
@@ -1845,21 +1860,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798319349
-  },
-  {
-   "id": "diario-7632f030227d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Gary Trent Jr. debuta con Portland tras salir de Milwaukee",
-   "texto": "Gary Trent Jr. salta a la cancha con los Portland Trail Blazers tras un final caótico de su estancia en Milwaukee. Este traspaso explica cómo los cambios de plantilla afectan a la NBA.",
-   "foto": "media/diario-7632f030227d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/deportes/gary-trent-jr-salta-a-la-cancha-con-portland-tras-un-final-caotico-a-su-estancia-en-milwaukee-b3108707.html",
-   "seccion": "deportes",
-   "puntos": 35,
-   "fecha": 1798318571
   }
  ]
 }
