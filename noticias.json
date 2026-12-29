@@ -1,6 +1,21 @@
 {
- "actualizado": 1798524971,
+ "actualizado": 1798526201,
  "items": [
+  {
+   "id": "senal-523e9696bdef",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "lea seydoux",
+   "texto": "Léa Seydoux y Adèle Exarchopoulos declararon que se les pidió mantener silencio para proteger las aspiraciones a premios de la película «La vida de Adèle».",
+   "foto": "media/senal-523e9696bdef.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://digg.com/entertainment/qfhq2dbe",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798526201
+  },
   {
    "id": "senal-198e17104c3f",
    "tipo": "tendencia",
@@ -1835,26 +1850,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1798328676
-  },
-  {
-   "id": "cand-6134",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Preocupación por salubridad en food truck de NYC en Midtown",
-   "texto": "🚨 Would you still order from this Midtown food truck after seeing this? Footage captured near 7th Ave and W. 52nd St. in Midtown Manhattan raises serious health and sanitation concerns surrounding a New York City food truck. The video shared on X by @Adi13 shows questionable food handling practices in the busy Manhattan area. Why food truck hygiene in NYC matters for public health is now under scrutiny as viewers question local street vendor regulations.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York City, USA — Dec 26, 2026\n\n🚨 ¿Seguirías pidiendo comida en este camión de Midtown después de ver esto? Un video grabado cerca de la 7th Ave y la W. 52nd St. en Midtown Manhattan genera serias dudas sobre la salubridad y la higiene de un camión de comida en la Ciudad de Nueva York. Las imágenes compartidas en X por @Adi13 muestran prácticas cuestionables en el manejo de alimentos en esta concurrida zona de Manhattan. Por qué la higiene de los food trucks en NYC importa para la salud pública genera debate mientras usuarios cuestionan los controles a los vendedores ambulantes.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#UNFILTNY #NYC #FoodSafety #brecheandot",
-   "foto": "media/cand-6134.jpg",
-   "video": "",
-   "youtube": "lPKS9eD8Chk",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1719234526220146/",
-    "facebook_news": "https://www.facebook.com/reel/1530007329045745/",
-    "instagram": "https://www.instagram.com/reel/DhbcYO3RHzn/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723744782266256653",
-    "youtube": "https://www.youtube.com/shorts/lPKS9eD8Chk"
-   },
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1798324796
   }
  ]
 }
