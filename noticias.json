@@ -1,6 +1,26 @@
 {
- "actualizado": 1798546033,
+ "actualizado": 1798546539,
  "items": [
+  {
+   "id": "cand-6157",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Mientras tanto en el Nueva York de hoy…",
+   "texto": "🚨 Only in New York: another unbelievable moment captured on the streets today. A new viral video shows an unexpected scene unfolding in New York City. Bystanders in Manhattan recorded the unusual event as it happened today. Social media users have quickly shared the footage across multiple platforms.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, USA — Dec 28, 2026\n\n🚨 Solo en Nueva York: otro momento insólito capturado en las calles hoy. Un nuevo video viral muestra una escena inesperada en la ciudad de Nueva York. Transeúntes en Manhattan grabaron el insólito acontecimiento ocurrido hoy. Los usuarios en redes sociales han compartido rápidamente las imágenes.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #NYC #NewYork #Viral #snow #brecheandot",
+   "foto": "media/cand-6157.jpg",
+   "video": "",
+   "youtube": "EymsdGOoOWc",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1831860687890707/",
+    "facebook_news": "https://www.facebook.com/reel/1725316419300187/",
+    "instagram": "https://www.instagram.com/reel/DhiDV2pCRAY/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724697142358543629",
+    "youtube": "https://www.youtube.com/shorts/EymsdGOoOWc"
+   },
+   "seccion": "nueva-york",
+   "puntos": null,
+   "fecha": 1798546538
+  },
   {
    "id": "senal-7a79842be61a",
    "tipo": "tendencia",
@@ -1829,21 +1849,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798365166
-  },
-  {
-   "id": "senal-64af175bb55b",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "prison break",
-   "texto": "Se dio a conocer el primer vistazo de «Black Creek», la nueva serie de Hulu que marca el regreso del universo de «Prison Break» con un tono mucho más oscuro.",
-   "foto": "media/senal-64af175bb55b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://ew.com/prison-break-reboot-black-creek-first-look-exclusive-photos-12265923",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798363937
   }
  ]
 }
