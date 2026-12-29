@@ -1,6 +1,21 @@
 {
- "actualizado": 1798561145,
+ "actualizado": 1798562461,
  "items": [
+  {
+   "id": "diario-826994701fb3",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Jefferies revela las 20 mejores acciones para invertir en Latam",
+   "texto": "El banco de inversión Jefferies publicó sus recomendaciones de acciones en América Latina incluyendo empresas financieras, mineras, industriales y de consumo, explicando qué significa esto para el mercado en 2027.",
+   "foto": "media/diario-826994701fb3.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/nu-sura-y-femsa-jefferies-recomienda-estas-20-acciones-para-invertir-en-america-latina-en-2027/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798562461
+  },
   {
    "id": "diario-98308f71afd3",
    "tipo": "noticia",
@@ -1837,21 +1852,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798380771
-  },
-  {
-   "id": "diario-7fac8a1b1650",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Domingo soleado: disminuyen las lluvias en República Dominicana",
-   "texto": "El pronóstico del tiempo indica una reducción de la humedad y las lluvias en República Dominicana. Qué significa esto para tus planes del fin de semana y actividades al aire libre.",
-   "foto": "media/diario-7fac8a1b1650.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/20261227/domingo-reduciran-lluvias-humedad-preve-ambiente-mayormente-soleado_935142.html",
-   "seccion": "clima",
-   "puntos": 18,
-   "fecha": 1798380031
   }
  ]
 }
