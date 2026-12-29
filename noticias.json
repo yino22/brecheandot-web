@@ -1,6 +1,24 @@
 {
- "actualizado": 1798562461,
+ "actualizado": 1798563753,
  "items": [
+  {
+   "id": "cand-6162",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Tiroteo en templo sij de California deja un muerto y cinco heridos",
+   "texto": "🚨 A tragic shooting at a California Sikh temple has shaken the community. One person was killed and five others were injured following a shooting at a Sikh temple in California. Authorities are investigating the incident as details emerge regarding public safety and community impact.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 California, Estados Unidos — Dec 29, 2026\n\n🚨 Un trágico tiroteo en un templo sij de California sacude a la comunidad. Una persona murió y otras cinco resultaron heridas tras un tiroteo en un templo sij en California. Las autoridades investigan el incidente mientras surgen detalles sobre la seguridad pública y el impacto en la comunidad.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #California #SikhTemple #snow #brecheandot",
+   "foto": "media/cand-6162.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122154031815142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122115702075569228",
+    "instagram": "https://www.instagram.com/p/DhikPUaju7c/"
+   },
+   "seccion": "general",
+   "puntos": 75,
+   "fecha": 1798563753
+  },
   {
    "id": "diario-826994701fb3",
    "tipo": "noticia",
@@ -1833,25 +1851,6 @@
    "seccion": "economia",
    "puntos": 70,
    "fecha": 1798381300
-  },
-  {
-   "id": "cand-6142",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Tormenta de Nochebuena derriba árbol gigante en Brooklyn",
-   "texto": "🚨 Severe weather struck Brooklyn just in time for Christmas. Heavy rain and strong winds in Williamsburg knocked down a massive tree on Christmas Eve, triggering an emergency response in the neighborhood. Authorities responded quickly to secure the area and handle the obstruction caused by the severe weather in NYC. How this storm affects local holiday travel remains a concern for residents.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Brooklyn, United States — Dec 26, 2026\n\n🚨 El mal tiempo golpeó Brooklyn justo a tiempo para Navidad. Fuertes lluvias y vientos derribaron un árbol gigante en Williamsburg durante la Nochebuena, lo que provocó una respuesta de emergencia en el vecindario. Las autoridades acudieron rápidamente para asegurar la zona y atender la obstrucción causada por el clima severo en Nueva York. Cómo afecta esta tormenta a los desplazamientos locales en plena fiesta preocupa a los vecinos.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Brooklyn #NYCStorm #ChristmasEve #brecheandot",
-   "foto": "media/cand-6142.jpg",
-   "video": "media/cand-6142.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1747804553527225/",
-    "facebook_news": "https://www.facebook.com/reel/2193607164572442/",
-    "instagram": "https://www.instagram.com/reel/DhdHI-aBe80/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723985185003375885"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798380771
   }
  ]
 }
