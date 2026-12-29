@@ -1,6 +1,21 @@
 {
- "actualizado": 1798547263,
+ "actualizado": 1798548562,
  "items": [
+  {
+   "id": "senal-00c65425dc30",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "ryan seacrest",
+   "texto": "El presentador Ryan Seacrest compartió una fotografía familiar de sus celebraciones navideñas y reveló cuál es su propósito personal para el Año Nuevo.",
+   "foto": "media/senal-00c65425dc30.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.tvinsider.com/1346224/ryan-seacrest-christmas-family-photo-new-years-resolution/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798548562
+  },
   {
    "id": "senal-eb35c1b09dcf",
    "tipo": "tendencia",
@@ -1829,26 +1844,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798366397
-  },
-  {
-   "id": "cand-6140",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Conductor se sale de la carretera tras chocar con hielo negro en las montañas",
-   "texto": "🚨 Black ice is no joke: a driver shares a chilling warning after losing control. Richie Rich was driving through the mountains when his vehicle hit a patch of black ice and slid off the road. This incident highlights why mountain driving safety is critical during bad weather. Understanding how black ice works can help drivers stay safe on slippery winter roads.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Montañas (ubicación no especificada) — Dec 26, 2026\n\n🚨 El hielo negro no es broma: un conductor comparte una advertencia tras perder el control. Richie Rich conducía por las montañas cuando su vehículo pisó una placa de hielo negro y se salió de la carretera. Este incidente resalta la importancia de la seguridad vial en zonas montañosas durante el mal tiempo. Saber cómo funciona el hielo negro ayuda a prevenir accidentes en carreteras resbaladizas.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BlackIce #RoadSafety #MountainDriving #brecheandot",
-   "foto": "media/cand-6140.jpg",
-   "video": "",
-   "youtube": "SY3csy04yyM",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1196405962969229/",
-    "facebook_news": "https://www.facebook.com/reel/1500964091463424/",
-    "instagram": "https://www.instagram.com/reel/DhcrNkBzyLO/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7723922124884184334",
-    "youtube": "https://www.youtube.com/shorts/SY3csy04yyM"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798366112
   }
  ]
 }
