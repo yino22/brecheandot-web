@@ -1,6 +1,21 @@
 {
- "actualizado": 1798561025,
+ "actualizado": 1798561145,
  "items": [
+  {
+   "id": "diario-98308f71afd3",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Capitan de la Armada sigue desaparecido en caso de homicidio",
+   "texto": "Treinta y tres días después de que Ovanny Michel Quezada y su hijo pequeño fueran encontrados muertos en su apartamento en Los Ríos, República Dominicana, el capitán de la Armada John Eric Castillo Albuquerque sigue desaparecido. La policía afirma que la búsqueda del oficial continúa sin nuevos resultados.",
+   "foto": "media/diario-98308f71afd3.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/sucesos/2026/12/29/busqueda-de-capitan-john-eric-castillo-albuquerque-sigue-sin-resultado/3761210",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798561145
+  },
   {
    "id": "cand-6161",
    "tipo": "noticia",
@@ -1837,21 +1852,6 @@
    "seccion": "clima",
    "puntos": 18,
    "fecha": 1798380031
-  },
-  {
-   "id": "diario-ab51c9d7c492",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Por qué la nueva exención del 4x1000 sí podría funcionar",
-   "texto": "Cómo funciona el nuevo 4x1000 en Colombia y por qué esta exención entre cuentas propias dependerá de cada banco.",
-   "foto": "media/diario-ab51c9d7c492.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/por-que-el-nuevo-4x1000-si-podria-funcionar-donde-fracaso-la-reforma-de-2022/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798378703
   }
  ]
 }
