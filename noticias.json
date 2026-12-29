@@ -1,6 +1,21 @@
 {
- "actualizado": 1798532494,
+ "actualizado": 1798533725,
  "items": [
+  {
+   "id": "senal-0fe7b8540181",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "daredevil",
+   "texto": "Marvel ha confirmado oficialmente la ubicación temporal de la tercera temporada de la serie 'Daredevil: Born Again' dentro de la línea cronológica del Universo Cinematográfico de Marvel.",
+   "foto": "media/senal-0fe7b8540181.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798533725
+  },
   {
    "id": "senal-f47f75f21545",
    "tipo": "tendencia",
@@ -1826,21 +1841,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798350308
-  },
-  {
-   "id": "senal-8b7ce7a82e04",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "sean o'malley",
-   "texto": "Khamzat Chimaev derrotó a la leyenda de la UFC Rashad Evans en solo 42 segundos durante el evento RAF Wrestling 16.",
-   "foto": "media/senal-8b7ce7a82e04.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://bloodyelbow.com/2026/12/19/khamzat-chimaev-blasts-out-ufc-legend-rashad-evans-in-42-seconds-at-raf-wrestling-16/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798349077
   }
  ]
 }
