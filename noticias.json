@@ -1,6 +1,21 @@
 {
- "actualizado": 1798536190,
+ "actualizado": 1798537420,
  "items": [
+  {
+   "id": "senal-4f62234dfd7a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "lake tahoe weather",
+   "texto": "Una fuerte tormenta en el norte de California provocó retenciones de tráfico en la carretera interestatal 80 debido a vehículos accidentados, implementándose controles de cadenas para transitar por la zona de Lake Tahoe.",
+   "foto": "media/senal-4f62234dfd7a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798537420
+  },
   {
    "id": "senal-57a13c4a1829",
    "tipo": "tendencia",
@@ -1826,21 +1841,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798353995
-  },
-  {
-   "id": "senal-c484ea0a33f2",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "landman season 3",
-   "texto": "Los seguidores de la serie \"Landman\" buscan información actualizada sobre la fecha de estreno y el inicio de la producción de la tercera temporada.",
-   "foto": "media/senal-c484ea0a33f2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://decider.com/2026/12/26/landman-season-3-release-date-start-new-season-return/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798352766
   }
  ]
 }
