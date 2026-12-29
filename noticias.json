@@ -1,6 +1,21 @@
 {
- "actualizado": 1798569351,
+ "actualizado": 1798570972,
  "items": [
+  {
+   "id": "diario-d2f6cd87f9eb",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Sheinbaum responde a Trump y defiende la postura de México sobre Cuba",
+   "texto": "La presidenta de México, Claudia Sheinbaum, defendió la soberanía del país para mantener su propia postura diplomática sobre Cuba tras recientes comentarios de Donald Trump. Entérate de qué significa esto para las relaciones entre México y Estados Unidos.",
+   "foto": "media/diario-d2f6cd87f9eb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/shorts/sheinbaum-responde-a-trump-y-defiende-el-derecho-de-mexico-a-discrepar-sobre-cuba-tmvo13259034",
+   "seccion": "deportes",
+   "puntos": 38,
+   "fecha": 1798570972
+  },
   {
    "id": "diario-da07eb662b56",
    "tipo": "noticia",
@@ -1835,21 +1850,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798387620
-  },
-  {
-   "id": "diario-068de545c4ea",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Brooklyn Beckham y Nicola Peltz comparten fotos navideñas",
-   "texto": "Brooklyn Beckham y Nicola Peltz celebraron Navidad con pijamas rosados a juego, compartiendo fotos navideñas en Instagram que muestran por qué las publicaciones de famosos generan tanta atención online.",
-   "foto": "media/diario-068de545c4ea.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Us Weekly",
-   "url_fuente": "https://www.usmagazine.com/celebrity-news/news/brooklyn-beckham-nicola-peltz-pack-on-pda-in-christmas-pics/",
-   "seccion": "nueva-york",
-   "puntos": 35,
-   "fecha": 1798386392
   }
  ]
 }
