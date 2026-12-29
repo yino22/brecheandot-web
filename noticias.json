@@ -1,6 +1,21 @@
 {
- "actualizado": 1798544804,
+ "actualizado": 1798546033,
  "items": [
+  {
+   "id": "senal-7a79842be61a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nvidia vs anthropic",
+   "texto": "Anthropic ha lanzado nuevos avances tecnológicos que desafían el dominio de Nvidia en el sector de la inteligencia artificial, generando intensos debates en la industria.",
+   "foto": "media/senal-7a79842be61a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798546033
+  },
   {
    "id": "senal-5f635fa10438",
    "tipo": "tendencia",
@@ -1829,21 +1844,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798363937
-  },
-  {
-   "id": "senal-b2afcd641914",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "halle berry",
-   "texto": "Los directores de 'Avengers: Doomsday' revelaron los motivos por los cuales las integrantes femeninas de los X-Men tuvieron un rol secundario frente al villano Doom.",
-   "foto": "media/senal-b2afcd641914.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798362599
   }
  ]
 }
