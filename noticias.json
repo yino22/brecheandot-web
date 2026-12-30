@@ -1,6 +1,21 @@
 {
- "actualizado": 1798634284,
+ "actualizado": 1798635514,
  "items": [
+  {
+   "id": "senal-648859b4769a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "ryan smith",
+   "texto": "El propietario del Utah Hockey Club, Ryan Smith, señalo que los preparativos para albergar el esperado encuentro al aire libre Winter Classic avanzan de manera muy positiva.",
+   "foto": "media/senal-648859b4769a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.nhl.com/news/topic/winter-classic/winter-classic-2027-venue-coming-to-life-says-steve-mayer",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798635514
+  },
   {
    "id": "senal-7c7e20862a76",
    "tipo": "tendencia",
@@ -1828,21 +1843,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798452014
-  },
-  {
-   "id": "senal-40e31018e68d",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "venezuela",
-   "texto": "El jurista y académico Allan Brewer Carías regresó a Venezuela tras más de veinte años de exilio, convirtiéndose en un acontecimiento clave en el contexto de la transición política del país.",
-   "foto": "media/senal-40e31018e68d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.elnacional.com/2026/12/el-regreso-de-brewer-carias-a-venezuela-un-simbolo-de-la-transicion-tras-dos-decadas-de-exilio/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798450786
   }
  ]
 }
