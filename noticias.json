@@ -1,6 +1,21 @@
 {
- "actualizado": 1798650108,
+ "actualizado": 1798651354,
  "items": [
+  {
+   "id": "diario-c557fc1f49b1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Pasajero de United Airlines sufre quemadura al incendiarse cargador portátil",
+   "texto": "Un pasajero del vuelo 2496 de United Airlines desde Chicago O'Hare hacia Toronto resultó herido cuando un dispositivo de carga electrónico se incendió a bordo.",
+   "foto": "media/diario-c557fc1f49b1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/30/pasajero-de-united-airlines-sufre-quemadura-al-incendiarse-cargador/3762112",
+   "seccion": "dominicana",
+   "puntos": 75,
+   "fecha": 1798651354
+  },
   {
    "id": "diario-952286e786db",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "clima",
    "puntos": 15,
    "fecha": 1798472165
-  },
-  {
-   "id": "diario-0eefcddd73c7",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "EE. UU. ejecuta ataque militar de precisión en el puerto de La Habana",
-   "texto": "Donald Trump afirmó que fuerzas militares de EE. UU. bajo el Comando Sur atacaron instalaciones militares en el puerto de La Habana. Qué significa esto para Venezuela y la estabilidad política en la región.",
-   "foto": "media/diario-0eefcddd73c7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/venezuela/ataque-militar-a-cuba-pone-a-venezuela-frente-a-un-nuevo-escenario-de-presion-regional/",
-   "seccion": "economia",
-   "puntos": 88,
-   "fecha": 1798470930
   }
  ]
 }
