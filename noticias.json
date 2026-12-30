@@ -1,6 +1,22 @@
 {
- "actualizado": 1798669543,
+ "actualizado": 1798670647,
  "items": [
+  {
+   "id": "cand-6173",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Avión se sale de la pista y se incendia en Ecuador",
+   "texto": "🚨 Dramatic footage shows an aircraft skidding off the runway at Mariscal La Mar Airport in Ecuador. The aircraft caught fire after overshooting the landing strip at Mariscal La Mar Airport in Ecuador. Emergency services arrived rapidly at the scene to extinguish the flames and assist those on board. Authorities have launched an investigation into why the incident occurred and how safety protocols responded at the airport.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Cuenca, Ecuador — Dec 30, 2026\n\n🚨 Imágenes muestran un avión saliéndose de la pista en el Aeropuerto Mariscal La Mar en Ecuador. La aeronave se incendió tras salirse de la pista de aterrizaje en el Aeropuerto Mariscal La Mar en Ecuador. Los servicios de emergencia se desplegaron rápidamente para sofocar el fuego y atender a los ocupantes. Las autoridades iniciaron una investigación sobre por qué ocurrió el accidente y las condiciones de seguridad operacional.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Ecuador #Aviation #MariscalLaMar #myfirstwatchorder #firstwatch #brecheandot",
+   "foto": "media/cand-6173.jpg",
+   "video": "",
+   "youtube": "ba1IKGBQx_I",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/ba1IKGBQx_I"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798670647
+  },
   {
    "id": "cand-6172",
    "tipo": "noticia",
@@ -1838,21 +1854,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798487192
-  },
-  {
-   "id": "diario-1371d4b9c70b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Como cuidar tu estomago en Navidad",
-   "texto": "Consejos de salud de Listin Diario explican como la temporada navideña afecta la digestion y como funcionan los buenos habitos alimenticios para prevenir problemas estomacales.",
-   "foto": "media/diario-1371d4b9c70b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/sector-salud/20261228/como-cuidar-estomago-festividades-navidenas_935272.html",
-   "seccion": "dominicana",
-   "puntos": 25,
-   "fecha": 1798486653
   }
  ]
 }
