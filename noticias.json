@@ -1,6 +1,21 @@
 {
- "actualizado": 1798611928,
+ "actualizado": 1798613158,
  "items": [
+  {
+   "id": "senal-a2d7372edfe3",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "a24",
+   "texto": "La productora A24 ha descrito oficialmente su película más grande hasta la fecha como una épica de acción y fantasía con estilo 'lynchiano'.",
+   "foto": "media/senal-a2d7372edfe3.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://movieweb.com/elden-ring-movie-cailee-spaeny-lynchian-a24/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798613158
+  },
   {
    "id": "senal-adf8dba35bde",
    "tipo": "tendencia",
@@ -1831,21 +1846,6 @@
    "seccion": "dominicana",
    "puntos": 55,
    "fecha": 1798404651
-  },
-  {
-   "id": "diario-f0b2e1572a93",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Emma Watson anuncia gran cambio de carrera tras graduarse de Oxford",
-   "texto": "Emma Watson cambio de carrera graduacion Universidad de Oxford peliculas y Hollywood explicados.",
-   "foto": "media/diario-f0b2e1572a93.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439117/emma-watson-establishing-public-storytelling-institute-after-oxford?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 75,
-   "fecha": 1798403415
   }
  ]
 }
