@@ -1,6 +1,21 @@
 {
- "actualizado": 1798661959,
+ "actualizado": 1798663605,
  "items": [
+  {
+   "id": "diario-57f474daf3f2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Amanda Seyfried revela por qué casi rechaza Mamma Mia 2",
+   "texto": "La actriz admitió que dudó en regresar como Sophie debido a un gran cambio en su vida. Descubre por qué Amanda Seyfried casi se pierde la secuela y qué significa esto para la franquicia Mamma Mia.",
+   "foto": "media/diario-57f474daf3f2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439177/amanda-seyfried-almost-turned-down-mamma-mia-2-after-welcoming-first-baby?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798663605
+  },
   {
    "id": "diario-0d9fd42c4734",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "clima",
    "puntos": 65,
    "fecha": 1798484146
-  },
-  {
-   "id": "diario-50ac3d2b568e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Cancelan XO, Kitty: Así reaccionó Anna Cathcart",
-   "texto": "Netflix canceló XO, Kitty, y la protagonista Anna Cathcart compartió su reacción tras el final de la serie. Aquí te contamos por qué no habrá tercera temporada.",
-   "foto": "media/diario-50ac3d2b568e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439132/xo-kittys-anna-cathcart-shares-when-she-knew-show-was-canceled?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1798482913
   }
  ]
 }
