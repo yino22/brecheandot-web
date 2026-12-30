@@ -1,6 +1,26 @@
 {
- "actualizado": 1798643350,
+ "actualizado": 1798643505,
  "items": [
+  {
+   "id": "cand-6167",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Severas inundaciones nocturnas azotan el condado de Marin, California",
+   "texto": "🚨 Heavy storm rains triggered severe overnight flooding across Marin County in Northern California. Rising floodwaters submerged roadways and impacted properties following intense storm activity in Northern California. Emergency teams responded to calls throughout the night to assist affected residents. Here is how it affects local transportation and safety in the area while cleanup efforts begin.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Marin County, California, Estados Unidos — Dec 30, 2026\n\n🚨 Intensas lluvias provocaron severas inundaciones nocturnas en el condado de Marin, en el norte de California. El aumento del nivel del agua anegó calles y afectó propiedades tras las intensas tormentas registradas en el norte de California. Los equipos de emergencia atendieron llamadas durante toda la noche para brindar auxilio a los residentes. Revisa cómo afecta la movilidad y la seguridad en la zona mientras inician las labores de rescate.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #MarinCounty #CaliforniaFloods #lacrossewisalon #downtownlacrosse #country #brecheandot",
+   "foto": "media/cand-6167.jpg",
+   "video": "",
+   "youtube": "_7ijo6GukBE",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/969964086085290/",
+    "facebook_news": "https://www.facebook.com/reel/1163406893179054/",
+    "instagram": "https://www.instagram.com/reel/Dhk8Qo5p6ME/",
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7725113585189506317",
+    "youtube": "https://www.youtube.com/shorts/_7ijo6GukBE"
+   },
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798643505
+  },
   {
    "id": "diario-22e05628ca0f",
    "tipo": "noticia",
@@ -1835,21 +1855,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798463096
-  },
-  {
-   "id": "senal-1b3370908de2",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "49ers loss impacts detroit lions",
-   "texto": "La derrota de los 49ers de San Francisco ante los Chiefs de Kansas City altera la lucha directa por el primer puesto y la ventaja de localía en la conferencia NFC.",
-   "foto": "media/senal-1b3370908de2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nfl/articles/49ers-loss-chiefs-means-chances-120432733.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798461861
   }
  ]
 }
