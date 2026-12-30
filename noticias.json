@@ -1,6 +1,21 @@
 {
- "actualizado": 1798658237,
+ "actualizado": 1798659465,
  "items": [
+  {
+   "id": "diario-8a857901a9b7",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Tu lectura de tarot para 2027 ahora incluye una lista de compras",
+   "texto": "E! News publicó un vistazo satírico a las lecturas de tarot para 2027 combinadas con productos de consumo, explorando cómo el comercialismo se integra con las tendencias de bienestar.",
+   "foto": "media/diario-8a857901a9b7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439156/2027-tarot-reading-and-shopping-picks-for-every-zodiac-sign?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 15,
+   "fecha": 1798659465
+  },
   {
    "id": "diario-097af9c42db2",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "dominicana",
    "puntos": 85,
    "fecha": 1798480287
-  },
-  {
-   "id": "diario-7451b1a9c7eb",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Kim Kardashian y Foodgod se reúnen en foto rara",
-   "texto": "Kim Kardashian y Jonathan Foodgod Cheban posaron juntos en una foto rara, meses después de aclarar los rumores sobre un distanciamiento.",
-   "foto": "media/diario-7451b1a9c7eb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439125/kim-kardashian-jonathan-foodgod-cheban-pose-in-rare-photo?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 25,
-   "fecha": 1798479053
   }
  ]
 }
