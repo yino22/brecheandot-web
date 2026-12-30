@@ -1,6 +1,21 @@
 {
- "actualizado": 1798620668,
+ "actualizado": 1798621898,
  "items": [
+  {
+   "id": "senal-b5c2dfdc7bcc",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "brisbane bullets",
+   "texto": "Los Brisbane Bullets se enfrentan a los Adelaide 36ers en un esperado encuentro de baloncesto programado para el 30 de diciembre de 2026. El partido genera gran expectación entre los aficionados y analistas deportivos de cara a las apuestas y pronósticos del torneo.",
+   "foto": "media/senal-b5c2dfdc7bcc.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.sportsgambler.com/betting-tips/basketball/brisbane-bullets-vs-adelaide-36ers-prediction-odds-2026-12-30/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798621898
+  },
   {
    "id": "senal-86aa1e519097",
    "tipo": "tendencia",
@@ -1823,21 +1838,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798437201
-  },
-  {
-   "id": "senal-81fe0c9aef32",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "isaiah likely",
-   "texto": "El jugador Isaiah Likely se prepara para disputar un partido con pronósticos y apuestas de rendimiento individual ('player props') en el enfrentamiento entre los Giants y los Lions.",
-   "foto": "media/senal-81fe0c9aef32.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/betting/articles/giants-vs-lions-player-props-030002166.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798435970
   }
  ]
 }
