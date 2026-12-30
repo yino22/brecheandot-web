@@ -1,6 +1,21 @@
 {
- "actualizado": 1798582503,
+ "actualizado": 1798607007,
  "items": [
+  {
+   "id": "senal-dd2ef293b657",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "utah football",
+   "texto": "Los equipos de fútbol americano universitario de Miami y Utah se enfrentan en el esperado partido del Fiesta Bowl, correspondiente a los playoffs de la temporada.",
+   "foto": "media/senal-dd2ef293b657.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-viewers-guide-everything-to-know-ahead-of-miami-utah-fiesta-bowl-150842701.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798607007
+  },
   {
    "id": "diario-deedfdaf8a59",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "entretenimiento",
    "puntos": 25,
    "fecha": 1798398631
-  },
-  {
-   "id": "diario-634cd96b0f16",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Navidad en Colombia: cae gasto en restaurantes y entretenimiento",
-   "texto": "BBVA Research reporta que el gasto en restaurantes cayó 8,6% y el entretenimiento bajó 7,6% en Colombia. Así es como esta desaceleración económica afecta el comercio local y el bolsillo.",
-   "foto": "media/diario-634cd96b0f16.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/la-navidad-en-colombia-se-modera-cae-gasto-en-restaurantes-y-entretenimiento-y-el-black-friday-perdio-fuerza/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798397400
   }
  ]
 }
