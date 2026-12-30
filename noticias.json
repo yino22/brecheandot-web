@@ -1,6 +1,21 @@
 {
- "actualizado": 1798633053,
+ "actualizado": 1798634284,
  "items": [
+  {
+   "id": "senal-7c7e20862a76",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "lindsay clancy",
+   "texto": "Lindsay Clancy compareció nuevamente ante los tribunales en preparación para su nuevo juicio programado para marzo, tras enfrentar cargos por la muerte de sus tres hijos.",
+   "foto": "media/senal-7c7e20862a76.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://abcnews.com/US/lindsay-clancy-back-court-ahead-march-retrial/story?id=139250665",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798634284
+  },
   {
    "id": "senal-4fd70e9bc113",
    "tipo": "tendencia",
@@ -1828,21 +1843,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798450786
-  },
-  {
-   "id": "senal-5f22abe5db14",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "brad pitt movies cliff booth",
-   "texto": "La actriz Elizabeth Debicki reveló detalles sobre su participación junto a Brad Pitt en 'The Further Mis-Adventures of Cliff Booth', incluyendo una escena de bofetada y un momento improvisado.",
-   "foto": "media/senal-5f22abe5db14.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798449554
   }
  ]
 }
