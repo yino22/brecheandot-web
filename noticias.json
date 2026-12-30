@@ -1,6 +1,21 @@
 {
- "actualizado": 1798644579,
+ "actualizado": 1798645907,
  "items": [
+  {
+   "id": "diario-a0d4dfa9c35e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Prisión preventiva para hombre por feminicidio en Navarrete",
+   "texto": "El Juzgado de Santiago impuso tres meses de prisión preventiva a Radhamés de la Rosa Jáquez por el asesinato de su expareja y herir a un hombre en Navarrete. Palabras clave: feminicidio en Santiago, justicia República Dominicana, qué significa la prisión preventiva en este caso.",
+   "foto": "media/diario-a0d4dfa9c35e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/justicia/2026/12/30/prision-preventiva-para-hombre-acusado-de-matar-a-su-expareja/3762163",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798645907
+  },
   {
    "id": "diario-fa21a9ba314f",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "economia",
    "puntos": 85,
    "fecha": 1798466427
-  },
-  {
-   "id": "diario-fc18e7ee558e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Concejo de NYC enfocado en asequibilidad para 2027",
-   "texto": "La presidenta del Concejo Municipal de Nueva York, Julie Menin, y el lider de la mayoria, Shaun Abreu, discutieron la asequibilidad en la ciudad y los retos futuros, explicando como afecta a los residentes locales.",
-   "foto": "media/diario-fc18e7ee558e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/28/julie-menin-estamos-comprometidos-con-la-asequibilidad/",
-   "seccion": "nueva-york",
-   "puntos": 15,
-   "fecha": 1798464330
   }
  ]
 }
