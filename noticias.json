@@ -1,6 +1,21 @@
 {
- "actualizado": 1798642118,
+ "actualizado": 1798643350,
  "items": [
+  {
+   "id": "diario-22e05628ca0f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Zach Bryan y su esposa Samantha Leonard esperan su primer hijo",
+   "texto": "El cantante de música country Zach Bryan y su esposa Samantha Leonard anunciaron que esperan su primer hijo juntos, compartiendo la noticia con fanáticos de todo el mundo.",
+   "foto": "media/diario-22e05628ca0f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439167/zach-bryans-wife-samantha-leonard-pregnant-expecting-their-first-baby?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 65,
+   "fecha": 1798643350
+  },
   {
    "id": "diario-86f45c68241b",
    "tipo": "noticia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798461861
-  },
-  {
-   "id": "senal-afb067e9da27",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "cbs news",
-   "texto": "Se anunciaron los invitados oficiales que participarán en el programa dominical de entrevistas politiques y actualidad Face the Nation, conducido por Margaret Brennan.",
-   "foto": "media/senal-afb067e9da27.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.cbsnews.com/news/face-the-nation-with-margaret-brennan-guests-dec-27-2026/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798460632
   }
  ]
 }
