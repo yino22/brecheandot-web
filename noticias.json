@@ -1,6 +1,21 @@
 {
- "actualizado": 1798623131,
+ "actualizado": 1798624364,
  "items": [
+  {
+   "id": "senal-cd2d9bf23f93",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "princess kate parenting christmas outing",
+   "texto": "La princesa Kate generó gran repercusión en las redes sociales tras un reciente evento navideño, desatando diversos comentarios y debates entre los expertos reales sobre su estilo de crianza.",
+   "foto": "media/senal-cd2d9bf23f93.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ugly-truth-kate-viral-moment-220822091.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798624364
+  },
   {
    "id": "senal-d61f671fddb1",
    "tipo": "tendencia",
@@ -1823,21 +1838,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798439660
-  },
-  {
-   "id": "senal-c011dd3ffdd8",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "brad pitt streaming movie number one",
-   "texto": "‘Heart of the Beast’ ending explained: Does Odin the dog die in the Brad Pitt film?",
-   "foto": "media/senal-c011dd3ffdd8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://decider.com/2026/12/24/heart-of-the-beast-ending-explained-does-the-dog-die/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798438430
   }
  ]
 }
