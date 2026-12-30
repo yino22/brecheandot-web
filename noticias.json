@@ -1,6 +1,21 @@
 {
- "actualizado": 1798619326,
+ "actualizado": 1798620668,
  "items": [
+  {
+   "id": "senal-86aa1e519097",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "sfo",
+   "texto": "El Aeropuerto Internacional de San Francisco anticipa retrasos de varias horas y algunas cancelaciones en los vuelos con destino a sus instalaciones.",
+   "foto": "media/senal-86aa1e519097.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798620668
+  },
   {
    "id": "senal-481379e20142",
    "tipo": "tendencia",
@@ -1823,21 +1838,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798435970
-  },
-  {
-   "id": "senal-e7fb5e258ba2",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "jaguars nfl standings",
-   "texto": "Los Denver Broncos aseguraron su clasificación a los playoffs de la temporada 2026-27 de la NFL, lo que provocó una actualización en el panorama de la tabla de posiciones y el cuadro de la postemporada.",
-   "foto": "media/senal-e7fb5e258ba2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://bleacherreport.com/articles/25545753-updated-2026-27-nfl-playoffs-bracket-picture-and-standings-after-bo-nix-broncos-clinch-berth",
-   "seccion": "deportes",
-   "puntos": null,
-   "fecha": 1798434740
   }
  ]
 }
