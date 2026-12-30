@@ -1,6 +1,21 @@
 {
- "actualizado": 1798645907,
+ "actualizado": 1798647138,
  "items": [
+  {
+   "id": "diario-7bb418ce68ef",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere portero del Santos en trágico accidente en bote",
+   "texto": "El portero del Santos y su familia fallecieron en un accidente marítimo en Búzios, Brasil. Esta repentina pérdida ha consternado a toda la comunidad deportiva.",
+   "foto": "media/diario-7bb418ce68ef.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/deportes/futbol/2026/12/30/luto-en-el-futbol-brasileno-por-la-muerte-del-portero-del-santos-2198042/",
+   "seccion": "deportes",
+   "puntos": 55,
+   "fecha": 1798647138
+  },
   {
    "id": "diario-a0d4dfa9c35e",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "economia",
    "puntos": 45,
    "fecha": 1798467803
-  },
-  {
-   "id": "diario-228303bcb338",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Futuros de Wall Street caen tras anuncio de Trump de ataque a Cuba y ley de chips",
-   "texto": "Los futuros del Nasdaq-100 bajaron un 1.2% tras el anuncio de Donald Trump sobre un ataque a Cuba y cambios en la ley de chips de IA. Descubre qué significa esto para las acciones de Nvidia y Micron ante la incertidumbre en el sector tecnológico.",
-   "foto": "media/diario-228303bcb338.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Yahoo Finanzas",
-   "url_fuente": "https://www.comercio.tv/p/futuros-wall-street-28-diciembre-cuba-chips?.tsrc=rss",
-   "seccion": "economia",
-   "puntos": 85,
-   "fecha": 1798466427
   }
  ]
 }
