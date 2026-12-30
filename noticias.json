@@ -1,6 +1,21 @@
 {
- "actualizado": 1798607007,
+ "actualizado": 1798608241,
  "items": [
+  {
+   "id": "senal-6fb5e43afe83",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "philly",
+   "texto": "Un adolescente de Filadelfia murió tras recibir un disparo en un tiroteo ocurrido en la víspera de Navidad, lo que ha generado profunda consternación en su comunidad.",
+   "foto": "media/senal-6fb5e43afe83.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://6abc.com/post/took-star-sky-philly-teen-remembered-fatal-christmas-eve-shooting/20206456/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798608241
+  },
   {
    "id": "senal-dd2ef293b657",
    "tipo": "tendencia",
@@ -1831,21 +1846,6 @@
    "seccion": "entretenimiento",
    "puntos": 35,
    "fecha": 1798399882
-  },
-  {
-   "id": "diario-93a908ac2379",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Zaire Franklin de los Packers responde a acusaciones de juego sucio",
-   "texto": "El linebacker de los Green Bay Packers, Zaire Franklin, abordó la controversia sobre una tacleada que lesionó al jugador de los Chicago Bears, Kyle Monangai. Por qué estas jugadas dividen opiniones en la NFL genera debate.",
-   "foto": "media/diario-93a908ac2379.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439114/zaire-franklin-reacts-to-dirty-kyle-monangai-play-allegations?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 25,
-   "fecha": 1798398631
   }
  ]
 }
