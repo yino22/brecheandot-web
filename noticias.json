@@ -1,6 +1,21 @@
 {
- "actualizado": 1798643505,
+ "actualizado": 1798644579,
  "items": [
+  {
+   "id": "diario-fa21a9ba314f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Avión de Frontier Airlines es evacuado en LaGuardia por amenaza de bomba",
+   "texto": "Un vuelo de Frontier Airlines procedente de Detroit fue evacuado en el aeropuerto de LaGuardia en Nueva York tras una amenaza de bomba, activando un operativo de emergencia.",
+   "foto": "media/diario-fa21a9ba314f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/30/evacuan-avion-de-frontier-airlines-en-laguardia-por-amenaza-de-bomba/",
+   "seccion": "nueva-york",
+   "puntos": 75,
+   "fecha": 1798644579
+  },
   {
    "id": "cand-6167",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "nueva-york",
    "puntos": 15,
    "fecha": 1798464330
-  },
-  {
-   "id": "senal-861a852a76ce",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "rwanda",
-   "texto": "Ruanda ha implementado nuevas normativas destinadas a fortalecer la protección de la salud vegetal en el país.",
-   "foto": "media/senal-861a852a76ce.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.newtimes.co.rw/article/41520/news/agriculture/five-things-to-know-about-rwandas-new-plant-health-protection-rules",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798463096
   }
  ]
 }
