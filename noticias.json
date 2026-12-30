@@ -1,6 +1,21 @@
 {
- "actualizado": 1798638642,
+ "actualizado": 1798639213,
  "items": [
+  {
+   "id": "diario-c0439a93cd87",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Ataque militar de EEUU en Cuba desata esperanza en el exilio de Miami",
+   "texto": "Tras un ataque militar de Estados Unidos el 28 de diciembre contra instalaciones en La Habana, el exilio cubano en Miami cree que el gobierno comunista caerá pronto. Por qué esto ocurre y qué significa esto para el futuro de Cuba genera altas expectativas entre activistas como José Batista Falcón.",
+   "foto": "media/diario-c0439a93cd87.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/videos/mundo/estados-unidos/2026/12/30/exilio-cubano-en-miami-espera-un-desenlace-en-cuba/3762052",
+   "seccion": "dominicana",
+   "puntos": 90,
+   "fecha": 1798639213
+  },
   {
    "id": "cand-6168",
    "tipo": "noticia",
@@ -1830,22 +1845,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798456933
-  },
-  {
-   "id": "cand-6152",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Ataque del Ejército de EE.UU. en La Habana: Pánico en las calles de Cuba",
-   "texto": "🚨 Chaos erupts in Havana as the U.S. Army launches an offensive on the Cuban capital. Civilians are seen running for safety in Havana as U.S. Army forces initiate an attack on the city. The move is described as an attempt by Donald Trump to seize control of the nation. Here is why the U.S. military intervention in Cuba is happening now.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 La Habana, Cuba — Dec 28, 2026\n\n🚨 Caos en La Habana tras el inicio de un ataque del Ejército de EE.UU. contra la capital. Habitantes de La Habana escapan entre el pánico ante el inicio de un ataque del Ejército de EE.UU. en la capital cubana. La acción se reporta como un intento de Donald Trump por tomar el poder en la isla. Te contamos por qué el ataque a Cuba está ocurriendo en este momento.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Cuba #Havana #USArmy #CubaNoEsUnaAmenaza #snow #brecheandot",
-   "foto": "media/cand-6152.jpg",
-   "video": "media/cand-6152.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhfXtszOE4-/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798456369
   }
  ]
 }
