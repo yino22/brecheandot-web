@@ -1,6 +1,21 @@
 {
- "actualizado": 1798613158,
+ "actualizado": 1798614387,
  "items": [
+  {
+   "id": "senal-6073c64be851",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "fresno weather",
+   "texto": "El zoológico de San Francisco anunció el cierre de sus instalaciones para este sábado debido a las intensas condiciones climáticas y la tormenta en la región.",
+   "foto": "media/senal-6073c64be851.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.sfgate.com/news/bayarea/article/sf-zoo-to-close-saturday-because-of-stormy-22597748.php",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798614387
+  },
   {
    "id": "senal-a2d7372edfe3",
    "tipo": "tendencia",
@@ -1831,21 +1846,6 @@
    "seccion": "clima",
    "puntos": 75,
    "fecha": 1798405885
-  },
-  {
-   "id": "diario-6904170d8d45",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere Denosh Bennett, bailarina de Mariah Carey, a los 50 años",
-   "texto": "Denosh Bennett, conocida por su trabajo como bailarina de Mariah Carey, falleció a los 50 años. Seguidores y colegas buscan detalles sobre la trayectoria y la muerte de Denosh Bennett.",
-   "foto": "media/diario-6904170d8d45.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/entretenimiento/musica/20261227/denosh-bennett-bailarina-mariah-carey-muere-50-anos_935185.html",
-   "seccion": "dominicana",
-   "puntos": 55,
-   "fecha": 1798404651
   }
  ]
 }
