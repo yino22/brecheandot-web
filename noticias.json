@@ -1,6 +1,21 @@
 {
- "actualizado": 1798654400,
+ "actualizado": 1798655637,
  "items": [
+  {
+   "id": "diario-93007bec8685",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Alcalde Zohran Mamdani pide evitar conducir en Manhattan este 31 de diciembre",
+   "texto": "El alcalde de Nueva York, Zohran Mamdani, pide a los conductores dejar sus autos en casa en Manhattan este 31 de diciembre de 2026, explicando cómo te afecta en el tráfico.",
+   "foto": "media/diario-93007bec8685.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/30/evite-conducir-este-31-de-diciembre-en-manhattan/",
+   "seccion": "nueva-york",
+   "puntos": 25,
+   "fecha": 1798655637
+  },
   {
    "id": "diario-50c21087a7c7",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798476555
-  },
-  {
-   "id": "diario-eafde122d55e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Miley y Billy Ray Cyrus celebran Navidad en familia y enternecen las redes",
-   "texto": "Billy Ray Cyrus y Miley Cyrus aparecen en nuevas imágenes navideñas publicadas por Elizabeth Hurley. Busca noticias de la familia Miley Cyrus para ver cómo funciona la reunión de la familia Cyrus en vacaciones.",
-   "foto": "media/diario-eafde122d55e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439126/miley-cyrus-celebrates-christmas-with-billy-ray-cyrus-elizabeth-hurley?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 68,
-   "fecha": 1798474829
   }
  ]
 }
