@@ -1,6 +1,22 @@
 {
- "actualizado": 1798668225,
+ "actualizado": 1798669364,
  "items": [
+  {
+   "id": "cand-6172",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Condiciones invernales empeoran rápidamente en la I-80 Oeste de Truckee",
+   "texto": "🚨 Travel conditions are becoming dangerous as a winter storm hits a major California highway. Heavy snow and reduced visibility are impacting Interstate 80 West near Truckee, California. Drivers are facing hazardous road conditions as the weather worsens in the Sierra Nevada region. This is why Sierra Nevada winter storms often lead to chain requirements and travel delays.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Truckee, California, Estados Unidos — Dec 30, 2026\n\n🚨 Las condiciones de viaje se vuelven peligrosas tras la llegada de una tormenta a una ruta clave de California. Fuertes nevadas y visibilidad reducida están afectando la Interestatal 80 Oeste cerca de Truckee, California. Los conductores enfrentan condiciones peligrosas mientras el clima empeora en la región de Sierra Nevada. Por qué las tormentas de Sierra Nevada suelen provocar requisitos de cadenas y retrasos viales.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Truckee #I80 #CaliforniaSnow #WinterStorm #leadvilletrain #brecheandot",
+   "foto": "media/cand-6172.jpg",
+   "video": "",
+   "youtube": "IvSvjUHVAjg",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/IvSvjUHVAjg"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798669363
+  },
   {
    "id": "diario-f97d5748f6b2",
    "tipo": "noticia",
@@ -1837,21 +1853,6 @@
    "seccion": "dominicana",
    "puntos": 25,
    "fecha": 1798486653
-  },
-  {
-   "id": "diario-8c2e57ebfb42",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Cómo gastar tus tarjetas de regalo navideñas",
-   "texto": "E! News publicó una guía de compras sobre tarjetas de regalo navideñas y cómo usarlas en compras de lujo, explicando qué significa esto para las tendencias de consumo.",
-   "foto": "media/diario-8c2e57ebfb42.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439130/what-to-buy-with-your-holiday-gift-cards-for-a-more-luxurious-2027?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 15,
-   "fecha": 1798485419
   }
  ]
 }
