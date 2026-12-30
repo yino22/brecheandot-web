@@ -1,6 +1,21 @@
 {
- "actualizado": 1798655637,
+ "actualizado": 1798656869,
  "items": [
+  {
+   "id": "diario-cd808015458a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "La madre de Seth Rogen se enfrenta a Joyce Carol Oates",
+   "texto": "Sandy Rogen reaccionó en redes sociales luego de que la novelista Joyce Carol Oates criticara el aspecto físico de Seth Rogen en una reseña, desatando un debate sobre la cultura de las celebridades.",
+   "foto": "media/diario-cd808015458a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439173/seth-rogens-mom-sandy-rogen-slams-joyce-carol-oates-for-unattractive-post?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798656869
+  },
   {
    "id": "diario-93007bec8685",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "entretenimiento",
    "puntos": 35,
    "fecha": 1798477795
-  },
-  {
-   "id": "diario-d90ab100c1ba",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "La confianza en el gobierno de Milei cae al nivel más bajo de su gestión",
-   "texto": "El Índice de Confianza en el Gobierno elaborado por la Universidad Torcuato Di Tella sufrió una fuerte caída en diciembre y borró los repuntes previos. Te explicamos qué significa esto para las reformas económicas de Javier Milei en Argentina.",
-   "foto": "media/diario-d90ab100c1ba.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/confianza-en-el-gobierno-de-milei-se-hunde-en-diciembre-y-vuelve-al-piso-de-su-gestion/",
-   "seccion": "economia",
-   "puntos": 25,
-   "fecha": 1798476555
   }
  ]
 }
