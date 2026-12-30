@@ -1,6 +1,21 @@
 {
- "actualizado": 1798652780,
+ "actualizado": 1798654400,
  "items": [
+  {
+   "id": "diario-50c21087a7c7",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Desempleo en Chile baja al 9,7%",
+   "texto": "La tasa de desempleo en Chile cae al 9,7 por ciento en noviembre con 83000 empleos creados, explicando cómo te afecta según las proyecciones de Scotiabank para 2027.",
+   "foto": "media/diario-50c21087a7c7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/chile/las-cifras-de-desempleo-le-dan-un-respiro-a-chile-cual-fue-la-reaccion-del-gobierno/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798654400
+  },
   {
    "id": "diario-9fc11755508f",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "entretenimiento",
    "puntos": 68,
    "fecha": 1798474829
-  },
-  {
-   "id": "diario-6bdba7f2e5e6",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nueva York 2026: Entre el progreso urbano y la inseguridad",
-   "texto": "Las administraciones estatal y municipal reportan mejoras en transporte y vivienda. Descubre por qué la seguridad en Nueva York sigue preocupando y cómo te afecta el plan 2026.",
-   "foto": "media/diario-6bdba7f2e5e6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/28/nueva-york-en-2026-entre-el-progreso-y-la-sombra-de-la-inseguridad/",
-   "seccion": "nueva-york",
-   "puntos": 25,
-   "fecha": 1798473460
   }
  ]
 }
