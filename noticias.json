@@ -1,6 +1,21 @@
 {
- "actualizado": 1798656869,
+ "actualizado": 1798658237,
  "items": [
+  {
+   "id": "diario-097af9c42db2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Colombia da 15 días a militares para frenar minería ilegal",
+   "texto": "El presidente Gustavo Petro ordenó a la Fuerza Pública de Colombia destruir maquinaria de minería ilegal en 15 días, explicando por qué los comandantes infractores serán destituidos.",
+   "foto": "media/diario-097af9c42db2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/de-la-espriella-da-15-dias-a-la-fuerza-publica-para-desmantelar-maquinaria-de-mineria-ilegal-en-colombia/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798658237
+  },
   {
    "id": "diario-cd808015458a",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "entretenimiento",
    "puntos": 25,
    "fecha": 1798479053
-  },
-  {
-   "id": "diario-da46dbce6e17",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Marilee Fiebig rompe el silencio sobre su boda con Andrew Shue",
-   "texto": "Marilee Fiebig rompió el silencio sobre su matrimonio con Andrew Shue, ex esposo de Amy Robach, explicando qué significa esto para su familia.",
-   "foto": "media/diario-da46dbce6e17.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439128/marilee-fiebig-breaks-silence-on-marriage-with-andrew-shue?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 35,
-   "fecha": 1798477795
   }
  ]
 }
