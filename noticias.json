@@ -1,6 +1,21 @@
 {
- "actualizado": 1798647138,
+ "actualizado": 1798648713,
  "items": [
+  {
+   "id": "diario-417c2f1460cb",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Joven de 25 años muere bajo custodia en la cárcel de Rikers Island",
+   "texto": "Dominique Tombeau, de 25 años, falleció mientras permanecía bajo custodia en el complejo penitenciario de Rikers Island. El hecho vuelve a poner en debate la atención médica y la seguridad en las cárceles de Nueva York.",
+   "foto": "media/diario-417c2f1460cb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/30/muere-un-joven-de-25-anos-bajo-custodia-en-rikers-island/",
+   "seccion": "nueva-york",
+   "puntos": 38,
+   "fecha": 1798648713
+  },
   {
    "id": "diario-7bb418ce68ef",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "dominicana",
    "puntos": 65,
    "fecha": 1798469367
-  },
-  {
-   "id": "diario-a0bda4125596",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Milei viaja a EE.UU. para cenar con Trump tras criticar a Cuba",
-   "texto": "El presidente argentino Javier Milei viaja a Estados Unidos para participar en una cena de la iniciativa Escudo de las Américas impulsada por Donald Trump, tras los ataques de EE.UU. en La Habana y las críticas de Milei al socialismo. Qué significa esto para la seguridad regional y las relaciones bilaterales.",
-   "foto": "media/diario-a0bda4125596.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-vuelve-a-viajar-a-estados-unidos-tras-sus-criticas-al-regimen-cubano-y-al-socialismo/",
-   "seccion": "economia",
-   "puntos": 45,
-   "fecha": 1798467803
   }
  ]
 }
