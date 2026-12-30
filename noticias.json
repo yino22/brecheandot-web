@@ -1,6 +1,21 @@
 {
- "actualizado": 1798664871,
+ "actualizado": 1798666655,
  "items": [
+  {
+   "id": "diario-b236a9de04b2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Diane von Furstenberg publica selfies en traje de baño",
+   "texto": "La diseñadora de moda Diane von Furstenberg publicó selfies en traje de baño antes de cumplir 80 años el 31 de diciembre, inspirando a sus fans. Por qué envejecer con confianza importa en la moda.",
+   "foto": "media/diario-b236a9de04b2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439176/diane-von-furstenberg-shares-bathing-suit-selfies-ahead-of-80th-birthday?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798666655
+  },
   {
    "id": "diario-e3b29ecb2ca8",
    "tipo": "noticia",
@@ -1838,23 +1853,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798484857
-  },
-  {
-   "id": "cand-6153",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Inundaciones en New Jersey provocan rescates acuáticos y Estado de Emergencia",
-   "texto": "🚨 Severe Christmas Eve flooding left drivers stranded in deep water in New Jersey. Floodwaters closed Brooklawn Circle on Thursday after a major Christmas Eve storm trapped multiple vehicles, requiring emergency water rescues. All 21 New Jersey counties are under a State of Emergency as a strong nor'easter brings heavy rain, gusty winds, and coastal flooding threats. Here is how this severe weather in New Jersey affects holiday travel across the region.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Brooklawn, New Jersey, Estados Unidos — Dec 28, 2026\n\n🚨 Inundaciones por tormenta de Nochebuena dejaron varios vehículos atrapados en New Jersey. Las lluvias inundaron Brooklawn Circle el jueves tras una tormenta de Nochebuena que dejó varios vehículos atrapados y requirió rescates acuáticos de emergencia. Los 21 condados de New Jersey están bajo Estado de Emergencia debido a un fuerte nor'easter que trae lluvias intensas y fuertes vientos. Te contamos cómo afecta este clima extremo en New Jersey a la movilidad durante las fiestas.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#NewJersey #NJWeather #Flooding #NorEaster #christmasmealdeals #snow #brecheandot",
-   "foto": "media/cand-6153.jpg",
-   "video": "media/cand-6153.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1495356919379703/",
-    "facebook_news": "https://www.facebook.com/reel/2754690544986911/"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798484882
   }
  ]
 }
