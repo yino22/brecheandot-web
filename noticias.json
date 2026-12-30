@@ -1,6 +1,21 @@
 {
- "actualizado": 1798629369,
+ "actualizado": 1798630601,
  "items": [
+  {
+   "id": "senal-8d281d39118a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "power outages sacramento",
+   "texto": "Más de 20.000 clientes de SMUD se quedaron sin servicio eléctrico en la zona de North Highlands a causa de las condiciones meteorológicas adversas.",
+   "foto": "media/senal-8d281d39118a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.kcra.com/article/sacramento-county-power-outage-smud-storm/74814344",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798630601
+  },
   {
    "id": "senal-15c9689e6f44",
    "tipo": "tendencia",
@@ -1828,21 +1843,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798447094
-  },
-  {
-   "id": "senal-d79e1ce69349",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "美国 古巴",
-   "texto": "El presidente electo de Estados Unidos, Donald Trump, afirmó que su país ha lanzado un ataque contra Cuba, en medio de crecientes tensiones bilaterales.",
-   "foto": "media/senal-d79e1ce69349.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/simp",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798445865
   }
  ]
 }
