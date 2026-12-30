@@ -1,6 +1,21 @@
 {
- "actualizado": 1798666655,
+ "actualizado": 1798668225,
  "items": [
+  {
+   "id": "diario-f97d5748f6b2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Muere futbolista Diógenes Vinicius y su bebé en accidente de bote",
+   "texto": "El futbolista brasileño Diógenes Vinicius y su hijo de 11 meses Miguel murieron en un accidente de bote cerca de Río de Janeiro.",
+   "foto": "media/diario-f97d5748f6b2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439170/diogenes-vinicius-brazilian-soccer-star-baby-son-dead-in-boat-accident?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "deportes",
+   "puntos": 75,
+   "fecha": 1798668224
+  },
   {
    "id": "diario-b236a9de04b2",
    "tipo": "noticia",
@@ -1837,22 +1852,6 @@
    "seccion": "entretenimiento",
    "puntos": 15,
    "fecha": 1798485419
-  },
-  {
-   "id": "cand-6154",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Inundacion callejera afecta Third Avenue en Elizabeth Port",
-   "texto": "🚨 Heavy street flooding is disrupting Third Avenue in Elizabeth Port. A severe street flooding incident has been reported along Third Avenue in Elizabeth Port, causing hazardous conditions for drivers and pedestrians in the area. Local authorities are closely monitoring the water levels as severe weather impacts daily transit. This report outlines how the flooding affects local traffic and what residents should know.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Elizabeth Port, Estados Unidos — Dec 28, 2026\n\n🚨 Fuerte inundacion callejera afecta la Third Avenue en Elizabeth Port. Se reporto una severa inundacion callejera a lo largo de Third Avenue en Elizabeth Port, generando condiciones peligrosas para conductores y peatones en la zona. Las autoridades locales monitorean de cerca los niveles de agua mientras el clima afecta el tránsito diario. Este reporte detalla cómo la inundación afecta el tráfico local y lo que los residentes deben saber.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#ElizabethPort #StreetFlooding #NewJersey #traffic #snow #brecheandot",
-   "foto": "media/cand-6154.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724433573096213773"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798484857
   }
  ]
 }
