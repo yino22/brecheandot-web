@@ -1,6 +1,21 @@
 {
- "actualizado": 1798629132,
+ "actualizado": 1798629369,
  "items": [
+  {
+   "id": "senal-15c9689e6f44",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "mongolian buddhist leader",
+   "texto": "Un niño de once años ha sido nombrado como el máximo líder budista de Mongolia en un acontecimiento que ha atraído la atención internacional.",
+   "foto": "media/senal-15c9689e6f44.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798629369
+  },
   {
    "id": "cand-6165",
    "tipo": "noticia",
@@ -1828,21 +1843,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798445865
-  },
-  {
-   "id": "senal-772fee1e585c",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "msnbc",
-   "texto": "Una ley de hace 50 años está siendo utilizada para poner a prueba las medidas de control migratorio impulsadas por Donald Trump.",
-   "foto": "media/senal-772fee1e585c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.ms.now/news/news-analysis/trump-immigration-crackdown-doj-ice-lawsuit",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798444635
   }
  ]
 }
