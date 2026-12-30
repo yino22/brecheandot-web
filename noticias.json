@@ -1,6 +1,21 @@
 {
- "actualizado": 1798663605,
+ "actualizado": 1798664871,
  "items": [
+  {
+   "id": "diario-e3b29ecb2ca8",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cenizas de Clint Eastwood con su Gerente",
+   "texto": "Tras su cremación el 23 de diciembre, las cenizas de Clint Eastwood se mantienen en la casa de su manager en Carmel, California, revelando su lugar de descanso final.",
+   "foto": "media/diario-e3b29ecb2ca8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439175/clint-eastwood-resting-place-ashes-with-howard-bernstein-business-manager?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 65,
+   "fecha": 1798664871
+  },
   {
    "id": "diario-57f474daf3f2",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798484882
-  },
-  {
-   "id": "diario-88752af17a0d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Alerta de viaje en NY por tormenta invernal e inundaciones",
-   "texto": "Una nueva tormenta invernal en Nueva York y Nueva Jersey provoca retrasos en vuelos e inundaciones costeras. Aquí te contamos cómo te afecta hoy.",
-   "foto": "media/diario-88752af17a0d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/28/nueva-york-emite-alerta-de-viaje-por-segunda-tormenta-invernal-lluvias-fuertes-vientos-e-inundaciones/",
-   "seccion": "clima",
-   "puntos": 65,
-   "fecha": 1798484146
   }
  ]
 }
