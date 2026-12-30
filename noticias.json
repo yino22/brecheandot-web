@@ -1,6 +1,21 @@
 {
- "actualizado": 1798618088,
+ "actualizado": 1798619326,
  "items": [
+  {
+   "id": "senal-481379e20142",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "nicki minaj",
+   "texto": "El abogado de Kenneth Petty, esposo de Nicki Minaj, informó que fue despedido mediante un mensaje de texto en medio de la demanda civil en curso interpuesta por Jennifer Hough.",
+   "foto": "media/senal-481379e20142.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.musictimes.com/articles/113676/20261229/kenneth-pettys-longtime-attorney-says-he-was-dismissed-text-jennifer-hough-lawsuit-continues.htm",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798619326
+  },
   {
    "id": "senal-dfaab959e310",
    "tipo": "tendencia",
@@ -1823,22 +1838,6 @@
    "seccion": "deportes",
    "puntos": null,
    "fecha": 1798434740
-  },
-  {
-   "id": "cand-6151",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Vientos extremos vuelcan camiones en carreteras de Wyoming",
-   "texto": "🚨 Hard to believe winds can blow semi-trucks over, but they actually do! Severe spring winds in Wyoming are causing dangerous driving conditions, leading to flipped trailers and highway closures. The I-80 corridor between Cheyenne and Rawlins, particularly near Laramie and Elk Mountain, as well as parts of I-25 and US-85, are notorious for these high-wind hazards. Drivers are urged to avoid these routes during wind warnings.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Wyoming, United States — Dec 27, 2026\n\n🚨 ¡Es difícil creer que el viento pueda volcar camiones, pero pasa! Los fuertes vientos de primavera en Wyoming están generando condiciones peligrosas en las carreteras, provocando el vuelco de camiones y cierres viales. El corredor de la I-80 entre Cheyenne y Rawlins, especialmente cerca de Laramie y Elk Mountain, además de tramos de la I-25 y la US-85, son conocidos por estos riesgos. Se insta a los conductores a evitar estas rutas durante las alertas de viento.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Wyoming #I80 #WeatherAlert #faithoverfear #unitedstates #brecheandot",
-   "foto": "media/cand-6151.jpg",
-   "video": "media/cand-6151.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhenXaJoZSl/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798431039
   }
  ]
 }
