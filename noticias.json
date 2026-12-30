@@ -1,6 +1,21 @@
 {
- "actualizado": 1798610701,
+ "actualizado": 1798611928,
  "items": [
+  {
+   "id": "senal-adf8dba35bde",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "rebecca ferguson",
+   "texto": "La exitosa serie de ciencia ficción de Apple TV protagonizada por Rebecca Ferguson concluirá oficialmente su emisión en el año 2027.",
+   "foto": "media/senal-adf8dba35bde.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/silo-series-finale-apple-tv-most-watched-sci-fi-series/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798611928
+  },
   {
    "id": "senal-11120d949da5",
    "tipo": "tendencia",
@@ -1831,21 +1846,6 @@
    "seccion": "entretenimiento",
    "puntos": 75,
    "fecha": 1798403415
-  },
-  {
-   "id": "diario-88ce858bc509",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "¡Livvy Dunne y la estrella de la MLB Paul Skenes se comprometen!",
-   "texto": "Livvy Dunne y la estrella de la MLB Paul Skenes anunciaron su compromiso tras tres años de relación, consolidando su romance como una de las parejas más famosas del deporte.",
-   "foto": "media/diario-88ce858bc509.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439116/livvy-dunne-engaged-to-paul-skenes-after-3-years-of-dating?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "deportes",
-   "puntos": 65,
-   "fecha": 1798402180
   }
  ]
 }
