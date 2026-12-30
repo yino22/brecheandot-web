@@ -1,6 +1,23 @@
 {
- "actualizado": 1798638562,
+ "actualizado": 1798638642,
  "items": [
+  {
+   "id": "cand-6168",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Ataques mortales en Rusia y Ucrania antes de año nuevo",
+   "texto": "🚨 Deadly strikes reported in Russia and Ukraine just ahead of the new year. Russia and Ukraine carried out deadly airstrikes in the ongoing war, affecting multiple regions. Why this happens involves escalating military actions despite proposed new year ceasefire talks.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Ucrania y Rusia — Dec 30, 2026\n\n🚨 Reportan ataques mortales en Rusia y Ucrania justo antes de año nuevo. Rusia y Ucrania llevaron a cabo ataques aéreos mortales en la guerra en curso, afectando a varias regiones. Por qué ocurre esto se debe a la escalada de acciones militares a pesar de las conversaciones de alto el fuego.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #RussiaUkraine #Ceasefire #real #brecheandot",
+   "foto": "media/cand-6168.jpg",
+   "video": "",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/935239359665460_122154183711142846",
+    "facebook_news": "https://www.facebook.com/1538690892652132_122115957981569228"
+   },
+   "seccion": "general",
+   "puntos": 85,
+   "fecha": 1798638642
+  },
   {
    "id": "cand-6169",
    "tipo": "noticia",
@@ -1829,21 +1846,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798456369
-  },
-  {
-   "id": "senal-deb1a37f7344",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "notam",
-   "texto": "Fuerzas de Estados Unidos llevaron a cabo ataques contra Cuba dirigidos específicamente a su programa de misiles y drones.",
-   "foto": "media/senal-deb1a37f7344.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.huffpost.com/entry/us-attacks-cuba_n_6b3211c3e4b08ac84095df87",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798455703
   }
  ]
 }
