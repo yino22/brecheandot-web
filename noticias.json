@@ -1,6 +1,21 @@
 {
- "actualizado": 1798651354,
+ "actualizado": 1798652780,
  "items": [
+  {
+   "id": "diario-9fc11755508f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Milei abre contratos eléctricos en dólares por US$5.000M",
+   "texto": "El gobierno argentino lanzó una convocatoria para sumar 2500 MW al sistema eléctrico. Qué significa esto para el sector: las empresas podrán usar derechos de cobro para financiarse.",
+   "foto": "media/diario-9fc11755508f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-abre-un-negocio-electrico-con-contratos-en-dolares-que-podrian-superar-los-us5000-millones/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798652779
+  },
   {
    "id": "diario-c557fc1f49b1",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "nueva-york",
    "puntos": 25,
    "fecha": 1798473460
-  },
-  {
-   "id": "diario-f73f4e1db9d5",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Lunes con algunas lluvias dispersas y fuerte oleaje",
-   "texto": "Listín Diario informa sobre lluvias dispersas y fuerte oleaje en República Dominicana este lunes, afectando las actividades costeras.",
-   "foto": "media/diario-f73f4e1db9d5.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/la-republica/20261228/lunes-lluvias-dispersas-fuerte-oleaje_935260.html",
-   "seccion": "clima",
-   "puntos": 15,
-   "fecha": 1798472165
   }
  ]
 }
