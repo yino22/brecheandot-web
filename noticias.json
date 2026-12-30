@@ -1,6 +1,21 @@
 {
- "actualizado": 1798659465,
+ "actualizado": 1798660728,
  "items": [
+  {
+   "id": "diario-28f17ceba8c4",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Sharna Burgess Comparte Fotos Inéditas de su Familia Ensamblada",
+   "texto": "La bailarina Sharna Burgess compartió imágenes navideñas de su hijo Zane junto a los hijos de Brian Austin Green y Megan Fox. El festejo muestra cómo funciona una familia ensamblada en Hollywood de forma armoniosa.",
+   "foto": "media/diario-28f17ceba8c4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439172/megan-foxs-3-kids-with-brian-austin-green-shown-in-sharna-burgess-photo?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 22,
+   "fecha": 1798660728
+  },
   {
    "id": "diario-8a857901a9b7",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "entretenimiento",
    "puntos": 12,
    "fecha": 1798481680
-  },
-  {
-   "id": "diario-ec8a5b640505",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Latinoamérica reacciona a operación militar de EEUU en Cuba",
-   "texto": "Acción militar de EEUU en Cuba genera debate en Latinoamérica, alterando la política regional y planteando interrogantes sobre qué significa esto para la estabilidad regional.",
-   "foto": "media/diario-ec8a5b640505.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/las-mundiales/20261228/latinoamerica-estupor-apoyo-operacion-militar-eeuu-cuba_935297.html",
-   "seccion": "dominicana",
-   "puntos": 85,
-   "fecha": 1798480287
   }
  ]
 }
