@@ -1,5 +1,5 @@
 {
- "actualizado": 1798670728,
+ "actualizado": 1798670823,
  "items": [
   {
    "id": "cand-6173",
@@ -10,7 +10,9 @@
    "foto": "media/cand-6173.jpg",
    "video": "media/cand-6173.mp4",
    "youtube": "",
-   "redes": {},
+   "redes": {
+    "instagram": "https://www.instagram.com/reel/DhlwaOgBf88/"
+   },
    "seccion": "general",
    "puntos": null,
    "fecha": 1798670647
