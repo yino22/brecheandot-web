@@ -1,6 +1,21 @@
 {
- "actualizado": 1798660728,
+ "actualizado": 1798661959,
  "items": [
+  {
+   "id": "diario-0d9fd42c4734",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Miles de policías vigilarán Año Nuevo en Times Square por amenaza de guerra con Irán",
+   "texto": "Miles de agentes de policía vigilarán la celebración de Año Nuevo en Times Square, Nueva York, debido a los riesgos de seguridad vinculados al conflicto con Irán. Esto muestra cómo las tensiones globales afectan a los eventos locales y grandes concentraciones.",
+   "foto": "media/diario-0d9fd42c4734.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/las-mundiales/20261230/policia-vigilara-despedida-ano-times-square-debido-riesgo-guerra-iran_935566.html",
+   "seccion": "dominicana",
+   "puntos": 75,
+   "fecha": 1798661959
+  },
   {
    "id": "diario-28f17ceba8c4",
    "tipo": "noticia",
@@ -1840,21 +1855,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1798482913
-  },
-  {
-   "id": "diario-f71c24661630",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Lucero Mijares enseña cómo lucir una blusa blanca con elegancia",
-   "texto": "La celebridad Lucero Mijares compartió sus consejos de estilo sobre la blusa blanca para tendencias de invierno. Te mostramos cómo funciona combinar prendas básicas de forma elegante.",
-   "foto": "media/diario-f71c24661630.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "¡HOLA! Américas",
-   "url_fuente": "https://www.hola.com/us-es/moda/20261228943248/lucero-mijares-clave-lucir-blusa-blanca-forma-mas-elegante-diciembre-2026-enero-2027/",
-   "seccion": "entretenimiento",
-   "puntos": 12,
-   "fecha": 1798481680
   }
  ]
 }
