@@ -1,6 +1,21 @@
 {
- "actualizado": 1798630601,
+ "actualizado": 1798631827,
  "items": [
+  {
+   "id": "senal-007cd94fe9a6",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "philomena lee",
+   "texto": "Falleció a los 93 años Philomena Lee, la activista británica cuyos esfuerzos por los derechos de adopción inspiraron una galardonada película.",
+   "foto": "media/senal-007cd94fe9a6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/news/articles/cme33450xl04o",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798631827
+  },
   {
    "id": "senal-8d281d39118a",
    "tipo": "tendencia",
@@ -1828,21 +1843,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798448324
-  },
-  {
-   "id": "senal-f72a2d02cb4c",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "politico",
-   "texto": "Analistas advierten que el conflicto armado de Rusia contra Ucrania se prolongará más allá de 2027 debido a la falta de acuerdos de paz y la persistencia de las hostilidades.",
-   "foto": "media/senal-f72a2d02cb4c.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798447094
   }
  ]
 }
