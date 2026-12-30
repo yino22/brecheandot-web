@@ -1,6 +1,21 @@
 {
- "actualizado": 1798635514,
+ "actualizado": 1798636747,
  "items": [
+  {
+   "id": "diario-fe9e5fbb1b30",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Auto choca contra policía en Nueva York",
+   "texto": "Un vehículo colisionó y atropelló a un oficial de policía tras un accidente múltiple en la ciudad de Nueva York, resultando herido. Choque en Nueva York policía herido.",
+   "foto": "media/diario-fe9e5fbb1b30.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/auto-sale-disparado-contra-un-policia-tras-un-choque-multiple-en-nueva-york-tmvo13259286",
+   "seccion": "nueva-york",
+   "puntos": 85,
+   "fecha": 1798636747
+  },
   {
    "id": "senal-648859b4769a",
    "tipo": "tendencia",
@@ -1828,21 +1843,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798453243
-  },
-  {
-   "id": "senal-d54962a63507",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "the guardian",
-   "texto": "El diario The Guardian ha publicado un artículo de opinión titulado «Can we just not? A manifesto on defeating the AI apocalypse with laziness», en el cual se reflexiona sobre cómo afrontar el avance de la inteligencia artificial.",
-   "foto": "media/senal-d54962a63507.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798452014
   }
  ]
 }
