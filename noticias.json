@@ -1,6 +1,21 @@
 {
- "actualizado": 1798609470,
+ "actualizado": 1798610701,
  "items": [
+  {
+   "id": "senal-11120d949da5",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "my tsa precheck id",
+   "texto": "La Administración de Seguridad en el Transporte anunció cuatro cambios importantes en su programa PreCheck, lo que incluye una expansión significativa de la identificación sin contacto Touchless ID.",
+   "foto": "media/senal-11120d949da5.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798610701
+  },
   {
    "id": "senal-e8b2d213fb26",
    "tipo": "tendencia",
@@ -1831,21 +1846,6 @@
    "seccion": "deportes",
    "puntos": 65,
    "fecha": 1798402180
-  },
-  {
-   "id": "diario-204c684df2ef",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Gafas inteligentes causan alarma por grabaciones sin consentimiento",
-   "texto": "Una reciente encuesta revela la inquietud por las gafas inteligentes y las posibles grabaciones sin consentimiento. Entérate de cómo afecta la privacidad personal y qué significa esto para el futuro de la tecnología.",
-   "foto": "media/diario-204c684df2ef.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/tecnologia/2026/12/27/gafas-inteligentes-generan-temor-por-grabaciones-sin-consentimiento-2196266/",
-   "seccion": "dominicana",
-   "puntos": 40,
-   "fecha": 1798401143
   }
  ]
 }
