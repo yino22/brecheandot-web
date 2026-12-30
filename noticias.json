@@ -1,6 +1,21 @@
 {
- "actualizado": 1798626910,
+ "actualizado": 1798628139,
  "items": [
+  {
+   "id": "senal-e07bd2e0f231",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "furious",
+   "texto": "El editor Ralph Jean-Pierre ofreció una entrevista para hablar sobre su trabajo en la película 'Furious' y la evolución del personaje de Alice.",
+   "foto": "media/senal-e07bd2e0f231.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://awardsradar.com/2026/12/29/interview-furious-editor-ralph-jean-pierre-on-watching-alice-get-her-wings/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798628139
+  },
   {
    "id": "senal-3c73738a3d80",
    "tipo": "tendencia",
@@ -1823,21 +1838,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798443406
-  },
-  {
-   "id": "senal-455e750155c5",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "seahawks nfc 5th seed chances",
-   "texto": "El resultado del próximo partido de lunes por la noche será determinante para definir las probabilidades de los Seattle Seahawks de asegurar el quinto puesto de clasificación a los playoffs de la Conferencia Nacional.",
-   "foto": "media/senal-455e750155c5.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.mynorthwest.com/nfl/seattle-seahawks/how-mnf-impacts-seattle-seahawks-path-nfc-playoffs-fifth-seed",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798442173
   }
  ]
 }
