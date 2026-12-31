@@ -1,6 +1,21 @@
 {
- "actualizado": 1798720263,
+ "actualizado": 1798721491,
  "items": [
+  {
+   "id": "senal-288badbdd0d7",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "plane crashed",
+   "texto": "Un avión militar se estrelló contra varios edificios cerca de un aeropuerto en Ecuador, según muestran impactantes imágenes del incidente.",
+   "foto": "media/senal-288badbdd0d7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798721491
+  },
   {
    "id": "senal-89bad4b8a9b4",
    "tipo": "tendencia",
@@ -1830,26 +1845,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798539885
-  },
-  {
-   "id": "cand-6158",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Inundaciones en Nueva Jersey por desborde del río Passaic",
-   "texto": "🚨 Severe flooding hits New Jersey as the Passaic River overflows. On December 28, the Passaic River overflowed its banks, causing significant flooding in several areas of New Jersey near New York City. Authorities are maintaining high alert due to the risk of additional water level rises and are recommending caution for residents in the affected zones. How it affects travel and local communities remains a key concern as emergency teams monitor the situation.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Nueva Jersey, Estados Unidos — Dec 29, 2026\n\n🚨 Graves inundaciones afectan a Nueva Jersey tras el desborde del río Passaic. El 28 de diciembre, el río Passaic se desbordó y provocó inundaciones significativas en varias zonas de Nueva Jersey, cerca de la ciudad de Nueva York. Las autoridades mantienen alerta máxima ante el riesgo de nuevas crecidas y recomiendan precaución a los residentes de las zonas afectadas. Cómo esto afecta los desplazamientos y a las comunidades locales sigue siendo la principal preocupación mientras los equipos de emergencia monitorean la situación.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#NewJersey #Flooding #PassaicRiver #lovestory #storytime #snow #brecheandot",
-   "foto": "media/cand-6158.jpg",
-   "video": "",
-   "youtube": "ctGuwqmx1gE",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1890071872135154/",
-    "facebook_news": "https://www.facebook.com/reel/2228107491417279/",
-    "instagram": "https://www.instagram.com/reel/Dhh1ZY5yY13/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724665778875763981",
-    "youtube": "https://www.youtube.com/shorts/ctGuwqmx1gE"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798539226
   }
  ]
 }
