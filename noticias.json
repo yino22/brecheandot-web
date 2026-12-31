@@ -1,6 +1,21 @@
 {
- "actualizado": 1798709198,
+ "actualizado": 1798710425,
  "items": [
+  {
+   "id": "senal-92b1139e24b9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "china invades taiwan",
+   "texto": "El Pentágono informó que China ha ensayado maniobras militares específicas para bloquear la intervención de las fuerzas de Estados Unidos en un eventual conflicto por Taiwán.",
+   "foto": "media/senal-92b1139e24b9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798710425
+  },
   {
    "id": "senal-54067e15fd6d",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798530033
-  },
-  {
-   "id": "senal-3af3f7967af8",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "christian bale",
-   "texto": "La película de thriller y ciencia ficción protagonizada por Christian Bale dejará de estar disponible en el catálogo de Netflix esta semana.",
-   "foto": "media/senal-3af3f7967af8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://screenrant.com/christian-bale-the-prestige-leave-netflix-january-2027/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798528804
   }
  ]
 }
