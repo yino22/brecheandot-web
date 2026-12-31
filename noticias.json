@@ -1,6 +1,21 @@
 {
- "actualizado": 1798694426,
+ "actualizado": 1798695655,
  "items": [
+  {
+   "id": "senal-75a31203f152",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "跨年夜",
+   "texto": "Una fuerte masa de aire frío impacta las celebraciones de Nochevieja, activando alertas por temperaturas inferiores a los 10 grados en siete縣市, incluyendo Taipéi y Nuevo Taipéi.",
+   "foto": "media/senal-75a31203f152.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BE%86%E8%A5%B2%EF%BC%81%E9%9B%99%E5%8C%97%E7%AD%897%E7%B8%A3%E5%B8%82%E4%BD%8E%E6%BA%AB%E7%89%B9%E5%A0%B1-%E6%81%90%E4%B8%8D%E5%88%B010%E2%84%83-032911691.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798695655
+  },
   {
    "id": "senal-970fc1d2a48c",
    "tipo": "tendencia",
@@ -1839,21 +1854,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798491967
-  },
-  {
-   "id": "diario-346b767b0961",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nueva York reacciona al ataque a Cuba: exiliados y debate legal",
-   "texto": "Exiliados cubanos en Nueva York celebran la intervención mientras líderes demócratas cuestionan la legalidad del ataque. Entérate de qué significa esto para las relaciones entre Cuba y Estados Unidos.",
-   "foto": "media/diario-346b767b0961.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/28/nueva-york-reacciona-al-ataque-a-cuba-entre-lagrimas-de-esperanza-y-denuncias-de-una-guerra-ilegal/",
-   "seccion": "nueva-york",
-   "puntos": 55,
-   "fecha": 1798491875
   }
  ]
 }
