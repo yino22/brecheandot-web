@@ -1,6 +1,21 @@
 {
- "actualizado": 1798721491,
+ "actualizado": 1798722719,
  "items": [
+  {
+   "id": "senal-02727e744744",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "television show",
+   "texto": "Se han anunciado las fechas de estreno previstas para las series nuevas y las temporadas que regresan más esperadas de la televisión de cara a 2027.",
+   "foto": "media/senal-02727e744744.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://deadline.com/lists/most-anticipated-tv-shows-2027/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798722719
+  },
   {
    "id": "senal-288badbdd0d7",
    "tipo": "tendencia",
@@ -1830,21 +1845,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798541118
-  },
-  {
-   "id": "senal-7a33b4a939ae",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "snowfall",
-   "texto": "Nevadas y lluvias récord en la región del Himalaya han incrementado de manera significativa el peligro de avalanchas y deslizamientos de tierra.",
-   "foto": "media/senal-7a33b4a939ae.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/news/articles/cq788x74yjz2o",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798539885
   }
  ]
 }
