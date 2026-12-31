@@ -1,6 +1,21 @@
 {
- "actualizado": 1798712886,
+ "actualizado": 1798714116,
  "items": [
+  {
+   "id": "senal-e97d504924e2",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "weather san francisco",
+   "texto": "El Área de la Bahía de San Francisco evalúa los daños materiales causados tras el paso de una intensa tormenta impulsada por un río atmosférico.",
+   "foto": "media/senal-e97d504924e2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798714116
+  },
   {
    "id": "senal-c57a865f9c83",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798533725
-  },
-  {
-   "id": "senal-f47f75f21545",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "seahawks playoff picture after lions",
-   "texto": "El panorama de los playoffs para los Seattle Seahawks se define tras el enfrentamiento contra los Detroit Lions, lo que establece una guía de apoyo para los aficionados.",
-   "foto": "media/senal-f47f75f21545.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.seattletimes.com/sports/seahawks/breaking-down-seahawks-nfc-playoff-picture-scenarios-before-week-17/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798532494
   }
  ]
 }
