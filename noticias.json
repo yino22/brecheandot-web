@@ -1,6 +1,21 @@
 {
- "actualizado": 1798748762,
+ "actualizado": 1798750021,
  "items": [
+  {
+   "id": "diario-f8db612a744e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Los momentos históricos que marcaron el béisbol dominicano en 2026",
+   "texto": "Peloteros dominicanos lograron hitos históricos en las Grandes Ligas y torneos internacionales durante 2026, incluyendo récords de cuadrangulares y medallas inéditas. Entérate de por qué el béisbol dominicano sigue haciendo historia.",
+   "foto": "media/diario-f8db612a744e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/deportes/beisbol/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol/3763226",
+   "seccion": "deportes",
+   "puntos": 20,
+   "fecha": 1798750021
+  },
   {
    "id": "diario-853fa8e01797",
    "tipo": "noticia",
@@ -1814,21 +1829,6 @@
    "seccion": "economia",
    "puntos": 22,
    "fecha": 1798566884
-  },
-  {
-   "id": "diario-94b21cfd6311",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Colombia facilitará importación de paneles solares",
-   "texto": "El gobierno de Colombia busca eliminar certificaciones redundantes, reducir costos de importación y simplificar beneficios tributarios para equipos solares. Así funciona la importación de paneles solares en Colombia.",
-   "foto": "media/diario-94b21cfd6311.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-facilitara-la-importacion-de-paneles-solares-los-cambios-que-ordeno-de-la-espriella/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798565576
   }
  ]
 }
