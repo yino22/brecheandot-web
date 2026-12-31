@@ -1,6 +1,21 @@
 {
- "actualizado": 1798747516,
+ "actualizado": 1798748762,
  "items": [
+  {
+   "id": "diario-853fa8e01797",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Perspectivas económicas en Colombia 2027: inflación y empleo",
+   "texto": "Nuevas proyecciones de Bloomberg Línea apuntan a una inflación acelerada, menor crecimiento del PIB y un mercado laboral deteriorado en Colombia, mostrando cómo te afecta.",
+   "foto": "media/diario-853fa8e01797.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-pib-y-desempleo-las-perspectivas-de-la-economia-colombiana-para-el-inicio-de-2027/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798748762
+  },
   {
    "id": "diario-f319dd9574dd",
    "tipo": "noticia",
@@ -1814,21 +1829,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798565576
-  },
-  {
-   "id": "diario-103ee3b5ae62",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "La semana 16 de la NFL trae 5 días seguidos de partidos y polémica arbitral",
-   "texto": "El calendario de la semana 16 de la NFL incluye partidos durante cinco días consecutivos mientras los equipos buscan su pase a los playoffs entre arbitrajes polémicos. Te explicamos qué significa esto para la clasificación a la postemporada.",
-   "foto": "media/diario-103ee3b5ae62.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/deportes/la-semana-16-trae-5-dias-seguidos-de-nfl-fallos-arbitrales-y-decisiones-clave-b3109687.html",
-   "seccion": "deportes",
-   "puntos": 32,
-   "fecha": 1798563962
   }
  ]
 }
