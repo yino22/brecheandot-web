@@ -1,6 +1,21 @@
 {
- "actualizado": 1798723948,
+ "actualizado": 1798725175,
  "items": [
+  {
+   "id": "diario-24196da36a3d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Enorme tormenta invernal azota el sur de California",
+   "texto": "Una enorme tormenta invernal azota el sur de California tras causar ventiscas en las montañas. Este temporal de clima severo y tormenta invernal en California trae nieve y fuertes lluvias a la región.",
+   "foto": "media/diario-24196da36a3d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/noticias/medio-ambiente/una-enorme-tormenta-invernal-azota-el-sur-de-california-tras-causar-ventiscas-en-las-montanas-b3110480.html",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1798725174
+  },
   {
    "id": "diario-fcc72772831e",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798544804
-  },
-  {
-   "id": "senal-7a1a94084ce7",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "marilee fiebig",
-   "texto": "Marilee Fiebig, la exesposa de TJ Holmes, ha roto el silencio para hablar públicamente sobre su romance con Andrew Shue, el esposo de Amy Robach.",
-   "foto": "media/senal-7a1a94084ce7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.newsbreak.com/daily-mail-560402/5095474206529-tj-holmes-ex-wife-breaks-silence-on-her-romance-with-amy-robach-s-husband",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798543574
   }
  ]
 }
