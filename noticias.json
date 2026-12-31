@@ -1,6 +1,21 @@
 {
- "actualizado": 1798732555,
+ "actualizado": 1798733784,
  "items": [
+  {
+   "id": "diario-145fddbf0da2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Tormentas en California desatan alertas por inundaciones en Año Nuevo",
+   "texto": "Severas tormentas traen riesgos de inundaciones y deslaves a California mientras los residentes se preparan para las celebraciones de Año Nuevo, según Noticias Telemundo.",
+   "foto": "media/diario-145fddbf0da2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/clima/video/las-tormentas-mantienen-en-alerta-a-california-por-el-riesgo-de-inundaciones-y-deslaves-en-ano-nuevo-tmvo13259881",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1798733784
+  },
   {
    "id": "diario-4c11de4eb4b2",
    "tipo": "noticia",
@@ -1825,21 +1840,6 @@
    "seccion": "deportes",
    "puntos": 45,
    "fecha": 1798552500
-  },
-  {
-   "id": "diario-5e29423def74",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "España alcanza el quinto puesto mundial en deporte de élite",
-   "texto": "Una nueva clasificación sitúa a España en la quinta posición mundial en deporte de élite, con Estados Unidos a la cabeza. Así es cómo funciona la medición del éxito deportivo internacional entre países.",
-   "foto": "media/diario-5e29423def74.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/olimpismo/2026/12/29/espana-quinta-en-el-ranking-mundial-de-deporte-de-elite-2026-2197194/",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798551172
   }
  ]
 }
