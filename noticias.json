@@ -1,6 +1,21 @@
 {
- "actualizado": 1798719032,
+ "actualizado": 1798720263,
  "items": [
+  {
+   "id": "senal-89bad4b8a9b4",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "lake tahoe weather snow",
+   "texto": "Varias estaciones de esquí en la región de Lake Tahoe implementaron cierres de montaña y actualizaciones operativas debido a las condiciones meteorológicas adversas registradas el miércoles 30 de diciembre.",
+   "foto": "media/senal-89bad4b8a9b4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://blog.palisadestahoe.com/operations/december-29-operations-update/",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798720263
+  },
   {
    "id": "senal-dd0bfd2a4ac9",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798539226
-  },
-  {
-   "id": "senal-fb099dbea4ab",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "mona kimura",
-   "texto": "Mona Kimura y SAHO cumplieron con el pesaje oficial previo a su combate por el campeonato de peso mosca de K-1.",
-   "foto": "media/senal-fb099dbea4ab.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://bvmsports.com/2026/12/28/mona-kimura-saho-make-weight-for-k-1-flyweight-title-fight/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798538651
   }
  ]
 }
