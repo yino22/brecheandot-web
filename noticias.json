@@ -1,6 +1,21 @@
 {
- "actualizado": 1798727637,
+ "actualizado": 1798728868,
  "items": [
+  {
+   "id": "diario-6a7fa408c1be",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Líderes del Congreso convierten a Brooklyn en centro de poder en EEUU",
+   "texto": "Líderes del Congreso convirtieron a Brooklyn en un centro de poder político en Estados Unidos, lo que genera dudas sobre cómo te afecta y el impacto en la política nacional.",
+   "foto": "media/diario-6a7fa408c1be.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/noticias/mundo/europa/lideres-del-congreso-convierten-a-brooklyn-en-un-centro-de-poder-politico-en-eeuu-b3110688.html",
+   "seccion": "nueva-york",
+   "puntos": 25,
+   "fecha": 1798728868
+  },
   {
    "id": "diario-8c5fb883ccde",
    "tipo": "noticia",
@@ -1830,21 +1845,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798548562
-  },
-  {
-   "id": "senal-eb35c1b09dcf",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "south africa vs england",
-   "texto": "Se disputa el cuarto día del segundo partido de prueba de críquet entre las selecciones de Sudáfrica e Inglaterra en Centurion, con cobertura en vivo del marcador y las actualizaciones.",
-   "foto": "media/senal-eb35c1b09dcf.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/sport/cricket/live/cqy88xl1mk1vt",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798547263
   }
  ]
 }
