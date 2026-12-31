@@ -1,6 +1,21 @@
 {
- "actualizado": 1798696889,
+ "actualizado": 1798698118,
  "items": [
+  {
+   "id": "senal-e7f0bc93183e",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "hawaii women's basketball",
+   "texto": "El equipo de baloncesto femenino de Nevada (Wolf Pack) inicia su participación en la conferencia enfrentándose como visitante al conjunto de Hawái.",
+   "foto": "media/senal-e7f0bc93183e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://nevadawolfpack.com/news/2026/12/29/womens-basketball-wolf-pack-kicks-off-conference-play-at-hawai-i.aspx",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798698118
+  },
   {
    "id": "senal-efa43e408297",
    "tipo": "tendencia",
@@ -1836,21 +1851,6 @@
    "seccion": "clima",
    "puntos": 45,
    "fecha": 1798494688
-  },
-  {
-   "id": "diario-875c44dff033",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Mamdani condena el ataque de EE.UU. a Cuba y exige a Trump frenar la ofensiva",
-   "texto": "Mamdani condena el ataque de EE.UU. contra Cuba tras reunirse con António Guterres, generando alarma por las consecuencias humanitarias y por qué esta escalada política importa.",
-   "foto": "media/diario-875c44dff033.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/28/mamdani-condena-el-ataque-de-ee-uu-contra-cuba-y-exige-a-trump-frenar-la-ofensiva/",
-   "seccion": "nueva-york",
-   "puntos": 45,
-   "fecha": 1798493105
   }
  ]
 }
