@@ -1,6 +1,22 @@
 {
- "actualizado": 1798685012,
+ "actualizado": 1798688485,
  "items": [
+  {
+   "id": "cand-6176",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Evacuación inmediata en Kurten, Texas tras incendio y explosión química",
+   "texto": "🚨 An urgent evacuation order is in effect for parts of Kurten, Texas. Authorities ordered residents to leave northeast of Bryan following a fire and explosion involving hazardous materials. Emergency crews are on-site managing the Kurten hazmat incident to prevent further risks. This situation highlights how hazardous material protocols work during industrial accidents.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Kurten, Texas, Estados Unidos — Dec 30, 2026\n\n🚨 Se ha emitido una orden de evacuación inmediata para sectores de Kurten, Texas. Las autoridades ordenaron la salida de residentes al noreste de Bryan tras un incendio y explosión con materiales peligrosos. Equipos de emergencia trabajan en el lugar del incidente químico en Kurten para mitigar riesgos. Este suceso muestra cómo funciona el protocolo de evacuación ante emergencias industriales.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #KurtenTexas #Hazmat #TexasFire #myfirstwatchorder #brecheandot",
+   "foto": "media/cand-6176.jpg",
+   "video": "",
+   "youtube": "RXLlhg7chR0",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/RXLlhg7chR0"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798688485
+  },
   {
    "id": "cand-6175",
    "tipo": "noticia",
@@ -1838,21 +1854,6 @@
    "seccion": "dominicana",
    "puntos": 65,
    "fecha": 1798490457
-  },
-  {
-   "id": "diario-874913e53764",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Rams descartan al WR Davante Adams para Tampa Bay",
-   "texto": "El receptor abierto de los Los Angeles Rams, Davante Adams, no volverá para el partido contra Tampa Bay. Qué significa esto para la estrategia ofensiva del equipo y cómo afecta sus aspiraciones.",
-   "foto": "media/diario-874913e53764.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/deportes/rams-no-esperan-que-el-wr-davante-adams-vuelva-para-juego-clave-en-tampa-bay-b3109285.html",
-   "seccion": "deportes",
-   "puntos": 35,
-   "fecha": 1798489116
   }
  ]
 }
