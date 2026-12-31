@@ -1,6 +1,21 @@
 {
- "actualizado": 1798741175,
+ "actualizado": 1798742403,
  "items": [
+  {
+   "id": "diario-9365e491737c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Jaguars reciben a Commanders buscando los playoffs",
+   "texto": "Los Jacksonville Jaguars se enfrentan a los Washington Commanders en un partido de la NFL, buscando un puesto en los playoffs y qué significa esto para su temporada. Los aficionados buscan Jacksonville Jaguars playoffs, calendario NFL y partido Commanders.",
+   "foto": "media/diario-9365e491737c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/deportes/jaguars-reciben-a-commanders-buscando-los-playoffs-y-un-hito-del-club-en-juego-b3110796.html",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1798742403
+  },
   {
    "id": "diario-da1f934fb10a",
    "tipo": "noticia",
@@ -1818,21 +1833,6 @@
    "seccion": "entretenimiento",
    "puntos": 25,
    "fecha": 1798559871
-  },
-  {
-   "id": "diario-2361e0c8564e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Wall Street opera plano tras tensiones con China y minutas de la Fed",
-   "texto": "La bolsa de Wall Street registró pocos cambios mientras inversores evalúan restricciones de chips a China y riesgos geopolíticos. Descubre qué significa esto para la economía a la espera de las minutas de la Reserva Federal.",
-   "foto": "media/diario-2361e0c8564e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/wall-street-opera-con-pocos-cambios-tras-ataque-a-cuba-y-tensiones-comerciales-con-china/",
-   "seccion": "economia",
-   "puntos": 40,
-   "fecha": 1798558636
   }
  ]
 }
