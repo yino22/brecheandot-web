@@ -1,6 +1,21 @@
 {
- "actualizado": 1798700577,
+ "actualizado": 1798701804,
  "items": [
+  {
+   "id": "senal-902dcef8e42a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "새해 전야",
+   "texto": "Una tormenta con niveles récord de lluvia azotó el estado de California en vísperas de Año Nuevo, acumulando en un solo día el equivalente a un mes completo de precipitaciones de su temporada húmeda.",
+   "foto": "media/senal-902dcef8e42a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.koreatimes.com/article/11637422",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798701804
+  },
   {
    "id": "senal-a1018c6318ce",
    "tipo": "tendencia",
@@ -1835,22 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798521176
-  },
-  {
-   "id": "cand-6156",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Daños por tormenta golpean Sheepshead Bay en Brooklyn",
-   "texto": "🚨 Trees and power lines are down in Brooklyn after a powerful storm. A powerful nor'easter has caused significant storm damage in Sheepshead Bay, Brooklyn, where numerous trees and power lines have come down. Emergency crews are responding to the hazards as residents deal with the severe weather impacts. How this affects local traffic and power restoration remains a priority for authorities in the area.\nBe honest: how many of you didn't know this until today either? Comment \"ME\" if you just found out, or tell me how you used to do it.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Brooklyn, New York, Estados Unidos — Dec 28, 2026\n\n🚨 Árboles y cables caídos en Brooklyn tras una potente tormenta. Un potente nor'easter provocó daños significativos por tormenta en Sheepshead Bay, Brooklyn, donde numerosos árboles y cables eléctricos cayeron a las calles. Los equipos de emergencia atienden los incidentes mientras los residentes enfrentan las consecuencias del severo clima. Cómo esto afecta el tráfico local y la restauración del servicio eléctrico sigue siendo prioridad para las autoridades.\nSé honesto: ¿cuántos de ustedes tampoco sabían esto hasta hoy? Comenta \"YO\" si te acabas de enterar o dime cómo lo hacías tú.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #BrooklynStorm #SheepsheadBay #lovestory #christmasmealdeals #traffic #brecheandot",
-   "foto": "media/cand-6156.jpg",
-   "video": "media/cand-6156.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/Dhgpy8LBHgi/"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798499407
   }
  ]
 }
