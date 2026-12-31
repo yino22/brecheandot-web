@@ -1,6 +1,21 @@
 {
- "actualizado": 1798706731,
+ "actualizado": 1798707961,
  "items": [
+  {
+   "id": "senal-1b611ba18283",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "kickboxing",
+   "texto": "El comentarista y podcaster Joe Rogan le sugirió al presidente de la UFC, Dana White, que abandone sus planes con el boxeo y promueva combates de kickboxing en su lugar.",
+   "foto": "media/senal-1b611ba18283.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://sports.yahoo.com/mma/articles/joe-rogan-told-dana-white-232055809.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798707961
+  },
   {
    "id": "senal-6a4c9478fd99",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798527497
-  },
-  {
-   "id": "senal-523e9696bdef",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "lea seydoux",
-   "texto": "Léa Seydoux y Adèle Exarchopoulos declararon que se les pidió mantener silencio para proteger las aspiraciones a premios de la película «La vida de Adèle».",
-   "foto": "media/senal-523e9696bdef.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://digg.com/entertainment/qfhq2dbe",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798526201
   }
  ]
 }
