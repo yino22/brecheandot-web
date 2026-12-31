@@ -1,6 +1,21 @@
 {
- "actualizado": 1798704271,
+ "actualizado": 1798705504,
  "items": [
+  {
+   "id": "senal-e905576b7f14",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "invincible",
+   "texto": "La marca Super7 ha presentado oficialmente una nueva figura de acción de edición deluxe del personaje Mark Grayson, conocido por la serie Invincible, luciendo su icónica camisa negra y azul.",
+   "foto": "media/senal-e905576b7f14.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798705504
+  },
   {
    "id": "senal-101090f1990a",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798524971
-  },
-  {
-   "id": "senal-437d4e8aefdb",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "druski",
-   "texto": "El comediante Mike Epps rechazó inicialmente participar en la comedia de la megainglesia de Druski, pero este último volvió a llamarlo con una oferta económica para asegurar su colaboración.",
-   "foto": "media/senal-437d4e8aefdb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mike-epps-said-no-druski-204522907.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798523742
   }
  ]
 }
