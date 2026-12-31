@@ -1,6 +1,21 @@
 {
- "actualizado": 1798742403,
+ "actualizado": 1798743717,
  "items": [
+  {
+   "id": "diario-ed0d1171906f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Basura acumulada crea vertederos improvisados en la ciudad",
+   "texto": "Residentes en sectores de Santo Domingo como Atala y San Carlos reportan acumulacion de basura por retrasos en la recogida, generando temor a enfermedades. Como te afecta si vives cerca de estos vertederos improvisados.",
+   "foto": "media/diario-ed0d1171906f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/ciudad/2026/12/31/pese-a-recogida-aumentan-los-vertederos-improvisados-en-la-ciudad/3763208",
+   "seccion": "dominicana",
+   "puntos": 45,
+   "fecha": 1798743717
+  },
   {
    "id": "diario-9365e491737c",
    "tipo": "noticia",
@@ -1818,21 +1833,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798561025
-  },
-  {
-   "id": "diario-2db932f3930f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Por qué Shanna Moakler faltó al cumpleaños de Alabama Barker",
-   "texto": "Shanna Moakler explicó por qué faltó a la celebración del cumpleaños 21 de Alabama Barker.",
-   "foto": "media/diario-2db932f3930f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439144/why-alabama-barkers-mom-shanna-moakler-didnt-attend-21st-birthday-dinner?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 25,
-   "fecha": 1798559871
   }
  ]
 }
