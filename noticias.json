@@ -1,6 +1,21 @@
 {
- "actualizado": 1798699347,
+ "actualizado": 1798700577,
  "items": [
+  {
+   "id": "senal-a1018c6318ce",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "australian open",
+   "texto": "Se han anunciado cinco partidos de la fase de grupos que captan la atención de cara al torneo United Cup de 2027, un evento clave vinculado al inicio de la temporada de tenis en Australia.",
+   "foto": "media/senal-a1018c6318ce.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.wtatennis.com/news/4625390/five-group-stage-matches-to-watch-at-the-2027-united-cup",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798700577
+  },
   {
    "id": "senal-d0886f358f09",
    "tipo": "tendencia",
@@ -1836,21 +1851,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798499407
-  },
-  {
-   "id": "diario-5446054732a4",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "MrBeast revela cuánto ganó tras 1.000 millones de vistas",
-   "texto": "El YouTuber Jimmy Donaldson, conocido como MrBeast, compartió sus ganancias después de que uno de sus videos de gran producción superara los mil millones de reproducciones. Descubre cómo funciona la monetización de YouTube y qué significa esto para los creadores.",
-   "foto": "media/diario-5446054732a4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439139/mrbeast-reveals-money-made-on-youtube-from-first-video-with-1-billion-views?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 65,
-   "fecha": 1798495670
   }
  ]
 }
