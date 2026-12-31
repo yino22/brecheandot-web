@@ -1,6 +1,21 @@
 {
- "actualizado": 1798715344,
+ "actualizado": 1798716572,
  "items": [
+  {
+   "id": "senal-73a50d569d32",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "steelers release michael badgley",
+   "texto": "Los Pittsburgh Steelers realizaron movimientos en su equipo de práctica que incluyeron la salida del pateador Michael Badgley.",
+   "foto": "media/senal-73a50d569d32.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.steelers.com/news/steelers-make-practice-squad-moves-x5917",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798716572
+  },
   {
    "id": "senal-84405661386f",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798536190
-  },
-  {
-   "id": "senal-fe787d882af4",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "sofia vergara",
-   "texto": "La actriz Sofía Vergara acaparó la atención mediática tras lucir un vestido de encaje amarillo en una fotografía junto a su presunta nueva pareja.",
-   "foto": "media/senal-fe787d882af4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sof-vergara-stuns-lacy-yellow-073900236.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798534957
   }
  ]
 }
