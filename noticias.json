@@ -1,6 +1,23 @@
 {
- "actualizado": 1798679742,
+ "actualizado": 1798684817,
  "items": [
+  {
+   "id": "cand-6175",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "El Océano Pacífico impacta la carretera PCH en Santa Cruz",
+   "texto": "🚨 The Pacific Ocean meets the pavement in a powerful display of nature. Massive waves from the Pacific Ocean are crashing onto the Pacific Coast Highway (PCH) in Santa Cruz, California. Authorities are monitoring the coastal flooding and its impact on local traffic. This footage shows why coastal erosion and high tides are a growing concern for California infrastructure.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Santa Cruz, California, USA — Dec 31, 2026\n\n🚨 El Océano Pacífico choca contra el asfalto en una poderosa demostración de la naturaleza. Grandes olas del Océano Pacífico están impactando directamente la carretera PCH en Santa Cruz, California. Las autoridades vigilan las inundaciones costeras y cómo esto afecta el tráfico local en la zona. Estas imágenes muestran por qué la erosión costera es un desafío crítico para la infraestructura de California.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#SantaCruz #PCH #CaliforniaFlooding #PacificOcean #brecheandot",
+   "foto": "media/cand-6175.jpg",
+   "video": "media/cand-6175.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1506050335004354/",
+    "facebook_news": "https://www.facebook.com/reel/1444632344135490/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798684817
+  },
   {
    "id": "cand-6174",
    "tipo": "noticia",
@@ -1839,21 +1856,6 @@
    "seccion": "deportes",
    "puntos": 35,
    "fecha": 1798489116
-  },
-  {
-   "id": "diario-37ee7397074f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Rubio advierte que EE. UU. no tolerará amenazas desde Cuba",
-   "texto": "Marco Rubio sostuvo que EE. UU. no tolerará amenazas a su seguridad nacional desde Cuba y defendió la acción de Donald Trump. Por qué esto importa para las relaciones bilaterales y la política exterior.",
-   "foto": "media/diario-37ee7397074f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/estados-unidos/2026/12/28/rubio-dice-que-ee-uu-no-tolerara-amenazas-desde-cuba-2196794/",
-   "seccion": "dominicana",
-   "puntos": 52,
-   "fecha": 1798487887
   }
  ]
 }
