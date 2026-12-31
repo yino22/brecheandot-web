@@ -1,6 +1,24 @@
 {
- "actualizado": 1798750021,
+ "actualizado": 1798751143,
  "items": [
+  {
+   "id": "cand-4868",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Why does nobody know when the next quake will hit?",
+   "texto": "Why does nobody know when the next quake will hit?\n\nOn November 30, 2026, a magnitude 6.8 earthquake shook Chiapas at 7:36 in the morning. Nobody saw it coming. Alarms sounded as far away as Mexico City, about 650 kilometres from the epicentre, and within the first hours 12 aftershocks were already counted, the largest magnitude 4.0. The reason is simple: to predict an earthquake you have to say three exact things: when, where, and how big. And today, nobody can do that. The United States Geological Survey says it plainly: neither they nor any scientist has ever predicted a major earthquake. The Earth shakes all the time: about 500,000 detectable quakes a year, about 1,370 a day. The problem is that the rupture starts kilometres underground, on a fault nobody can see, and in seconds it releases years of built-up stress. The plates move only a few centimetres a year, about as fast as your fingernails grow, but when a stuck fault lets go, the ground moves metres in seconds. The crust under the continents is about 40 kilometres thick; the Parkfield earthquake of 2004 started almost 8 kilometres down, and the Chiapas quake almost 140 kilometres down, inside the Cocos Plate sinking beneath Mexico. The best proof was Parkfield, in California: in 1985, scientists predicted a magnitude 6 earthquake before 1993, because in that same place similar quakes had struck in 1857, 1881, 1901, 1922, 1934 and 1966, every 22 years on average. The quake did come, yes, but 11 years late: on September 28, 2004, and with no warning sign at all. So what can we do? Forecast probabilities, like a risk map, and warn people once the quake has already started: early warning detects the first waves, the fast ones, and warns before the slow waves arrive, the ones that destroy. On the west coast of the United States that system is called ShakeAlert, and it gives a few seconds to tens of seconds, depending on how far you are from the epicentre. Near the epicentre there is no warning: the ground moves before the message. So if it shakes, do not wait for the alert: drop, cover, and hold on.\n\nDid you think earthquakes could be predicted?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n#Earthquake #Chiapas #Parkfield #USGS #ShakeAlert #Science #Geology #TectonicPlates #Preparedness #LearningWithBrecheandot #Brecheandot #DidYouKnow #LearnEveryDay",
+   "foto": "media/cand-4868.jpg",
+   "video": "",
+   "youtube": "4Xfh_RL2JNQ",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/2147824072509735/",
+    "tiktok": "https://www.tiktok.com/@learningwithbrecheandot/video/7725576868346318093",
+    "youtube": "https://www.youtube.com/shorts/4Xfh_RL2JNQ"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798751142
+  },
   {
    "id": "diario-f8db612a744e",
    "tipo": "noticia",
@@ -1814,21 +1832,6 @@
    "seccion": "general",
    "puntos": 65,
    "fecha": 1798567737
-  },
-  {
-   "id": "diario-5eee8fa0da69",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Wall Street abre plana mientras IonQ sube 13% al entrar al S&P MidCap 400",
-   "texto": "Los mercados de Wall Street iniciaron sin grandes cambios mientras el bono a 10 años superó el 5%. La empresa de computación cuántica IonQ subió tras su inclusión en el S&P MidCap 400, mostrando qué significa esto para los inversores en tecnología.",
-   "foto": "media/diario-5eee8fa0da69.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Yahoo Finanzas",
-   "url_fuente": "https://www.comercio.tv/p/wall-street-apertura-29-diciembre-ionq-bono-5?.tsrc=rss",
-   "seccion": "economia",
-   "puntos": 22,
-   "fecha": 1798566884
   }
  ]
 }
