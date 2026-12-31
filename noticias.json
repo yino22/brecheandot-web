@@ -1,6 +1,21 @@
 {
- "actualizado": 1798746283,
+ "actualizado": 1798747516,
  "items": [
+  {
+   "id": "diario-f319dd9574dd",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Las mejores noticias de 2026",
+   "texto": "El periódico Listín Diario publicó una recopilación de noticias positivas y logros registrados a lo largo del año 2026.",
+   "foto": "media/diario-f319dd9574dd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/videos/20261231/mejores-noticias-2026-santo-domingo_935668.html",
+   "seccion": "dominicana",
+   "puntos": 10,
+   "fecha": 1798747516
+  },
   {
    "id": "diario-75fece344246",
    "tipo": "noticia",
@@ -1814,21 +1829,6 @@
    "seccion": "deportes",
    "puntos": 32,
    "fecha": 1798563962
-  },
-  {
-   "id": "diario-826994701fb3",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Jefferies revela las 20 mejores acciones para invertir en Latam",
-   "texto": "El banco de inversión Jefferies publicó sus recomendaciones de acciones en América Latina incluyendo empresas financieras, mineras, industriales y de consumo, explicando qué significa esto para el mercado en 2027.",
-   "foto": "media/diario-826994701fb3.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/nu-sura-y-femsa-jefferies-recomienda-estas-20-acciones-para-invertir-en-america-latina-en-2027/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798562461
   }
  ]
 }
