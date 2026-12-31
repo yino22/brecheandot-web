@@ -1,6 +1,23 @@
 {
- "actualizado": 1798722719,
+ "actualizado": 1798722808,
  "items": [
+  {
+   "id": "cand-6177",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Condiciones de ventisca extrema en Palisades Tahoe",
+   "texto": "🚨 Crews battle zero visibility in a massive Sierra winter storm. Mountain operations crews at Palisades Tahoe in Lake Tahoe are working through severe whiteout conditions. Tracks are cutting through heavy snow and lifts are barely visible in the Sierra Nevada storm. Winter operations continue as staff clear snow to manage the heavy accumulation.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Lake Tahoe, Estados Unidos — Dec 31, 2026\n\n🚨 Cuadrillas enfrentan visibilidad nula en una gran tormenta invernal. Las cuadrillas de operaciones de montaña en Palisades Tahoe, en Lake Tahoe, trabajan en medio de severas condiciones de tormenta blanca. Los equipos abren caminos entre la nieve pesada y los andariveles apenas son visibles en la tormenta de Sierra Nevada mientras continúan las labores invernales.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#PalisadesTahoe #SnowStorm #SierraNevada #brecheandot",
+   "foto": "media/cand-6177.jpg",
+   "video": "media/cand-6177.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1860591395248665/",
+    "facebook_news": "https://www.facebook.com/reel/1193817536732763/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798722807
+  },
   {
    "id": "senal-02727e744744",
    "tipo": "tendencia",
@@ -1830,21 +1847,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798542345
-  },
-  {
-   "id": "senal-2a70d667aaed",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "cramer urges buying tech stock",
-   "texto": "El analista financiero Jim Cramer recomendó enfáticamente adquirir acciones de una importante compañía tecnológica. En su pronóstico, instó a los inversores a realizar compras inmediatas de este valor.",
-   "foto": "media/senal-2a70d667aaed.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-calls-major-tech-040700907.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798541118
   }
  ]
 }
