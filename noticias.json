@@ -1,6 +1,21 @@
 {
- "actualizado": 1798744946,
+ "actualizado": 1798746283,
  "items": [
+  {
+   "id": "diario-75fece344246",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Hinchas armados provocan disturbios en partido de fútbol",
+   "texto": "Hinchas de fútbol armados protagonizaron disturbios durante un partido en el estadio. Por qué la violencia en eventos deportivos está aumentando y cómo responden las autoridades sigue bajo revisión.",
+   "foto": "media/diario-75fece344246.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/shorts/disturbios-en-un-partido-de-futbol-entre-hinchas-armados-tmvo13260445",
+   "seccion": "deportes",
+   "puntos": 65,
+   "fecha": 1798746283
+  },
   {
    "id": "diario-89df8991f33b",
    "tipo": "noticia",
@@ -1814,21 +1829,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798562461
-  },
-  {
-   "id": "diario-98308f71afd3",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Capitan de la Armada sigue desaparecido en caso de homicidio",
-   "texto": "Treinta y tres días después de que Ovanny Michel Quezada y su hijo pequeño fueran encontrados muertos en su apartamento en Los Ríos, República Dominicana, el capitán de la Armada John Eric Castillo Albuquerque sigue desaparecido. La policía afirma que la búsqueda del oficial continúa sin nuevos resultados.",
-   "foto": "media/diario-98308f71afd3.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/sucesos/2026/12/29/busqueda-de-capitan-john-eric-castillo-albuquerque-sigue-sin-resultado/3761210",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798561145
   }
  ]
 }
