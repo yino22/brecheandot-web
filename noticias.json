@@ -1,6 +1,21 @@
 {
- "actualizado": 1798731322,
+ "actualizado": 1798732555,
  "items": [
+  {
+   "id": "diario-4c11de4eb4b2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cinco policías heridos en ataque con cuchillo en Nueva York en Año Nuevo",
+   "texto": "Cinco policías resultaron heridos tras un ataque con arma blanca registrado en Nueva York durante la celebración de la víspera de Año Nuevo.",
+   "foto": "media/diario-4c11de4eb4b2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/crimen-y-violencia/video/cinco-policias-resultan-heridos-en-un-ataque-con-arma-blanca-en-nueva-york-en-visperas-de-ano-nuevo-tmvo13259910",
+   "seccion": "nueva-york",
+   "puntos": 75,
+   "fecha": 1798732555
+  },
   {
    "id": "diario-7e4593ec9aec",
    "tipo": "noticia",
@@ -1825,26 +1840,6 @@
    "seccion": "deportes",
    "puntos": 25,
    "fecha": 1798551172
-  },
-  {
-   "id": "cand-6160",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Avion de XEJet se accidenta en Nigeria",
-   "texto": "🚨 A tragic aviation accident involving an XEJet aircraft occurred near Owerri airport in Nigeria. An Embraer ERJ-145 aircraft with registration 5N-BZN, operated by XEJet, was involved in an accident near Sam Mbakwe International Cargo Airport in Owerri, Imo State, Nigeria. Emergency response efforts and investigations into the cause of this aviation incident near the Nigerian airport are currently underway.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Owerri, Nigeria — Dec 29, 2026\n\n🚨 Un tragico accidente aereo de un avion de XEJet ocurrio cerca del aeropuerto de Owerri en Nigeria. Un avion Embraer ERJ-145 con matricula 5N-BZN, operado por XEJet, sufrio un accidente cerca del Aeropuerto Internacional de Carga Sam Mbakwe en Owerri, estado de Imo, Nigeria. Las labores de respuesta de emergencia y las investigaciones sobre las causas de este incidente de aviacion en el aeropuerto nigeriano estan en curso.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #XEJet #NigeriaAviation #snow #brecheandot",
-   "foto": "media/cand-6160.jpg",
-   "video": "",
-   "youtube": "7DhDTnLn3Xk",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/30066262206312528/",
-    "facebook_news": "https://www.facebook.com/reel/2164186481126965/",
-    "instagram": "https://www.instagram.com/reel/DhiJ25lgDcR/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724712137687354638",
-    "youtube": "https://www.youtube.com/shorts/7DhDTnLn3Xk"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798549948
   }
  ]
 }
