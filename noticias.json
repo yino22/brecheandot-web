@@ -1,6 +1,21 @@
 {
- "actualizado": 1798751255,
+ "actualizado": 1798752508,
  "items": [
+  {
+   "id": "diario-4db9a5bd0ca5",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Wall Street cierra 2026 con pérdidas y el S&P 500 sufre su peor año desde 2022",
+   "texto": "El rendimiento anual del S&P 500 en Wall Street cayó debido a los aranceles al cobre de Trump y las tensiones con Irán que reavivaron la inflación. Cómo te afecta.",
+   "foto": "media/diario-4db9a5bd0ca5.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/wall-street-cae-en-la-ultima-sesion-de-2026-tras-la-disparada-del-cobre-y-el-petroleo/",
+   "seccion": "economia",
+   "puntos": 65,
+   "fecha": 1798752508
+  },
   {
    "id": "diario-d5daaa7fcefc",
    "tipo": "noticia",
@@ -1814,21 +1829,6 @@
    "seccion": "nueva-york",
    "puntos": 35,
    "fecha": 1798569351
-  },
-  {
-   "id": "diario-07d7c498dac2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Guionista de King of Queens critica a Kevin James",
-   "texto": "La exguionista de King of Queens Michelle Nader reveló por qué trabajar en la clásica comedia de CBS con Kevin James fue una experiencia terrible. Por qué la exguionista de King of Queens Michelle Nader calificó el programa como una pesadilla.",
-   "foto": "media/diario-07d7c498dac2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Us Weekly",
-   "url_fuente": "https://www.usmagazine.com/entertainment/news/king-of-queens-writer-did-not-get-along-with-kevin-james/",
-   "seccion": "nueva-york",
-   "puntos": 35,
-   "fecha": 1798568118
   }
  ]
 }
