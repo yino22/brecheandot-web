@@ -1,6 +1,21 @@
 {
- "actualizado": 1798714116,
+ "actualizado": 1798715344,
  "items": [
+  {
+   "id": "senal-84405661386f",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "eva longoria",
+   "texto": "La actriz Eva Longoria ha generado controversia tras revelar la elevada cantidad de vuelos que realiza al año, a pesar de su conocido activismo a favor del control climático.",
+   "foto": "media/senal-84405661386f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/articles/eva-longoria-reveals-staggering-amount-171112678.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798715344
+  },
   {
    "id": "senal-e97d504924e2",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798534957
-  },
-  {
-   "id": "senal-0fe7b8540181",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "daredevil",
-   "texto": "Marvel ha confirmado oficialmente la ubicación temporal de la tercera temporada de la serie 'Daredevil: Born Again' dentro de la línea cronológica del Universo Cinematográfico de Marvel.",
-   "foto": "media/senal-0fe7b8540181.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798533725
   }
  ]
 }
