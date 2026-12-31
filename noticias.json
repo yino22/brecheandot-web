@@ -1,6 +1,21 @@
 {
- "actualizado": 1798726254,
+ "actualizado": 1798726409,
  "items": [
+  {
+   "id": "diario-d8b539cab728",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Fin de año con lluvia y calor en República Dominicana",
+   "texto": "El pronóstico del clima en República Dominicana prevé lluvias dispersas y calor en el fin de año, mientras que en el Gran Santo Domingo habrá condiciones estables. Descubre qué significa esto para las celebraciones al aire libre.",
+   "foto": "media/diario-d8b539cab728.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/20261231/provincias-despiden-ano-lluvia-gran-santo-domingo-habra-estabilidad_935656.html",
+   "seccion": "clima",
+   "puntos": 10,
+   "fecha": 1798726409
+  },
   {
    "id": "cand-5243",
    "tipo": "noticia",
@@ -1835,21 +1850,6 @@
    "seccion": "nueva-york",
    "puntos": null,
    "fecha": 1798546538
-  },
-  {
-   "id": "senal-7a79842be61a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nvidia vs anthropic",
-   "texto": "Anthropic ha lanzado nuevos avances tecnológicos que desafían el dominio de Nvidia en el sector de la inteligencia artificial, generando intensos debates en la industria.",
-   "foto": "media/senal-7a79842be61a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798546033
   }
  ]
 }
