@@ -1,6 +1,21 @@
 {
- "actualizado": 1798710425,
+ "actualizado": 1798711655,
  "items": [
+  {
+   "id": "senal-f7ae824b9f74",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "marvel rivals",
+   "texto": "Se han anunciado los equipos All-State oficiales para las competiciones de Esports de Marvel Rivals, Rocket League y Splatoon. Las listas destacan a los mejores jugadores y rosters seleccionados dentro de esta categoría.",
+   "foto": "media/senal-f7ae824b9f74.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://chsaanow.com/news/2026/12/30/esports-all-state-teams-2026-fall",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798711655
+  },
   {
    "id": "senal-92b1139e24b9",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798531263
-  },
-  {
-   "id": "senal-bf4ea2ec5661",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "2026 movies",
-   "texto": "La cartelera cinematográfica de 2026 destaca por el estreno de producciones aclamadas que han pasado desapercibidas para el gran público en las salas de cine.",
-   "foto": "media/senal-bf4ea2ec5661.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798530033
   }
  ]
 }
