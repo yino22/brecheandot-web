@@ -1,6 +1,21 @@
 {
- "actualizado": 1798688727,
+ "actualizado": 1798694426,
  "items": [
+  {
+   "id": "senal-970fc1d2a48c",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "artemi panarin",
+   "texto": "El delantero de los Kings, Artemi Panarin, alcanzó el hito de los 1.000 puntos en su carrera en la NHL tras registrar una asistencia en el partido contra los Maple Leafs.",
+   "foto": "media/senal-970fc1d2a48c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.sportsnet.ca/nhl/article/kings-artemi-panarin-hits-1000-point-milestone-with-assist-vs-maple-leafs/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798694426
+  },
   {
    "id": "cand-6176",
    "tipo": "noticia",
@@ -1839,21 +1854,6 @@
    "seccion": "nueva-york",
    "puntos": 55,
    "fecha": 1798491875
-  },
-  {
-   "id": "diario-4a4b8d36ecc5",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Al menos 42 muertos en Mozambique tras dos ataques terroristas",
-   "texto": "Al menos 42 personas murieron en Mozambique tras dos ataques terroristas en una semana contra un mercado local y una iglesia. Esta crisis de seguridad en Mozambique evidencia la creciente amenaza terrorista en la región.",
-   "foto": "media/diario-4a4b8d36ecc5.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/mundo/2026/12/28/mozambique-42-muertos-en-dos-ataques-terroristas-en-una-semana-2196822/",
-   "seccion": "dominicana",
-   "puntos": 65,
-   "fecha": 1798490457
   }
  ]
 }
