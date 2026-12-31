@@ -1,6 +1,21 @@
 {
- "actualizado": 1798736252,
+ "actualizado": 1798737479,
  "items": [
+  {
+   "id": "diario-e9069e8faf71",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Accidentes de tránsito provocan 10 asistencias médicas por hora en RD",
+   "texto": "Los accidentes de tránsito en la República Dominicana generaron 80,594 asistencias médicas de emergencia entre enero y noviembre de 2026, según la DAEH.",
+   "foto": "media/diario-e9069e8faf71.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/accidentes-de-transito-provocan-10-asistencias-medicas-x-hora-en-2026/3763077",
+   "seccion": "dominicana",
+   "puntos": 55,
+   "fecha": 1798737479
+  },
   {
    "id": "diario-648a0d2168a4",
    "tipo": "noticia",
@@ -1821,21 +1836,6 @@
    "seccion": "dominicana",
    "puntos": 35,
    "fecha": 1798555568
-  },
-  {
-   "id": "diario-62a78cae9e7e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Escogido arranca 2-0 en Round Robin",
-   "texto": "Leones del Escogido ganó sus primeros dos partidos en el Round Robin de la pelota invernal dominicana. Qué significa esto para el equipo es que revive su ruta hacia la Serie Final.",
-   "foto": "media/diario-62a78cae9e7e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/beisbol/2026/12/29/escogido-repite-su-2-0-y-apunta-a-la-serie-final-2197230/",
-   "seccion": "deportes",
-   "puntos": 15,
-   "fecha": 1798553734
   }
  ]
 }
