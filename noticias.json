@@ -1,6 +1,21 @@
 {
- "actualizado": 1798737479,
+ "actualizado": 1798738711,
  "items": [
+  {
+   "id": "diario-7d88e754af7e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Chargers se miden ante Chiefs en busca de playoffs",
+   "texto": "Los Angeles Chargers enfrentan alta presión en la temporada de la NFL al jugar contra los Kansas City Chiefs, lo que define sus opciones de playoffs.",
+   "foto": "media/diario-7d88e754af7e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/deportes/chargers-presionados-en-una-temporada-sin-triunfos-se-miden-ante-chiefs-en-busca-de-playoffs-b3110780.html",
+   "seccion": "deportes",
+   "puntos": 25,
+   "fecha": 1798738711
+  },
   {
    "id": "diario-e9069e8faf71",
    "tipo": "noticia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": 85,
    "fecha": 1798542279
-  },
-  {
-   "id": "diario-e9b370c6aed6",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Cómo renunciar a la residencia de EE. UU. para pedir visa de turista",
-   "texto": "La Embajada de Estados Unidos en República Dominicana explicó el procedimiento para renunciar voluntariamente a la residencia permanente. Qué significa esto para quienes buscan solicitar después una visa de no inmigrante.",
-   "foto": "media/diario-e9b370c6aed6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/usa/actualidad/2026/12/29/residencia-permanente-de-estados-unidos-y-visa-no-inmigrante/3761096",
-   "seccion": "dominicana",
-   "puntos": 35,
-   "fecha": 1798555568
   }
  ]
 }
