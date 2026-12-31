@@ -1,6 +1,21 @@
 {
- "actualizado": 1798701804,
+ "actualizado": 1798703038,
  "items": [
+  {
+   "id": "senal-914a8c092528",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "alix earle",
+   "texto": "Alix Earle adelantó que contempla disolver por completo el relleno de sus labios tras quedar muy satisfecha con los resultados de su primera sesión.",
+   "foto": "media/senal-914a8c092528.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://people.com/alix-earle-reveals-why-she-dissolved-her-lip-filler-12424149",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798703038
+  },
   {
    "id": "senal-902dcef8e42a",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798522405
-  },
-  {
-   "id": "senal-44c5064fecbb",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nate bargatze",
-   "texto": "El comediante Nate Bargatze abordó detalles sobre un récord mundial en la comedia en vivo y su próximo especial para Netflix.",
-   "foto": "media/senal-44c5064fecbb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.broadwayworld.com/bwwtv/article/Nate-Bargatze-Discusses-Stand-Up-World-Record-Netflix-Special-20261226",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798521176
   }
  ]
 }
