@@ -1,6 +1,21 @@
 {
- "actualizado": 1798716572,
+ "actualizado": 1798717803,
  "items": [
+  {
+   "id": "senal-62c366c99455",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "seth rogen wife",
+   "texto": "La escritora Joyce Carol Oates pidió disculpas a la madre de Seth Rogen tras calificar públicamente al actor de «totalmente poco atractivo».",
+   "foto": "media/senal-62c366c99455.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798717803
+  },
   {
    "id": "senal-73a50d569d32",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798537420
-  },
-  {
-   "id": "senal-57a13c4a1829",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "nuggets - timberwolves",
-   "texto": "Los Minnesota Timberwolves rompieron su racha de dos derrotas consecutivas tras imponerse a Denver gracias a un sólido esfuerzo colectivo en la duela.",
-   "foto": "media/senal-57a13c4a1829.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (Rep. Dom.)",
-   "url_fuente": "https://sports.yahoo.com/general/videos/wolves-snap-two-game-skid-064101298.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798536190
   }
  ]
 }
