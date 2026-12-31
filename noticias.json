@@ -1,6 +1,23 @@
 {
- "actualizado": 1798670823,
+ "actualizado": 1798679544,
  "items": [
+  {
+   "id": "cand-6174",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Fuerte temporal inunda calles de San Francisco",
+   "texto": "🚨 A heavy rainstorm hits San Francisco with intense flooding in hours. A severe rainstorm hit San Francisco, California, dumping a massive amount of water in just a few hours and causing flash flooding across the city. Local authorities are monitoring the situation as streets and infrastructure deal with heavy rainfall. How this affects traffic and daily commute remains a primary concern for residents.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 San Francisco, Estados Unidos — Dec 30, 2026\n\n🚨 Una fuerte tormenta azota San Francisco dejando inundaciones en pocas horas. Un fuerte temporal de lluvias azotó San Francisco, California, acumulando una gran cantidad de agua en pocas horas y provocando inundaciones repentinas en la ciudad. Las autoridades locales monitorean la situación mientras las calles y la infraestructura enfrentan la acumulación de agua. Cómo te afecta en el tráfico y traslado diario es una de las principales preocupaciones para los residentes.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #SanFrancisco #WeatherUpdate #brecheandot",
+   "foto": "media/cand-6174.jpg",
+   "video": "media/cand-6174.mp4",
+   "youtube": "",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1834369622024602/",
+    "facebook_news": "https://www.facebook.com/reel/1128577450214578/"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798679544
+  },
   {
    "id": "cand-6173",
    "tipo": "noticia",
@@ -1838,22 +1855,6 @@
    "seccion": "dominicana",
    "puntos": 52,
    "fecha": 1798487887
-  },
-  {
-   "id": "cand-6155",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Love Music comparte un emotivo mensaje musical de Navidad",
-   "texto": "🚨 A special musical gift to celebrate the holiday season. The musical project Love Music released a heartfelt video message to send holiday wishes to their global audience. This festive performance highlights how music connects people during Christmas celebrations around the world. Why holiday music matters is explained through this simple gesture of love and peace.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Global — Dec 24, 2026\n\n🚨 Un regalo musical especial para celebrar las fiestas decembrinas. El proyecto Love Music publicó un emotivo mensaje en video para enviar deseos navideños a su audiencia global. Esta interpretación festiva resalta cómo la música une a las personas durante las celebraciones de Navidad en todo el mundo. Por qué la música navideña es importante se explica a través de este sencillo gesto de amor y paz.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#LoveMusic #Christmas2024 #HolidaySeason #targetaudience #lovestory #christmasmealdeals #brecheandot",
-   "foto": "media/cand-6155.jpg",
-   "video": "media/cand-6155.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhgSfpgA5tV/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798487192
   }
  ]
 }
