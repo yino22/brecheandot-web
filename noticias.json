@@ -1,6 +1,21 @@
 {
- "actualizado": 1798733784,
+ "actualizado": 1798735020,
  "items": [
+  {
+   "id": "diario-585b5363d8e1",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Arrestan a operador de lancha por muerte de futbolista Diógenes Vinicius",
+   "texto": "Las autoridades arrestaron al operador de la embarcación tras el trágico accidente náutico que causó la muerte del futbolista brasileño Diógenes Vinicius y su hijo Miguel Vinicius. La policía continúa investigando el caso.",
+   "foto": "media/diario-585b5363d8e1.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439185/boat-operator-arrested-after-soccer-star-diogenes-vinicius-his-baby-die?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "deportes",
+   "puntos": 65,
+   "fecha": 1798735020
+  },
   {
    "id": "diario-145fddbf0da2",
    "tipo": "noticia",
@@ -1825,21 +1840,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798553440
-  },
-  {
-   "id": "diario-b87343c5838a",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Curry evita una lesión grave tras la derrota de los Warriors en Phoenix",
-   "texto": "Stephen Curry será evaluado día a día tras el susto por su lesión en el partido de Golden State Warriors contra Phoenix Suns. Este reporte detalla qué significa esto para la rotación de los Warriors en la NBA.",
-   "foto": "media/diario-b87343c5838a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/29/golden-state-cae-en-phoenix-y-curry-evita-una-lesion-grave-2197206/",
-   "seccion": "deportes",
-   "puntos": 45,
-   "fecha": 1798552500
   }
  ]
 }
