@@ -1,6 +1,21 @@
 {
- "actualizado": 1798728868,
+ "actualizado": 1798730095,
  "items": [
+  {
+   "id": "diario-40682272fbe2",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Tormenta de Año Nuevo amenaza de costa a costa",
+   "texto": "Un severo sistema de tormentas de Año Nuevo se desplaza desde California hasta la Costa Este, trayendo intensas lluvias y nieve. Así es como afecta los viajes festivos y qué significa esto para tus planes.",
+   "foto": "media/diario-40682272fbe2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/clima/video/la-tormenta-de-ano-nuevo-amenaza-con-extenderse-desde-california-hasta-la-costa-este-tmvo13259906",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1798730095
+  },
   {
    "id": "diario-6a7fa408c1be",
    "tipo": "noticia",
@@ -1830,21 +1845,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798549814
-  },
-  {
-   "id": "senal-00c65425dc30",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "ryan seacrest",
-   "texto": "El presentador Ryan Seacrest compartió una fotografía familiar de sus celebraciones navideñas y reveló cuál es su propósito personal para el Año Nuevo.",
-   "foto": "media/senal-00c65425dc30.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.tvinsider.com/1346224/ryan-seacrest-christmas-family-photo-new-years-resolution/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798548562
   }
  ]
 }
