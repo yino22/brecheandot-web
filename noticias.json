@@ -1,6 +1,21 @@
 {
- "actualizado": 1798717803,
+ "actualizado": 1798719032,
  "items": [
+  {
+   "id": "senal-dd0bfd2a4ac9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "blueface",
+   "texto": "La madre del hijo del rapero Blueface admitió públicamente haber defecado en el porche de su casa. El inusual incidente generó gran atención en las redes sociales y se convirtió en uno de los temas más comentados.",
+   "foto": "media/senal-dd0bfd2a4ac9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.tmz.com/2026/12/28/bluefaces-baby-mama-nevaeh-says-she-pooped-on-his-porch/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798719032
+  },
   {
    "id": "senal-62c366c99455",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798538651
-  },
-  {
-   "id": "senal-4f62234dfd7a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "lake tahoe weather",
-   "texto": "Una fuerte tormenta en el norte de California provocó retenciones de tráfico en la carretera interestatal 80 debido a vehículos accidentados, implementándose controles de cadenas para transitar por la zona de Lake Tahoe.",
-   "foto": "media/senal-4f62234dfd7a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798537420
   }
  ]
 }
