@@ -1,6 +1,21 @@
 {
- "actualizado": 1798739944,
+ "actualizado": 1798741175,
  "items": [
+  {
+   "id": "diario-da1f934fb10a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Amenaza de inundaciones mortales en California para el 2027",
+   "texto": "California enfrenta alertas meteorológicas severas por inundaciones potencialmente mortales al recibir el 2027, afectando a residentes y servicios de emergencia. Cómo afecta esto a la seguridad y movilidad en la región es la principal preocupación.",
+   "foto": "media/diario-da1f934fb10a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/clima/video/california-se-prepara-para-recibir-el-2027-bajo-la-amenaza-de-inundaciones-potencialmente-mortales-tmvo13260379",
+   "seccion": "clima",
+   "puntos": 75,
+   "fecha": 1798741175
+  },
   {
    "id": "diario-b626eee9bc84",
    "tipo": "noticia",
@@ -1818,21 +1833,6 @@
    "seccion": "economia",
    "puntos": 40,
    "fecha": 1798558636
-  },
-  {
-   "id": "diario-035031ee20ce",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "LeBron James cumple 42 años mientras busca otro título en la NBA",
-   "texto": "LeBron James celebra sus 42 años con cuatro anillos de campeón mientras busca un nuevo título. Expertos analizan qué significa esto para la carrera del campeonato de la NBA esta temporada.",
-   "foto": "media/diario-035031ee20ce.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/baloncesto/2026/12/29/lebron-james-cumple-42-anos-y-busca-el-anillo-con-los-sixers-2197273/",
-   "seccion": "deportes",
-   "puntos": 25,
-   "fecha": 1798557202
   }
  ]
 }
