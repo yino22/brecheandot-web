@@ -1,6 +1,21 @@
 {
- "actualizado": 1798726409,
+ "actualizado": 1798727637,
  "items": [
+  {
+   "id": "diario-8c5fb883ccde",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "¿Qué hacen los exministros dominicanos tras dejar el poder?",
+   "texto": "Exmiembros del gabinete del presidente Luis Abinader regresaron al sector privado y al activismo político tras dejar la administración pública. Qué hacen los exministros explica la transición de la función privada al gobierno en la política de República Dominicana.",
+   "foto": "media/diario-8c5fb883ccde.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/esto-hacen-los-exministros-de-abinader/3762559",
+   "seccion": "dominicana",
+   "puntos": 25,
+   "fecha": 1798727637
+  },
   {
    "id": "diario-d8b539cab728",
    "tipo": "noticia",
@@ -1830,26 +1845,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798547263
-  },
-  {
-   "id": "cand-6157",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Mientras tanto en el Nueva York de hoy…",
-   "texto": "🚨 Only in New York: another unbelievable moment captured on the streets today. A new viral video shows an unexpected scene unfolding in New York City. Bystanders in Manhattan recorded the unusual event as it happened today. Social media users have quickly shared the footage across multiple platforms.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, USA — Dec 28, 2026\n\n🚨 Solo en Nueva York: otro momento insólito capturado en las calles hoy. Un nuevo video viral muestra una escena inesperada en la ciudad de Nueva York. Transeúntes en Manhattan grabaron el insólito acontecimiento ocurrido hoy. Los usuarios en redes sociales han compartido rápidamente las imágenes.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #NYC #NewYork #Viral #snow #brecheandot",
-   "foto": "media/cand-6157.jpg",
-   "video": "",
-   "youtube": "EymsdGOoOWc",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1831860687890707/",
-    "facebook_news": "https://www.facebook.com/reel/1725316419300187/",
-    "instagram": "https://www.instagram.com/reel/DhiDV2pCRAY/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7724697142358543629",
-    "youtube": "https://www.youtube.com/shorts/EymsdGOoOWc"
-   },
-   "seccion": "nueva-york",
-   "puntos": null,
-   "fecha": 1798546538
   }
  ]
 }
