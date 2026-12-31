@@ -1,6 +1,21 @@
 {
- "actualizado": 1798730095,
+ "actualizado": 1798731322,
  "items": [
+  {
+   "id": "diario-7e4593ec9aec",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "África domina de nuevo la carrera San Silvestre en Sao Paulo",
+   "texto": "Mailu y Chepkirui ganan la carrera atlética San Silvestre en Sao Paulo, Brasil, demostrando el dominio africano en el atletismo internacional. Los aficionados buscan resultados de la San Silvestre y ganadores de maratones.",
+   "foto": "media/diario-7e4593ec9aec.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/olimpismo/20261231/africa-domina-nuevo-san-silvestre-sao-paulo-triunfos-mailu-chepkirui_935673.html",
+   "seccion": "dominicana",
+   "puntos": 35,
+   "fecha": 1798731321
+  },
   {
    "id": "diario-40682272fbe2",
    "tipo": "noticia",
@@ -1830,21 +1845,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798549948
-  },
-  {
-   "id": "senal-af0175cfdd76",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "michael schumacher",
-   "texto": "Un antiguo automóvil Bugatti EB110 que perteneció al expiloto de Fórmula 1 Michael Schumacher será puesto a la venta en una subasta, donde se espera que alcance un alto valor.",
-   "foto": "media/senal-af0175cfdd76.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.thedrive.com/news/michael-schumachers-old-bugatti-eb110-is-sure-to-fetch-big-money-at-auction",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798549814
   }
  ]
 }
