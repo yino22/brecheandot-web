@@ -1,6 +1,21 @@
 {
- "actualizado": 1798698118,
+ "actualizado": 1798699347,
  "items": [
+  {
+   "id": "senal-d0886f358f09",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "adam driver",
+   "texto": "El actor Adam Driver reveló los problemas específicos que tuvo con su icónico disfraz de Kylo Ren durante el rodaje de las películas de Star Wars.",
+   "foto": "media/senal-d0886f358f09.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.superherohype.com/movies/721309-adam-driver-kylo-ren-star-wars-costume-problem",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798699347
+  },
   {
    "id": "senal-e7f0bc93183e",
    "tipo": "tendencia",
@@ -1836,21 +1851,6 @@
    "seccion": "entretenimiento",
    "puntos": 65,
    "fecha": 1798495670
-  },
-  {
-   "id": "diario-b436d9533283",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Carrera San Silvestre adelanta su salida por ola de calor",
-   "texto": "La emblemática carrera de San Silvestre en Brasil modificó su horario de salida debido a una severa ola de calor que afecta al país. Por qué se modificó el evento por las altas temperaturas.",
-   "foto": "media/diario-b436d9533283.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/el-deporte/olimpismo/20261228/carrera-san-silvestre-adelanta-salida-ola-calor-pone-alerta-brasil_935325.html",
-   "seccion": "clima",
-   "puntos": 45,
-   "fecha": 1798494688
   }
  ]
 }
