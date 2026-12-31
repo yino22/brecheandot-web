@@ -1,6 +1,21 @@
 {
- "actualizado": 1798735020,
+ "actualizado": 1798736252,
  "items": [
+  {
+   "id": "diario-648a0d2168a4",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Katherine Schwarzenegger habla sobre la crianza con Anna Faris",
+   "texto": "La autora Katherine Schwarzenegger compartió detalles sobre su vida familiar y la crianza compartida con Chris Pratt y Anna Faris, explicando cómo funciona esta dinámica para sus hijos.",
+   "foto": "media/diario-648a0d2168a4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439187/how-katherine-schwarzenegger-chris-pratt-co-parent-with-his-ex-anna-faris?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 15,
+   "fecha": 1798736252
+  },
   {
    "id": "diario-585b5363d8e1",
    "tipo": "noticia",
@@ -1821,25 +1836,6 @@
    "seccion": "deportes",
    "puntos": 15,
    "fecha": 1798553734
-  },
-  {
-   "id": "cand-4734",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "¿Qué aceite va en tu motor? El manual o el mecánico",
-   "texto": "¿Qué aceite va en tu motor? El manual o el mecánico\n\nLa tapa dice 0W-20 y el mecánico dice 10W-30, que es más grueso y protege más. ¿A quién le haces caso? El primer número es cómo fluye el aceite en frío y el segundo es qué tan grueso es a 100 grados. El aceite grueso tarda más en llegar a las piezas al encender, y los motores modernos tienen tolerancias cerradas para el aceite fino del fabricante. Toyota pide 0W-16 y solo permite 0W-20 hasta el próximo cambio; Hyundai exige sintético total API SN PLUS o superior, cada 8,000 millas o 12 meses, y cada 5,000 millas o 6 meses con uso severo. La regla es simple: primero el manual, segundo la tapa, tercero el sello API de la botella.\n\n¿Tú le echabas a tu carro lo que decía la tapa o lo que decía el mecánico? Sigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#AprendiendoConBrecheandot #Brecheandot #AceiteDeMotor #MantenimientoAuto #ManualDelAuto #Mecanica #Toyota #Hyundai #AceiteSintetico #AprendeAlgoNuevo",
-   "foto": "media/cand-4734.jpg",
-   "video": "",
-   "youtube": "IpMeRFLTBjw",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/2160110071357841/",
-    "instagram": "https://www.instagram.com/reel/DhiQUmhhp9q/",
-    "tiktok": "https://www.tiktok.com/@aprendiendooficial/video/7724726499231714574",
-    "youtube": "https://www.youtube.com/shorts/IpMeRFLTBjw"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798553440
   }
  ]
 }
