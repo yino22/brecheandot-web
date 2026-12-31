@@ -1,6 +1,21 @@
 {
- "actualizado": 1798722983,
+ "actualizado": 1798723948,
  "items": [
+  {
+   "id": "diario-fcc72772831e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Al menos 60 atrapados tras alud de nieve en Cachemira",
+   "texto": "Al menos 60 personas quedaron atrapadas tras un alud de nieve en una aldea de Cachemira en el Himalaya, activando operativos de rescate de emergencia en la región.",
+   "foto": "media/diario-fcc72772831e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Independent en Español",
+   "url_fuente": "https://www.independentespanol.com/noticias/medio-ambiente/al-menos-60-atrapados-tras-una-alud-de-nieve-en-una-aldea-de-cachemira-en-el-himalaya-b3110558.html",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1798723948
+  },
   {
    "id": "cand-6177",
    "tipo": "noticia",
@@ -1831,21 +1846,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798543574
-  },
-  {
-   "id": "senal-96f3a001f712",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "kt tunstall",
-   "texto": "La cantante KT Tunstall se convirtió en el centro de críticas en redes sociales tras ofrecer un concierto sorpresa a los pasajeros de un vuelo comercial a 35,000 pies de altura.",
-   "foto": "media/senal-96f3a001f712.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.barstoolsports.com/blog/3583249/not-sure-a-tweet-has-ever-gone-as-poorly-as-this-musician-who-surprised-her-a",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798542345
   }
  ]
 }
