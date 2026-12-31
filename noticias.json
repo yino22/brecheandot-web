@@ -1,6 +1,21 @@
 {
- "actualizado": 1798703038,
+ "actualizado": 1798704271,
  "items": [
+  {
+   "id": "senal-101090f1990a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "surgeon",
+   "texto": "El cirujano plástico Amir Karam ha compartido públicamente cuáles son los productos de cuidado personal y belleza que prefiere adquirir en la farmacia.",
+   "foto": "media/senal-101090f1990a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://nymag.com/strategist/article/what-plastic-surgeon-amir-karam-buys-at-the-drugstore.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798704271
+  },
   {
    "id": "senal-914a8c092528",
    "tipo": "tendencia",
@@ -1835,21 +1850,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798523742
-  },
-  {
-   "id": "senal-468ad1b97220",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "justin hartley",
-   "texto": "La serie 'Tracker' confirmó oficialmente el regreso del invitado especial favorito de Justin Hartley para una aparición programada en el año 2027.",
-   "foto": "media/senal-468ad1b97220.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://collider.com/tracker-season-4-sofia-pernas-justin-hartley-return-january-2027/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798522405
   }
  ]
 }
