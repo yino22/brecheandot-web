@@ -1,6 +1,21 @@
 {
- "actualizado": 1798809093,
+ "actualizado": 1798810352,
  "items": [
+  {
+   "id": "diario-c499fd7dc73d",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Riesgo país en Argentina 2027 y qué recomienda Cocos Capital",
+   "texto": "La asesora financiera de Cocos Capital analizó cómo podría saltar el riesgo país en Argentina en 2027 y detalló su cartera recomendada de bonos, acciones y deuda corporativa. Qué significa esto para inversores en año electoral.",
+   "foto": "media/diario-c499fd7dc73d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/como-se-podria-mover-el-riesgo-pais-en-2027-y-los-activos-que-recomienda-savoia-de-cocos-capital/",
+   "seccion": "economia",
+   "puntos": 15,
+   "fecha": 1798810352
+  },
   {
    "id": "senal-9bb78efe966e",
    "tipo": "tendencia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798628139
-  },
-  {
-   "id": "senal-3c73738a3d80",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "石油",
-   "texto": "Ante la supuesta intervención militar de Estados Unidos en Cuba, analistas evalúan el impacto directo que esto tendría sobre la estrategia geopolítica y comercial de Pekín en América Latina.",
-   "foto": "media/senal-3c73738a3d80.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/simp",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798626910
   }
  ]
 }
