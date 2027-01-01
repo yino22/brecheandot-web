@@ -1,6 +1,21 @@
 {
- "actualizado": 1798800478,
+ "actualizado": 1798801706,
  "items": [
+  {
+   "id": "senal-6dad2919a7f9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "tornado watch",
+   "texto": "Se ha emitido una advertencia de tornado para los condados de Shasta y Tehama, instando a los residentes a buscar refugio seguro ante las condiciones meteorológicas peligrosas.",
+   "foto": "media/senal-6dad2919a7f9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://krcrtv.com/news/local/tornado-warning-issued-for-shasta-and-tehama-counties",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798801706
+  },
   {
    "id": "senal-e18b2f319ac9",
    "tipo": "tendencia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798619326
-  },
-  {
-   "id": "senal-dfaab959e310",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "miles teller",
-   "texto": "El actor Miles Teller acapara la atención mediática tras el análisis de la actual temporada de premios cinematográficos, donde se perfila la clara favorita para ganar el Óscar a la mejor actriz.",
-   "foto": "media/senal-dfaab959e310.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://slate.com/culture/2026/12/paper-tiger-adam-driver-miles-teller-scarlett-johansson-movie.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798618088
   }
  ]
 }
