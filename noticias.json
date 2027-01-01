@@ -1,6 +1,21 @@
 {
- "actualizado": 1798820402,
+ "actualizado": 1798821635,
  "items": [
+  {
+   "id": "diario-b34818159a5f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Peajes en Nueva York subirán en enero de 2027: mira los nuevos precios",
+   "texto": "Los peajes de puentes y túneles de Nueva York subirán en enero de 2027 para usuarios de E-ZPass y Tolls by Mail, afectando a conductores que viajan entre Nueva York y Nueva Jersey. Conoce cómo te afecta este aumento en las tarifas.",
+   "foto": "media/diario-b34818159a5f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2027/01/01/peajes-en-nueva-york-subiran-en-enero-de-2027-estos-son-los-nuevos-precios-de-puentes-y-tuneles/",
+   "seccion": "nueva-york",
+   "puntos": 35,
+   "fecha": 1798821634
+  },
   {
    "id": "diario-59a8486acd2c",
    "tipo": "noticia",
@@ -1820,21 +1835,6 @@
    "seccion": "clima",
    "puntos": 75,
    "fecha": 1798638422
-  },
-  {
-   "id": "diario-bd8b913f159b",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Tan France será el presentador del regreso de Fashion Police en E!",
-   "texto": "El exintegrante de Queer Eye, Tan France, será el presentador del regreso de Fashion Police en E! el 3 de enero, qué significa esto para la programación de estilo.",
-   "foto": "media/diario-bd8b913f159b.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439151/tan-france-reveals-what-to-expect-from-e-s-fashion-police-revival?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 45,
-   "fecha": 1798637975
   }
  ]
 }
