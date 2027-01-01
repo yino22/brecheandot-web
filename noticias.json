@@ -1,6 +1,21 @@
 {
- "actualizado": 1798802935,
+ "actualizado": 1798804169,
  "items": [
+  {
+   "id": "senal-256ffc49cba2",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "flash flood warning",
+   "texto": "El Área de la Bahía de San Francisco evalúa los daños materiales causados por una intensa tormenta de río atmosférico que provocó advertencias de inundaciones repentinas en la región.",
+   "foto": "media/senal-256ffc49cba2.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798804169
+  },
   {
    "id": "senal-6c763bd9b431",
    "tipo": "tendencia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798621898
-  },
-  {
-   "id": "senal-86aa1e519097",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "sfo",
-   "texto": "El Aeropuerto Internacional de San Francisco anticipa retrasos de varias horas y algunas cancelaciones en los vuelos con destino a sus instalaciones.",
-   "foto": "media/senal-86aa1e519097.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798620668
   }
  ]
 }
