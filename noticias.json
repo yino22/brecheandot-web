@@ -1,6 +1,21 @@
 {
- "actualizado": 1798798226,
+ "actualizado": 1798799246,
  "items": [
+  {
+   "id": "senal-693f93e45174",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "hari tahun baru",
+   "texto": "Sídney recibió el año 2027 con su espectáculo de fuegos artificiales más grande hasta la fecha, bajo un fuerte operativo de seguridad con presencia policial armada.",
+   "foto": "media/senal-693f93e45174.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://travel.detik.com/travel-news/d-8822985/sydney-sambut-2027-dengan-kembang-api-terbesar-dijaga-polisi-bersenjata",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798799246
+  },
   {
    "id": "cand-6179",
    "tipo": "noticia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798616852
-  },
-  {
-   "id": "senal-8379db5efab4",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "911",
-   "texto": "Una llamada de emergencia al 911 quedó abierta en Sacramento, California, sin que se obtuviera respuesta por parte de los servicios de asistencia.",
-   "foto": "media/senal-8379db5efab4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.newsbreak.com/sacramento-ca/crime/5688_1798611770_dlewlofk-open-line-911-call-with-no-response",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798615617
   }
  ]
 }
