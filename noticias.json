@@ -1,6 +1,21 @@
 {
- "actualizado": 1798815425,
+ "actualizado": 1798816709,
  "items": [
+  {
+   "id": "diario-6478a0acb1ba",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "El FMI advierte sobre fuertes pagos de deuda en dólares de Argentina en año electoral",
+   "texto": "El FMI calificó de considerables los vencimientos en moneda extranjera que enfrenta Argentina este año, con el primer pago el 9 de enero, explicando qué significa esto para la economía.",
+   "foto": "media/diario-6478a0acb1ba.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/cuanta-deuda-en-dolares-debera-pagar-el-gobierno-de-milei-en-pleno-ano-electoral/",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798816709
+  },
   {
    "id": "diario-9a88937be382",
    "tipo": "noticia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798633053
-  },
-  {
-   "id": "senal-007cd94fe9a6",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "philomena lee",
-   "texto": "Falleció a los 93 años Philomena Lee, la activista británica cuyos esfuerzos por los derechos de adopción inspiraron una galardonada película.",
-   "foto": "media/senal-007cd94fe9a6.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/news/articles/cme33450xl04o",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798631827
   }
  ]
 }
