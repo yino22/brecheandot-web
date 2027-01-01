@@ -1,6 +1,21 @@
 {
- "actualizado": 1798821635,
+ "actualizado": 1798822895,
  "items": [
+  {
+   "id": "diario-d883ac369c1e",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Andy Cohen reaviva su pelea con Ryan Seacrest criticando su show de Año Nuevo",
+   "texto": "Durante la transmisión de New Year’s Eve Live en Times Square, Andy Cohen calificó de mediocre la producción rival. Esto explica por qué la pelea entre Andy Cohen y Ryan Seacrest es tendencia nuevamente.",
+   "foto": "media/diario-d883ac369c1e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439202/andy-cohen-shades-ryan-seacrest-abc-new-years-eve-show-years-after-feud?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798822895
+  },
   {
    "id": "diario-b34818159a5f",
    "tipo": "noticia",
@@ -1819,22 +1834,6 @@
    "seccion": "general",
    "puntos": 85,
    "fecha": 1798638642
-  },
-  {
-   "id": "cand-6169",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Tres muertos tras severas tormentas en EEUU",
-   "texto": "🚨 Severe storms leave three dead in the US northeast as the West Coast prepares for more extreme weather. Three people died after severe US northeast storms caused widespread damage, while weather services issued warnings on how severe weather affects travel and safety.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Northeast US — Dec 29, 2026\n\n🚨 Fuertes tormentas dejan tres muertos en el noreste de EEUU mientras la Costa Oeste se prepara para más clima extremo. Tres personas murieron tras severas tormentas en el noreste de EEUU que causaron daños, mientras los servicios meteorológicos advierten cómo el clima extremo afecta la seguridad.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#USStorms #BreakingNews #WeatherAlert #ravel #brecheandot",
-   "foto": "media/cand-6169.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/p/Dhky7Afkfn6/"
-   },
-   "seccion": "clima",
-   "puntos": 75,
-   "fecha": 1798638422
   }
  ]
 }
