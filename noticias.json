@@ -1,6 +1,21 @@
 {
- "actualizado": 1798830298,
+ "actualizado": 1798831528,
  "items": [
+  {
+   "id": "diario-3e7c9aadc92f",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "JoJo Anuncia Su Compromiso Con El Músico Emmet Cohen",
+   "texto": "JoJo Levesque compartió su compromiso con Emmet Cohen, detallando cómo se desarrolló la sorpresiva propuesta tras dos años juntos. Los fans buscan detalles sobre la próxima boda de la cantante.",
+   "foto": "media/diario-3e7c9aadc92f.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439205/jojo-engaged-to-emmet-cohen-jazz-musician-after-dating-2-years?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 45,
+   "fecha": 1798831528
+  },
   {
    "id": "diario-6c5010499436",
    "tipo": "noticia",
@@ -1807,26 +1822,6 @@
    "seccion": "nueva-york",
    "puntos": 75,
    "fecha": 1798644579
-  },
-  {
-   "id": "cand-6167",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Severas inundaciones nocturnas azotan el condado de Marin, California",
-   "texto": "🚨 Heavy storm rains triggered severe overnight flooding across Marin County in Northern California. Rising floodwaters submerged roadways and impacted properties following intense storm activity in Northern California. Emergency teams responded to calls throughout the night to assist affected residents. Here is how it affects local transportation and safety in the area while cleanup efforts begin.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Marin County, California, Estados Unidos — Dec 30, 2026\n\n🚨 Intensas lluvias provocaron severas inundaciones nocturnas en el condado de Marin, en el norte de California. El aumento del nivel del agua anegó calles y afectó propiedades tras las intensas tormentas registradas en el norte de California. Los equipos de emergencia atendieron llamadas durante toda la noche para brindar auxilio a los residentes. Revisa cómo afecta la movilidad y la seguridad en la zona mientras inician las labores de rescate.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #MarinCounty #CaliforniaFloods #lacrossewisalon #downtownlacrosse #country #brecheandot",
-   "foto": "media/cand-6167.jpg",
-   "video": "",
-   "youtube": "_7ijo6GukBE",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/969964086085290/",
-    "facebook_news": "https://www.facebook.com/reel/1163406893179054/",
-    "instagram": "https://www.instagram.com/reel/Dhk8Qo5p6ME/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7725113585189506317",
-    "youtube": "https://www.youtube.com/shorts/_7ijo6GukBE"
-   },
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798643505
   }
  ]
 }
