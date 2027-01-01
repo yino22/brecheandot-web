@@ -1,6 +1,21 @@
 {
- "actualizado": 1798799246,
+ "actualizado": 1798800478,
  "items": [
+  {
+   "id": "senal-e18b2f319ac9",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "chiefs standings after week 16",
+   "texto": "Los Kansas City Chiefs fortalecieron sus aspiraciones al Super Bowl tras conseguir una victoria clave frente a los San Francisco 49ers en la semana 16, mientras que la racha de buena suerte de los Denver Broncos llegó a su fin.",
+   "foto": "media/senal-e18b2f319ac9.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cbssports.com/nfl/news/week-17-super-bowl-stock-report-chiefs-over-49ers-broncos-luck-runs-out/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798800478
+  },
   {
    "id": "senal-693f93e45174",
    "tipo": "tendencia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798618088
-  },
-  {
-   "id": "senal-01507987c154",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "stable ronaldo",
-   "texto": "El streamer Stable Ronaldo comenzó un encierro voluntario de 72 horas en una habitación blanca, aislado de su teléfono y alimentándose únicamente con pollo enlatado.",
-   "foto": "media/senal-01507987c154.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.newsbreak.com/the-mirror-us-1900780/5098270799371-streamer-begins-72-hour-isolation-in-white-room-with-no-phone-and-canned-chicken-for-food",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798616852
   }
  ]
 }
