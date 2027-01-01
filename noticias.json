@@ -1,6 +1,21 @@
 {
- "actualizado": 1798829065,
+ "actualizado": 1798830298,
  "items": [
+  {
+   "id": "diario-6c5010499436",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Explosión de camión en Manhattan deja varios heridos en Año Nuevo",
+   "texto": "Una explosión de camión en el East Village de la ciudad de Nueva York dejó varios heridos y movilizó a bomberos y policías. Las autoridades investigan qué provocó el estallido en Manhattan.",
+   "foto": "media/diario-6c5010499436.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2027/01/01/explosion-de-camion-en-manhattan-deja-varios-heridos-durante-el-ano-nuevo/",
+   "seccion": "nueva-york",
+   "puntos": 85,
+   "fecha": 1798830298
+  },
   {
    "id": "diario-3d2f77e53aaa",
    "tipo": "noticia",
@@ -1812,21 +1827,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798643505
-  },
-  {
-   "id": "diario-22e05628ca0f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Zach Bryan y su esposa Samantha Leonard esperan su primer hijo",
-   "texto": "El cantante de música country Zach Bryan y su esposa Samantha Leonard anunciaron que esperan su primer hijo juntos, compartiendo la noticia con fanáticos de todo el mundo.",
-   "foto": "media/diario-22e05628ca0f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439167/zach-bryans-wife-samantha-leonard-pregnant-expecting-their-first-baby?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 65,
-   "fecha": 1798643350
   }
  ]
 }
