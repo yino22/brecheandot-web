@@ -1,6 +1,22 @@
 {
- "actualizado": 1798839042,
+ "actualizado": 1798840197,
  "items": [
+  {
+   "id": "cand-6186",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Camioneta blanca atraviesa barricada policial",
+   "texto": "🚨 A white Escalade just blew through an NYPD barricade in New York City like it was completely optional. A white Cadillac Escalade broke through a police barricade set up by the NYPD in New York City, triggering a high-stakes police chase. Authorities are currently searching for the vehicle and investigating the driver's identity and motives. This reckless evasion incident highlights security protocols and how police respond to suspects fleeing checkpoints in crowded urban areas.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Nueva York, Estados Unidos — Jan 1, 2027\n\n🚨 Una camioneta blanca se llevo por delante una barricada de la policia de Nueva York en plena calle. Una camioneta Cadillac Escalade blanca arrollo una barricada instalada por la policia de Nueva York (NYPD), desatando una persecucion policial. Las autoridades buscan activamente el vehiculo para identificar al conductor y esclarecer los motivos de la fuga. Este incidente pone bajo la lupa los protocolos de seguridad y como responde la policia ante vehiculos que evaden controles en zonas urbanas.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #NYPD #NewYorkCity #brecheandot",
+   "foto": "media/cand-6186.jpg",
+   "video": "",
+   "youtube": "duoFvRn93Dk",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/duoFvRn93Dk"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798840197
+  },
   {
    "id": "diario-fe75ba5d0e20",
    "tipo": "noticia",
@@ -1807,21 +1823,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798654400
-  },
-  {
-   "id": "diario-9fc11755508f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Milei abre contratos eléctricos en dólares por US$5.000M",
-   "texto": "El gobierno argentino lanzó una convocatoria para sumar 2500 MW al sistema eléctrico. Qué significa esto para el sector: las empresas podrán usar derechos de cobro para financiarse.",
-   "foto": "media/diario-9fc11755508f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/argentina/milei-abre-un-negocio-electrico-con-contratos-en-dolares-que-podrian-superar-los-us5000-millones/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798652779
   }
  ]
 }
