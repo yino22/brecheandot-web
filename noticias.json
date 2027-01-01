@@ -1,6 +1,21 @@
 {
- "actualizado": 1798795452,
+ "actualizado": 1798796784,
  "items": [
+  {
+   "id": "senal-5a28c87736dd",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "efl championship",
+   "texto": "Norwich City y Lincoln City se enfrentarán el 1 de enero de 2027 en una nueva jornada de la EFL Championship. El encuentro destaca por la publicación de las alineaciones probables y el análisis de las cuotas de apuestas previo al partido.",
+   "foto": "media/senal-5a28c87736dd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.sportsgambler.com/betting-tips/football/norwich-vs-lincoln-prediction-lineups-odds-2027-01-01/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798796784
+  },
   {
    "id": "senal-ec750e8e387e",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798613158
-  },
-  {
-   "id": "senal-adf8dba35bde",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "rebecca ferguson",
-   "texto": "La exitosa serie de ciencia ficción de Apple TV protagonizada por Rebecca Ferguson concluirá oficialmente su emisión en el año 2027.",
-   "foto": "media/senal-adf8dba35bde.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://collider.com/silo-series-finale-apple-tv-most-watched-sci-fi-series/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798611928
   }
  ]
 }
