@@ -1,6 +1,21 @@
 {
- "actualizado": 1798819962,
+ "actualizado": 1798820402,
  "items": [
+  {
+   "id": "diario-59a8486acd2c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Turistas bailan merengue en Santo Domingo por Año Nuevo",
+   "texto": "Visitantes en la Ciudad Colonial de Santo Domingo celebraron el Año Nuevo 2027 disfrutando del merengue típico dominicano en el Parque Colón. Así es como los turistas viven la cultura local en República Dominicana.",
+   "foto": "media/diario-59a8486acd2c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/actualidad/ciudad/2027/01/01/turistas-reciben-el-ano-nuevo-2027-con-merengue-en-ciudad-colonia/3763666",
+   "seccion": "dominicana",
+   "puntos": 25,
+   "fecha": 1798820402
+  },
   {
    "id": "cand-4581",
    "tipo": "noticia",
@@ -1820,21 +1835,6 @@
    "seccion": "entretenimiento",
    "puntos": 45,
    "fecha": 1798637975
-  },
-  {
-   "id": "diario-fe9e5fbb1b30",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Auto choca contra policía en Nueva York",
-   "texto": "Un vehículo colisionó y atropelló a un oficial de policía tras un accidente múltiple en la ciudad de Nueva York, resultando herido. Choque en Nueva York policía herido.",
-   "foto": "media/diario-fe9e5fbb1b30.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/auto-sale-disparado-contra-un-policia-tras-un-choque-multiple-en-nueva-york-tmvo13259286",
-   "seccion": "nueva-york",
-   "puntos": 85,
-   "fecha": 1798636747
   }
  ]
 }
