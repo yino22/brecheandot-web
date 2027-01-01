@@ -1,6 +1,21 @@
 {
- "actualizado": 1798811738,
+ "actualizado": 1798812967,
  "items": [
+  {
+   "id": "diario-3c59f5a6df62",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Las empresas de América Latina que hay que seguir en 2027",
+   "texto": "Bloomberg Línea destaca las empresas clave de América Latina a seguir en 2027 impulsadas por inteligencia artificial, proyectos energéticos y consumo. Por qué estas compañías latinoamericanas importan para los mercados.",
+   "foto": "media/diario-3c59f5a6df62.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/mercados/las-empresas-de-america-latina-que-hay-que-seguir-en-2027-y-las-razones-para-tenerlas-en-el-radar/",
+   "seccion": "economia",
+   "puntos": 25,
+   "fecha": 1798812967
+  },
   {
    "id": "diario-8bc44cf97242",
    "tipo": "noticia",
@@ -1816,26 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798629369
-  },
-  {
-   "id": "cand-6165",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Incendio forestal en Hawái arrasa 1,150 acres en North Kona",
-   "texto": "🚨 A rapidly spreading wildfire in Hawaii has burned over 1,100 acres. A fast-moving wildfire that started on an industrial site along Hualalai Road in North Kona, Hawaii Island, quickly spread through dry brush fueled by high winds. By the following morning, the fire had burned approximately 1,150 acres and remained not fully contained. Emergency crews continue working in the area as conditions challenge containment efforts.\nThere are only two sides here: either it's a genius move or a total mistake. Which side are you on? Write it in one word in the comments.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 North Kona, Hawaii, United States — Dec 30, 2026\n\n🚨 Un incendio forestal de rápida propagación en Hawái ha arrasado más de 1,100 acres. Un incendio forestal de rápida propagación que comenzó en un sitio industrial en Hualalai Road, en North Kona, isla de Hawái, se extendió velozmente por matorrales secos impulsado por fuertes vientos. Para la mañana siguiente, el fuego había consumido aproximadamente 1,150 acres y aún no estaba completamente controlado. Los equipos de emergencia continúan trabajando en la zona mientras las condiciones dificultan las labores de contención.\nAquí solo hay dos opciones: o es una movida genial o es un error total. ¿De qué lado estás tú? Escríbelo con una sola palabra en los comentarios.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #HawaiiWildfire #NorthKona #transition #brecheandot",
-   "foto": "media/cand-6165.jpg",
-   "video": "",
-   "youtube": "Osf1oKw9Ucw",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1171815652292377/",
-    "facebook_news": "https://www.facebook.com/reel/3020225371670306/",
-    "instagram": "https://www.instagram.com/reel/Dhkg4VThmAe/",
-    "tiktok": "https://www.tiktok.com/@brecheandot/video/7725052067605269774",
-    "youtube": "https://www.youtube.com/shorts/Osf1oKw9Ucw"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798629132
   }
  ]
 }
