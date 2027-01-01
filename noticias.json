@@ -1,6 +1,21 @@
 {
- "actualizado": 1798792992,
+ "actualizado": 1798794223,
  "items": [
+  {
+   "id": "senal-890fe72c27f5",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "chicago ball drop new years",
+   "texto": "El tradicional evento de Año Nuevo en Chicago celebró su novena edición con el regreso de 'The Dance' y la conducción de Cheryl Scott y Terrell Brown para recibir el 2027.",
+   "foto": "media/senal-890fe72c27f5.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://abc7chicago.com/post/abc7-chicago-new-years-eve-2026-dance-returns-9th-year-cheryl-scott-terrell-brown-ring-2027/20210144/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798794223
+  },
   {
    "id": "senal-a716fde72f00",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798610701
-  },
-  {
-   "id": "senal-e8b2d213fb26",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "dominick barlow",
-   "texto": "Dominick Barlow y los Philadelphia 76ers lograron una contundente victoria sobre los Sacramento Kings en un encuentro marcado por el triple-doble de LeBron James.",
-   "foto": "media/senal-e8b2d213fb26.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/nba/articles/lebron-james-notches-triple-double-052548909.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798609470
   }
  ]
 }
