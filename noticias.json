@@ -1,6 +1,21 @@
 {
- "actualizado": 1798788071,
+ "actualizado": 1798789303,
  "items": [
+  {
+   "id": "senal-8782d3bb3421",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "blade",
+   "texto": "El reboot cinematográfico de Marvel's Blade en el Universo Cinematográfico de Marvel podría incorporar a un personaje de los X-Men para resolver dos de los problemas más importantes de la franquicia.",
+   "foto": "media/senal-8782d3bb3421.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://comicbook.com/movies/feature/marvels-blade-reboot-could-solve-two-of-the-mcus-biggest-problems-with-one-x-men-character/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798789303
+  },
   {
    "id": "senal-24004fb00456",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1798582503
-  },
-  {
-   "id": "diario-7753c16d4eb8",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Águilas reconocen a empleados con más de 20 años",
-   "texto": "El equipo de béisbol Águilas Cibaeñas en República Dominicana reconoció a empleados con más de 20 años de servicio, destacando la lealtad laboral en el deporte.",
-   "foto": "media/diario-7753c16d4eb8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/el-deporte/beisbol/20261229/aguilas-reconocen-empleados-mas-20-anos-servicio-equipo_935448.html",
-   "seccion": "deportes",
-   "puntos": 15,
-   "fecha": 1798581273
   }
  ]
 }
