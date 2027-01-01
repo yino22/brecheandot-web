@@ -1,6 +1,21 @@
 {
- "actualizado": 1798784386,
+ "actualizado": 1798785611,
  "items": [
+  {
+   "id": "senal-ac786bde2318",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "chicago nye countdown",
+   "texto": "El especial televisivo de Nochevieja de ABC7 Chicago regresa por noveno año con el evento 'The Dance', conducido por Cheryl Scott y Terrell Brown para recibir el nuevo año.",
+   "foto": "media/senal-ac786bde2318.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://abc7chicago.com/post/abc7-chicago-new-years-eve-2026-dance-returns-9th-year-cheryl-scott-terrell-brown-ring-2027/20210144/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798785611
+  },
   {
    "id": "senal-9d348ed2ecc7",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "nueva-york",
    "puntos": 35,
    "fecha": 1798578808
-  },
-  {
-   "id": "diario-faf6971d45ae",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Mexico registra deficit petrolero record",
-   "texto": "Mexico registro un deficit petrolero historico de 25.684 millones de dolares entre enero y noviembre de 2026, encendiendo alarmas sobre la balanza comercial y energetica.",
-   "foto": "media/diario-faf6971d45ae.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/mexico/mexico-se-aproxima-a-cerrar-el-ano-con-deficit-petrolero-record/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798577580
   }
  ]
 }
