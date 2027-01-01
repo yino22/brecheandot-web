@@ -1,6 +1,21 @@
 {
- "actualizado": 1798810352,
+ "actualizado": 1798811738,
  "items": [
+  {
+   "id": "diario-8bc44cf97242",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Exigen a Mamdani priorizar vivienda, seguridad y salarios en Nueva York",
+   "texto": "Organizaciones comunitarias y vecinos de Nueva York expusieron sus demandas prioritarias en vivienda asequible, seguridad y salarios. Revisa qué significa esto para los residentes y la economía local.",
+   "foto": "media/diario-8bc44cf97242.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2027/01/01/vivienda-seguridad-salarios-y-ayuda-a-inmigrantes-clamor-para-mamdani-en-2027/",
+   "seccion": "nueva-york",
+   "puntos": 15,
+   "fecha": 1798811738
+  },
   {
    "id": "diario-c499fd7dc73d",
    "tipo": "noticia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798629132
-  },
-  {
-   "id": "senal-e07bd2e0f231",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "furious",
-   "texto": "El editor Ralph Jean-Pierre ofreció una entrevista para hablar sobre su trabajo en la película 'Furious' y la evolución del personaje de Alice.",
-   "foto": "media/senal-e07bd2e0f231.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://awardsradar.com/2026/12/29/interview-furious-editor-ralph-jean-pierre-on-watching-alice-get-her-wings/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798628139
   }
  ]
 }
