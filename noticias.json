@@ -1,6 +1,21 @@
 {
- "actualizado": 1798786841,
+ "actualizado": 1798788071,
  "items": [
+  {
+   "id": "senal-24004fb00456",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "star wars starfighter",
+   "texto": "Se han revelado los primeros detalles y la informacion disponible sobre el nuevo proyecto Star Wars: Starfighter, generando gran expectacion entre los seguidores de la saga espacial.",
+   "foto": "media/senal-24004fb00456.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://nerdist.com/?post_type=article&p=1112558",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798788071
+  },
   {
    "id": "senal-297e2490801b",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "deportes",
    "puntos": 15,
    "fecha": 1798581273
-  },
-  {
-   "id": "diario-1b378cea86ea",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Carrie Ann Inaba revela el cambio que quiere para DWTS Temporada 36",
-   "texto": "La jueza de Dancing With the Stars, Carrie Ann Inaba, discutió posibles cambios para la temporada 36, explicando por qué quiere subir la temperatura en el exitoso programa de baile.",
-   "foto": "media/diario-1b378cea86ea.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439162/dancing-with-the-stars-carrie-ann-inaba-wants-season-36-latin-theme-night?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 25,
-   "fecha": 1798580040
   }
  ]
 }
