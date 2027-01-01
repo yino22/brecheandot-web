@@ -1,6 +1,21 @@
 {
- "actualizado": 1798783142,
+ "actualizado": 1798784386,
  "items": [
+  {
+   "id": "senal-9d348ed2ecc7",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "charlie kirk",
+   "texto": "El comentarista político Charlie Kirk advirtió al Partido Republicano que, aunque busque una coalición amplia, debe definir límites claros para mantener la cohesión de la organización.",
+   "foto": "media/senal-9d348ed2ecc7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://nypost.com/2026/12/28/opinion/heed-charlie-kirks-warning-gop-even-a-big-tent-needs-four-walls/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798784386
+  },
   {
    "id": "senal-078ab90544e7",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "economia",
    "puntos": 35,
    "fecha": 1798577580
-  },
-  {
-   "id": "diario-a7ccd9422838",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nace la quinta hija de Neymar",
-   "texto": "Mariah, la quinta hija del futbolista brasileño Neymar y la tercera con Bruna Biancardi, nació en un hospital de São Paulo.",
-   "foto": "media/diario-a7ccd9422838.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/deportes/mas-deportes/2026/12/29/nace-mariah-la-quinta-hija-de-neymar-y-bruna-biancardi-2197565/",
-   "seccion": "deportes",
-   "puntos": 45,
-   "fecha": 1798576303
   }
  ]
 }
