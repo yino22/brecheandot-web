@@ -1,6 +1,21 @@
 {
- "actualizado": 1798780680,
+ "actualizado": 1798781911,
  "items": [
+  {
+   "id": "senal-e050b280488e",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "元旦",
+   "texto": "Diversas regiones y departamentos implementaron múltiples medidas para garantizar la seguridad y fluidez en el desplazamiento de los ciudadanos durante las celebraciones de Año Nuevo.",
+   "foto": "media/senal-e050b280488e.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://news.ifeng.com/c/8zJ21vsUioQ",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798781911
+  },
   {
    "id": "senal-dacb0682d8c8",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "economia",
    "puntos": 25,
    "fecha": 1798575074
-  },
-  {
-   "id": "diario-f0bb2edb9e2d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Cómo reaccionó Wall Street y el S&P 500 ante conflictos militares históricos",
-   "texto": "Bloomberg Línea analiza el comportamiento de Wall Street y el S&P 500 durante crisis geopolíticas, explicando cómo te afecta en las inversiones y los mercados.",
-   "foto": "media/diario-f0bb2edb9e2d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/wall-street-tras-el-ataque-a-cuba-como-reacciono-el-sp-500-ante-nueve-conflictos-militares/",
-   "seccion": "economia",
-   "puntos": 45,
-   "fecha": 1798573737
   }
  ]
 }
