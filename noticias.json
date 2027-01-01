@@ -1,6 +1,21 @@
 {
- "actualizado": 1798824125,
+ "actualizado": 1798825364,
  "items": [
+  {
+   "id": "diario-7a84e68f9186",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Tatis Jr. y Vladimir brillan en el Round Robin",
+   "texto": "Fernando Tatis Jr. y Vladimir Guerrero Jr. dominan el Round Robin en el béisbol invernal dominicano, mostrando su talento de Grandes Ligas. Los fanáticos siguen de cerca cómo esto afecta su preparación.",
+   "foto": "media/diario-7a84e68f9186.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/el-deporte/beisbol/20270101/juniors-tatis-vladimir-astros-round-robin_935774.html",
+   "seccion": "deportes",
+   "puntos": 45,
+   "fecha": 1798825364
+  },
   {
    "id": "diario-fe16d7ef0502",
    "tipo": "noticia",
@@ -1817,21 +1832,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798639794
-  },
-  {
-   "id": "diario-c0439a93cd87",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Ataque militar de EEUU en Cuba desata esperanza en el exilio de Miami",
-   "texto": "Tras un ataque militar de Estados Unidos el 28 de diciembre contra instalaciones en La Habana, el exilio cubano en Miami cree que el gobierno comunista caerá pronto. Por qué esto ocurre y qué significa esto para el futuro de Cuba genera altas expectativas entre activistas como José Batista Falcón.",
-   "foto": "media/diario-c0439a93cd87.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/videos/mundo/estados-unidos/2026/12/30/exilio-cubano-en-miami-espera-un-desenlace-en-cuba/3762052",
-   "seccion": "dominicana",
-   "puntos": 90,
-   "fecha": 1798639213
   }
  ]
 }
