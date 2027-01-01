@@ -1,6 +1,21 @@
 {
- "actualizado": 1798806633,
+ "actualizado": 1798807864,
  "items": [
+  {
+   "id": "senal-f5f4ccd3c275",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "donald trump cuban",
+   "texto": "El primer ministro esloveno defendió los ataques de Donald Trump en Cuba frente a las críticas del presidente francés Emmanuel Macron y otros líderes europeos, destacando su propia experiencia bajo el régimen comunista.",
+   "foto": "media/senal-f5f4ccd3c275.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798807864
+  },
   {
    "id": "senal-be6d784b0db1",
    "tipo": "tendencia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798625681
-  },
-  {
-   "id": "senal-cd2d9bf23f93",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "princess kate parenting christmas outing",
-   "texto": "La princesa Kate generó gran repercusión en las redes sociales tras un reciente evento navideño, desatando diversos comentarios y debates entre los expertos reales sobre su estilo de crianza.",
-   "foto": "media/senal-cd2d9bf23f93.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ugly-truth-kate-viral-moment-220822091.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798624364
   }
  ]
 }
