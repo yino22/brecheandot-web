@@ -1,6 +1,21 @@
 {
- "actualizado": 1798791761,
+ "actualizado": 1798792992,
  "items": [
+  {
+   "id": "senal-a716fde72f00",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "canelo",
+   "texto": "Canelo Álvarez y Jaime Munguía se consolidan como los grandes vencedores en la categoría de peso supermediano durante este periodo.",
+   "foto": "media/senal-a716fde72f00.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.dazn.com/en-US/news/boxing/2026-super-middleweight-winners-canelo-munguia-iglesias-sheeraz-martinez/1ueb7yntnjc5q1gzd7v6893615",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798792992
+  },
   {
    "id": "senal-3fc23bf6bdf6",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798609470
-  },
-  {
-   "id": "senal-6fb5e43afe83",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "philly",
-   "texto": "Un adolescente de Filadelfia murió tras recibir un disparo en un tiroteo ocurrido en la víspera de Navidad, lo que ha generado profunda consternación en su comunidad.",
-   "foto": "media/senal-6fb5e43afe83.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://6abc.com/post/took-star-sky-philly-teen-remembered-fatal-christmas-eve-shooting/20206456/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798608241
   }
  ]
 }
