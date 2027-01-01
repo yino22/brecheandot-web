@@ -1,6 +1,21 @@
 {
- "actualizado": 1798826594,
+ "actualizado": 1798827830,
  "items": [
+  {
+   "id": "diario-2067915249ba",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "California sufre lluvias torrenciales, inundaciones y un raro tornado",
+   "texto": "Tormentas severas provocan lluvias torrenciales, inundaciones, intensas nevadas y un raro tornado en California. Cómo esto afecta los viajes y a las comunidades locales es clave mientras los servicios de emergencia responden.",
+   "foto": "media/diario-2067915249ba.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/clima/video/california-sufre-estragos-de-lluvias-torrenciales-inundaciones-intensas-nevadas-y-hasta-un-tornado-tmvo13261147",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1798827830
+  },
   {
    "id": "diario-43956b7e8dc2",
    "tipo": "noticia",
@@ -1812,21 +1827,6 @@
    "seccion": "nueva-york",
    "puntos": 75,
    "fecha": 1798642118
-  },
-  {
-   "id": "diario-6ac470946128",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere el futbolista Diógenes Vinicius da Silva y su familia en lancha",
-   "texto": "El futbolista brasileño Diógenes Vinicius da Silva, su bebé, su madre y su niñera fallecieron tras un accidente de lancha en Brasil. Las autoridades locales investigan las causas del choque marítimo.",
-   "foto": "media/diario-6ac470946128.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Univision Famosos",
-   "url_fuente": "https://www.univision.com/famosos/muere-futbolista-diogenes-vinicius-da-silva-accidente-lancha-bebe",
-   "seccion": "deportes",
-   "puntos": 48,
-   "fecha": 1798640889
   }
  ]
 }
