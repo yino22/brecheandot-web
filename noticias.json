@@ -1,6 +1,21 @@
 {
- "actualizado": 1798832775,
+ "actualizado": 1798834003,
  "items": [
+  {
+   "id": "diario-6302bb853f5a",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Ocho heridos tras explosión de camión en Manhattan",
+   "texto": "Ocho personas resultaron heridas tras la explosión de un camión en Manhattan, Nueva York. Los servicios de emergencia acudieron al lugar tras el incidente con un vehículo comercial.",
+   "foto": "media/diario-6302bb853f5a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/explota-un-camion-en-pleno-manhattan-y-deja-al-menos-tres-personas-hos-rcna617372",
+   "seccion": "nueva-york",
+   "puntos": 85,
+   "fecha": 1798834003
+  },
   {
    "id": "diario-c826828dc30b",
    "tipo": "noticia",
@@ -1807,21 +1822,6 @@
    "seccion": "deportes",
    "puntos": 55,
    "fecha": 1798647138
-  },
-  {
-   "id": "diario-a0d4dfa9c35e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Prisión preventiva para hombre por feminicidio en Navarrete",
-   "texto": "El Juzgado de Santiago impuso tres meses de prisión preventiva a Radhamés de la Rosa Jáquez por el asesinato de su expareja y herir a un hombre en Navarrete. Palabras clave: feminicidio en Santiago, justicia República Dominicana, qué significa la prisión preventiva en este caso.",
-   "foto": "media/diario-a0d4dfa9c35e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/justicia/2026/12/30/prision-preventiva-para-hombre-acusado-de-matar-a-su-expareja/3762163",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798645907
   }
  ]
 }
