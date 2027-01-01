@@ -1,6 +1,21 @@
 {
- "actualizado": 1798790532,
+ "actualizado": 1798791761,
  "items": [
+  {
+   "id": "senal-3fc23bf6bdf6",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "time count down",
+   "texto": "El Año Nuevo avanza por el planeta en una travesía de 26 horas, mientras algunos países todavía esperan la transición para dar la bienvenida a 2027.",
+   "foto": "media/senal-3fc23bf6bdf6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://modern.az/en/world/863424/new-year-travels-around-the-world-in-26-hours-some-countries-have-not-yet-transitioned-to-2027/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798791761
+  },
   {
    "id": "senal-3fcbd9b2fbea",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798608241
-  },
-  {
-   "id": "senal-dd2ef293b657",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "utah football",
-   "texto": "Los equipos de fútbol americano universitario de Miami y Utah se enfrentan en el esperado partido del Fiesta Bowl, correspondiente a los playoffs de la temporada.",
-   "foto": "media/senal-dd2ef293b657.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-viewers-guide-everything-to-know-ahead-of-miami-utah-fiesta-bowl-150842701.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798607007
   }
  ]
 }
