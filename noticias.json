@@ -1,6 +1,21 @@
 {
- "actualizado": 1798812967,
+ "actualizado": 1798814197,
  "items": [
+  {
+   "id": "diario-20f5de24a2cd",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Yiyo Sarante lamenta la muerte de su padre",
+   "texto": "El salsero dominicano Yiyo Sarante dedico un conmovedor mensaje de despedida en redes sociales tras el fallecimiento de su padre, Ángel Sarante, a los 86 años.",
+   "foto": "media/diario-20f5de24a2cd.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/revista/musica/2027/01/01/el-desgarrador-mensaje-de-yiyo-sarante-tras-la-muerte-de-su-padre/3763601",
+   "seccion": "dominicana",
+   "puntos": 35,
+   "fecha": 1798814197
+  },
   {
    "id": "diario-3c59f5a6df62",
    "tipo": "noticia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798630601
-  },
-  {
-   "id": "senal-15c9689e6f44",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "mongolian buddhist leader",
-   "texto": "Un niño de once años ha sido nombrado como el máximo líder budista de Mongolia en un acontecimiento que ha atraído la atención internacional.",
-   "foto": "media/senal-15c9689e6f44.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798629369
   }
  ]
 }
