@@ -1,6 +1,21 @@
 {
- "actualizado": 1798785611,
+ "actualizado": 1798786841,
  "items": [
+  {
+   "id": "senal-297e2490801b",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "stranger things",
+   "texto": "La popular serie de Netflix 'Stranger Things' ha confirmado oficialmente su regreso a la plataforma para el año 2028 con una nueva entrega.",
+   "foto": "media/senal-297e2490801b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798786841
+  },
   {
    "id": "senal-ac786bde2318",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "entretenimiento",
    "puntos": 25,
    "fecha": 1798580040
-  },
-  {
-   "id": "diario-0fb0fd308f9d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Times Square revela la Constellation Ball para 2027",
-   "texto": "Times Square reveló el nuevo diseño de cristal Waterford de la Constellation Ball para la Nochevieja 2027, inspirado en la conexión humana. Descubre cómo funciona la icónica celebración de Nueva York y qué significa esto para la cuenta regresiva.",
-   "foto": "media/diario-0fb0fd308f9d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/29/times-square-revelo-la-constelation-ball-para-recibir-2027-asi-sera-su-diseno/",
-   "seccion": "nueva-york",
-   "puntos": 35,
-   "fecha": 1798578808
   }
  ]
 }
