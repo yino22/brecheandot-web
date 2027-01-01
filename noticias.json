@@ -1,6 +1,21 @@
 {
- "actualizado": 1798822895,
+ "actualizado": 1798824125,
  "items": [
+  {
+   "id": "diario-fe16d7ef0502",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Millones en alerta máxima por inundaciones en California",
+   "texto": "Las lluvias intensas y las inundaciones severas en California mantienen a millones en alerta máxima. Saber cómo este temporal afecta a las comunidades locales es clave para los residentes.",
+   "foto": "media/diario-fe16d7ef0502.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/estados-unidos/2027/01/01/california-en-alerta-por-lluvias-torrenciales-e-inundaciones-graves-2198726/",
+   "seccion": "clima",
+   "puntos": 85,
+   "fecha": 1798824125
+  },
   {
    "id": "diario-d883ac369c1e",
    "tipo": "noticia",
@@ -1817,23 +1832,6 @@
    "seccion": "dominicana",
    "puntos": 90,
    "fecha": 1798639213
-  },
-  {
-   "id": "cand-6168",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Ataques mortales en Rusia y Ucrania antes de año nuevo",
-   "texto": "🚨 Deadly strikes reported in Russia and Ukraine just ahead of the new year. Russia and Ukraine carried out deadly airstrikes in the ongoing war, affecting multiple regions. Why this happens involves escalating military actions despite proposed new year ceasefire talks.\nI say this will end up happening in less than a month… but let's see if I'm wrong. Do you think it goes up, goes down, or nothing happens?\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Ucrania y Rusia — Dec 30, 2026\n\n🚨 Reportan ataques mortales en Rusia y Ucrania justo antes de año nuevo. Rusia y Ucrania llevaron a cabo ataques aéreos mortales en la guerra en curso, afectando a varias regiones. Por qué ocurre esto se debe a la escalada de acciones militares a pesar de las conversaciones de alto el fuego.\nYo digo que esto va a terminar pasando en menos de un mes… pero quiero ver si me equivoco. ¿Tú crees que sube, baja o no pasa nada?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #RussiaUkraine #Ceasefire #real #brecheandot",
-   "foto": "media/cand-6168.jpg",
-   "video": "",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/935239359665460_122154183711142846",
-    "facebook_news": "https://www.facebook.com/1538690892652132_122115957981569228"
-   },
-   "seccion": "general",
-   "puntos": 85,
-   "fecha": 1798638642
   }
  ]
 }
