@@ -1,6 +1,25 @@
 {
- "actualizado": 1798819170,
+ "actualizado": 1798819962,
  "items": [
+  {
+   "id": "cand-4581",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "¿Por qué cambian las estaciones? | Aprendiendo con BRECHEANDOT",
+   "texto": "¿Por qué cambian las estaciones? | Aprendiendo con BRECHEANDOT\n\nLa Tierra gira inclinada unos 23,5 grados, y esa inclinación es la que decide las estaciones: cuando un hemisferio se inclina hacia el Sol, es verano; cuando se aleja, es invierno. Por eso, cuando en Nueva York es verano, en Buenos Aires es invierno. Y no, no es por la distancia al Sol: la Tierra está más cerca del Sol en enero, en pleno invierno del norte. En los polos, el Sol no se pone durante seis meses: el sol de medianoche. ¿En qué estación estás tú ahora?\n\n#AprendiendoConBrecheandot #Estaciones #Verano #Invierno #Solsticio #Equinoccio #Ciencia #BRECHEANDOT\n¿En qué estación estás tú ahora? ¡Cuéntame en los comentarios!\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.",
+   "foto": "media/cand-4581.jpg",
+   "video": "",
+   "youtube": "Mak1gXtIkVg",
+   "redes": {
+    "facebook": "https://www.facebook.com/reel/1512884721033306/",
+    "instagram": "https://www.instagram.com/reel/DhqMwW5Bbm4/",
+    "tiktok": "https://www.tiktok.com/@aprendiendooficial/video/7725871410198924558",
+    "youtube": "https://www.youtube.com/shorts/Mak1gXtIkVg"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798819962
+  },
   {
    "id": "diario-dc5816789f84",
    "tipo": "noticia",
@@ -1816,21 +1835,6 @@
    "seccion": "nueva-york",
    "puntos": 85,
    "fecha": 1798636747
-  },
-  {
-   "id": "senal-648859b4769a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "ryan smith",
-   "texto": "El propietario del Utah Hockey Club, Ryan Smith, señalo que los preparativos para albergar el esperado encuentro al aire libre Winter Classic avanzan de manera muy positiva.",
-   "foto": "media/senal-648859b4769a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.nhl.com/news/topic/winter-classic/winter-classic-2027-venue-coming-to-life-says-steve-mayer",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798635514
   }
  ]
 }
