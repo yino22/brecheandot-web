@@ -1,6 +1,21 @@
 {
- "actualizado": 1798831528,
+ "actualizado": 1798832775,
  "items": [
+  {
+   "id": "diario-c826828dc30b",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "El mundo celebra el 2027 con fuegos artificiales y drones",
+   "texto": "Las celebraciones globales de Año Nuevo en las principales ciudades incluyeron masivos espectáculos de fuegos artificiales y drones para recibir el 2027, según Noticias Telemundo.",
+   "foto": "media/diario-c826828dc30b.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias Telemundo",
+   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/internacional/video/entre-lluvias-de-confeti-fuegos-artificiales-y-miles-de-drones-el-mundo-da-la-bienvenida-al-2027-tmvo13261161",
+   "seccion": "clima",
+   "puntos": 90,
+   "fecha": 1798832775
+  },
   {
    "id": "diario-3e7c9aadc92f",
    "tipo": "noticia",
@@ -1807,21 +1822,6 @@
    "seccion": "dominicana",
    "puntos": 45,
    "fecha": 1798645907
-  },
-  {
-   "id": "diario-fa21a9ba314f",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Avión de Frontier Airlines es evacuado en LaGuardia por amenaza de bomba",
-   "texto": "Un vuelo de Frontier Airlines procedente de Detroit fue evacuado en el aeropuerto de LaGuardia en Nueva York tras una amenaza de bomba, activando un operativo de emergencia.",
-   "foto": "media/diario-fa21a9ba314f.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/30/evacuan-avion-de-frontier-airlines-en-laguardia-por-amenaza-de-bomba/",
-   "seccion": "nueva-york",
-   "puntos": 75,
-   "fecha": 1798644579
   }
  ]
 }
