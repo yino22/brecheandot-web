@@ -1,6 +1,21 @@
 {
- "actualizado": 1798804169,
+ "actualizado": 1798805397,
  "items": [
+  {
+   "id": "senal-271e00315600",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "is the stock market open today",
+   "texto": "Los mercados bursátiles operan con normalidad en vísperas de Año Nuevo, pero permanecerán cerrados el 1 de enero de 2027 debido a la festividad oficial.",
+   "foto": "media/senal-271e00315600.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://finance.yahoo.com/personal-finance/investing/article/is-the-stock-market-open-on-new-years-eve-and-new-years-day-trading-hours-heading-into-2027-133327524.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798805397
+  },
   {
    "id": "senal-256ffc49cba2",
    "tipo": "tendencia",
@@ -1821,21 +1836,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798623131
-  },
-  {
-   "id": "senal-b5c2dfdc7bcc",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "brisbane bullets",
-   "texto": "Los Brisbane Bullets se enfrentan a los Adelaide 36ers en un esperado encuentro de baloncesto programado para el 30 de diciembre de 2026. El partido genera gran expectación entre los aficionados y analistas deportivos de cara a las apuestas y pronósticos del torneo.",
-   "foto": "media/senal-b5c2dfdc7bcc.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.sportsgambler.com/betting-tips/basketball/brisbane-bullets-vs-adelaide-36ers-prediction-odds-2026-12-30/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798621898
   }
  ]
 }
