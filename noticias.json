@@ -1,6 +1,21 @@
 {
- "actualizado": 1798836468,
+ "actualizado": 1798837801,
  "items": [
+  {
+   "id": "diario-b4c78d67c0b6",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Nueva York destina $1.9M para la defensa legal de inmigrantes por ICE",
+   "texto": "La ciudad de Nueva York asignó $1.9 millones para ampliar la asistencia legal gratuita a inmigrantes bajo custodia de ICE, facilitando abogados para impugnar detenciones en cortes federales. Esto explica cómo afecta el financiamiento de defensa legal a la comunidad migrante.",
+   "foto": "media/diario-b4c78d67c0b6.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2026/12/31/nueva-york-destina-1-9-millones-para-ayudar-a-inmigrantes-detenidos-por-ice-con-abogados-voluntarios/",
+   "seccion": "nueva-york",
+   "puntos": 30,
+   "fecha": 1798837801
+  },
   {
    "id": "diario-49702e062028",
    "tipo": "noticia",
@@ -1807,21 +1822,6 @@
    "seccion": "dominicana",
    "puntos": 75,
    "fecha": 1798651354
-  },
-  {
-   "id": "diario-952286e786db",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Paradoja de la IA: su éxito o fracaso sacudiría mercados",
-   "texto": "Bank of America advierte que la inteligencia artificial, motor del crecimiento económico, podría desencadenar una corrección bursátil y presionar al alza las tasas de interés mundiales. Qué significa esto para los mercados.",
-   "foto": "media/diario-952286e786db.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/mercados/la-paradoja-de-la-ia-segun-bofa-tanto-su-exito-como-su-fracaso-podrian-sacudir-los-mercados/",
-   "seccion": "economia",
-   "puntos": 55,
-   "fecha": 1798650108
   }
  ]
 }
