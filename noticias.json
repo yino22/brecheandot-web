@@ -1,6 +1,21 @@
 {
- "actualizado": 1798835231,
+ "actualizado": 1798836468,
  "items": [
+  {
+   "id": "diario-49702e062028",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "El papa agradece a diplomáticos y mediadores que trabajan para frenar conflictos",
+   "texto": "El papa reconoció a diplomáticos y organizaciones internacionales por impulsar negociaciones frente a guerras activas. Conoce qué significa esto para las mediaciones de paz en el mundo.",
+   "foto": "media/diario-49702e062028.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/mundo/2027/01/01/leon-xiv-agradece-a-diplomaticos-y-organismos-por-favorecer-la-paz-2198806/",
+   "seccion": "deportes",
+   "puntos": 20,
+   "fecha": 1798836468
+  },
   {
    "id": "diario-cf9b95717e80",
    "tipo": "noticia",
@@ -1807,21 +1822,6 @@
    "seccion": "economia",
    "puntos": 55,
    "fecha": 1798650108
-  },
-  {
-   "id": "diario-417c2f1460cb",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Joven de 25 años muere bajo custodia en la cárcel de Rikers Island",
-   "texto": "Dominique Tombeau, de 25 años, falleció mientras permanecía bajo custodia en el complejo penitenciario de Rikers Island. El hecho vuelve a poner en debate la atención médica y la seguridad en las cárceles de Nueva York.",
-   "foto": "media/diario-417c2f1460cb.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/30/muere-un-joven-de-25-anos-bajo-custodia-en-rikers-island/",
-   "seccion": "nueva-york",
-   "puntos": 38,
-   "fecha": 1798648713
   }
  ]
 }
