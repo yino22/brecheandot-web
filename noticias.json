@@ -1,6 +1,22 @@
 {
- "actualizado": 1798752508,
+ "actualizado": 1798763524,
  "items": [
+  {
+   "id": "cand-6178",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Despegue de Boeing 787 de Japan Airlines en festejos de Tokio 2027",
+   "texto": "🚨 An incredible moment was captured as a Japan Airlines Boeing 787 took off right during the 2027 celebrations in Tokyo. A stunning aviation video shows a Japan Airlines Boeing 787 departing from Tokyo airport amid the 2027 New Year festivities. The footage highlights the impressive scale of modern air travel against the backdrop of city celebrations. Air traffic operations continued normally as passengers traveled during the holiday season.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Tokio, Japon — Dec 31, 2026\n\n🚨 Capturan el tremendo despegue de un Boeing 787 de Japan Airlines en pleno festejo del 2027 en Tokio. Un impresionante video de aviación muestra a un Boeing 787 de Japan Airlines despegando desde el aeropuerto de Tokio en medio de las festividades de Año Nuevo 2027. Las imágenes capturan la magnitud de los viajes aéreos modernos con los festejos de la ciudad de fondo. Las operaciones aéreas operaron con normalidad durante la temporada vacacional.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#JapanAirlines #Boeing787 #Tokyo2027 #Aviation #newyear #2027 #brecheandot",
+   "foto": "media/cand-6178.jpg",
+   "video": "",
+   "youtube": "Jyz6I6ggS4A",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/Jyz6I6ggS4A"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798763524
+  },
   {
    "id": "diario-4db9a5bd0ca5",
    "tipo": "noticia",
@@ -1814,21 +1830,6 @@
    "seccion": "deportes",
    "puntos": 38,
    "fecha": 1798570972
-  },
-  {
-   "id": "diario-da07eb662b56",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Nueva York reduce casos de ITS en 2025 pero persisten brechas",
-   "texto": "Un informe de salud en Nueva York muestra una baja en los casos de clamidia, gonorrea y sífilis en 2025, explicando cómo las disparidades sanitarias siguen afectando a grupos vulnerables.",
-   "foto": "media/diario-da07eb662b56.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "El Diario NY",
-   "url_fuente": "https://eldiariony.com/2026/12/29/nueva-york-reduce-los-casos-de-its-en-2025-pero-persisten-desigualdades-en-comunidades-vulnerables/",
-   "seccion": "nueva-york",
-   "puntos": 35,
-   "fecha": 1798569351
   }
  ]
 }
