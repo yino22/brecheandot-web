@@ -1,6 +1,21 @@
 {
- "actualizado": 1798817937,
+ "actualizado": 1798819170,
  "items": [
+  {
+   "id": "diario-dc5816789f84",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Zapatillas calentitas por menos de $15",
+   "texto": "E! News destaca zapatillas cómodas y económicas por menos de 15 dólares ideales para las bajas temperaturas.",
+   "foto": "media/diario-dc5816789f84.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1424305/best-cozy-slippers-to-keep-your-feet-warm-all-winter-long?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 15,
+   "fecha": 1798819170
+  },
   {
    "id": "diario-b05b863d3465",
    "tipo": "noticia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798635514
-  },
-  {
-   "id": "senal-7c7e20862a76",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "lindsay clancy",
-   "texto": "Lindsay Clancy compareció nuevamente ante los tribunales en preparación para su nuevo juicio programado para marzo, tras enfrentar cargos por la muerte de sus tres hijos.",
-   "foto": "media/senal-7c7e20862a76.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://abcnews.com/US/lindsay-clancy-back-court-ahead-march-retrial/story?id=139250665",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798634284
   }
  ]
 }
