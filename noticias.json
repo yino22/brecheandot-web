@@ -1,6 +1,21 @@
 {
- "actualizado": 1798789303,
+ "actualizado": 1798790532,
  "items": [
+  {
+   "id": "senal-3fcbd9b2fbea",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "margot robbie",
+   "texto": "La aclamada película de Quentin Tarantino protagonizada por Margot Robbie y Sydney Sweeney cuenta ahora con una nueva plataforma oficial de streaming.",
+   "foto": "media/senal-3fcbd9b2fbea.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://collider.com/once-upon-a-time-in-hollywood-streaming-move-peacock-2027/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798790532
+  },
   {
    "id": "senal-8782d3bb3421",
    "tipo": "tendencia",
@@ -1816,21 +1831,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798607007
-  },
-  {
-   "id": "diario-deedfdaf8a59",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Llega a Venezuela central eléctrica flotante",
-   "texto": "Una nueva central eléctrica flotante llegó a Venezuela para aportar 80 megavatios al sistema eléctrico nacional, en medio de una crisis de apagones de más de una década. Cómo funciona esta planta para aliviar la escasez de energía.",
-   "foto": "media/diario-deedfdaf8a59.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias SIN",
-   "url_fuente": "https://noticiassin.com/mundo/venezuela/2026/12/29/venezuela-recibe-central-flotante-que-sumara-80-megavatios-2197628/",
-   "seccion": "dominicana",
-   "puntos": 45,
-   "fecha": 1798582503
   }
  ]
 }
