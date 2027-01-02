@@ -1,6 +1,21 @@
 {
- "actualizado": 1798874583,
+ "actualizado": 1798875811,
  "items": [
+  {
+   "id": "senal-a3a6e182c63a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "cairns taipans",
+   "texto": "Un entrenador de baloncesto de los Cairns Taipans se enfrenta a una posible sanción prolongada tras haber amenazado con violencia inminente.",
+   "foto": "media/senal-a3a6e182c63a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798875811
+  },
   {
    "id": "senal-e174e6d95855",
    "tipo": "tendencia",
@@ -1811,22 +1826,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798670647
-  },
-  {
-   "id": "cand-6172",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Condiciones invernales empeoran rápidamente en la I-80 Oeste de Truckee",
-   "texto": "🚨 Travel conditions are becoming dangerous as a winter storm hits a major California highway. Heavy snow and reduced visibility are impacting Interstate 80 West near Truckee, California. Drivers are facing hazardous road conditions as the weather worsens in the Sierra Nevada region. This is why Sierra Nevada winter storms often lead to chain requirements and travel delays.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Truckee, California, Estados Unidos — Dec 30, 2026\n\n🚨 Las condiciones de viaje se vuelven peligrosas tras la llegada de una tormenta a una ruta clave de California. Fuertes nevadas y visibilidad reducida están afectando la Interestatal 80 Oeste cerca de Truckee, California. Los conductores enfrentan condiciones peligrosas mientras el clima empeora en la región de Sierra Nevada. Por qué las tormentas de Sierra Nevada suelen provocar requisitos de cadenas y retrasos viales.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#Truckee #I80 #CaliforniaSnow #WinterStorm #leadvilletrain #brecheandot",
-   "foto": "media/cand-6172.jpg",
-   "video": "media/cand-6172.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/Dhlt9-8hk1N/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798669363
   }
  ]
 }
