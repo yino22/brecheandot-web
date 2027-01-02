@@ -1,6 +1,21 @@
 {
- "actualizado": 1798905811,
+ "actualizado": 1798907041,
  "items": [
+  {
+   "id": "diario-91822d9d1c31",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Gracie Abrams y Paul Mescal se comprometen tras 2 años",
+   "texto": "Gracie Abrams y Paul Mescal anunciaron que están comprometidos tras dos años de relación, compartiendo la noticia de sus planes de boda.",
+   "foto": "media/diario-91822d9d1c31.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439218/gracie-abrams-paul-mescal-engaged-after-2-years-of-dating-photos?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 75,
+   "fecha": 1798907041
+  },
   {
    "id": "diario-34973f8c3c35",
    "tipo": "noticia",
@@ -1812,21 +1827,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798722719
-  },
-  {
-   "id": "senal-288badbdd0d7",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "plane crashed",
-   "texto": "Un avión militar se estrelló contra varios edificios cerca de un aeropuerto en Ecuador, según muestran impactantes imágenes del incidente.",
-   "foto": "media/senal-288badbdd0d7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798721491
   }
  ]
 }
