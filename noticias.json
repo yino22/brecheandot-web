@@ -1,6 +1,21 @@
 {
- "actualizado": 1798869677,
+ "actualizado": 1798870903,
  "items": [
+  {
+   "id": "senal-974f06f0bb9d",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "rosario dawson",
+   "texto": "Se ha revelado el tráiler final de la segunda temporada de la serie de Star Wars 'Ahsoka', protagonizada por Rosario Dawson.",
+   "foto": "media/senal-974f06f0bb9d.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798870903
+  },
   {
    "id": "senal-456a541014fe",
    "tipo": "tendencia",
@@ -1812,21 +1827,6 @@
    "seccion": "entretenimiento",
    "puntos": 65,
    "fecha": 1798664871
-  },
-  {
-   "id": "diario-57f474daf3f2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Amanda Seyfried revela por qué casi rechaza Mamma Mia 2",
-   "texto": "La actriz admitió que dudó en regresar como Sophie debido a un gran cambio en su vida. Descubre por qué Amanda Seyfried casi se pierde la secuela y qué significa esto para la franquicia Mamma Mia.",
-   "foto": "media/diario-57f474daf3f2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439177/amanda-seyfried-almost-turned-down-mamma-mia-2-after-welcoming-first-baby?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 35,
-   "fecha": 1798663605
   }
  ]
 }
