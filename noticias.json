@@ -1,6 +1,21 @@
 {
- "actualizado": 1798896895,
+ "actualizado": 1798896932,
  "items": [
+  {
+   "id": "diario-4525605baafc",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Aaryn Williams habla tras la desaparición de su show",
+   "texto": "La estrella de Small Town Trouble Texas, Aaryn Williams, afirma que fue tomada por sorpresa luego de que Bravo y Peacock eliminaran el reality show. Por qué la cadena retiró el programa sigue sin aclararse.",
+   "foto": "media/diario-4525605baafc.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Us Weekly",
+   "url_fuente": "https://www.usmagazine.com/entertainment/news/aaryn-williams-blindsided-by-small-town-trouble-texas-news/",
+   "seccion": "entretenimiento",
+   "puntos": 15,
+   "fecha": 1798896932
+  },
   {
    "id": "cand-6191",
    "tipo": "noticia",
@@ -1811,21 +1826,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798711655
-  },
-  {
-   "id": "senal-92b1139e24b9",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "china invades taiwan",
-   "texto": "El Pentágono informó que China ha ensayado maniobras militares específicas para bloquear la intervención de las fuerzas de Estados Unidos en un eventual conflicto por Taiwán.",
-   "foto": "media/senal-92b1139e24b9.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798710425
   }
  ]
 }
