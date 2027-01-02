@@ -1,6 +1,21 @@
 {
- "actualizado": 1798908362,
+ "actualizado": 1798909921,
  "items": [
+  {
+   "id": "diario-63d6098005b7",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Wall Street reabre con informe de empleo y CES 2027",
+   "texto": "Wall Street reabre con el informe de empleo de diciembre, los resultados de Constellation Brands y la feria CES en Las Vegas, explicando cómo te afecta.",
+   "foto": "media/diario-63d6098005b7.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Yahoo Finanzas",
+   "url_fuente": "https://www.comercio.tv/p/primera-semana-2027-empleo-constellation-brands-ces?.tsrc=rss",
+   "seccion": "economia",
+   "puntos": 35,
+   "fecha": 1798909921
+  },
   {
    "id": "diario-e7354514e95c",
    "tipo": "noticia",
@@ -1811,22 +1826,6 @@
    "seccion": "clima",
    "puntos": 85,
    "fecha": 1798723948
-  },
-  {
-   "id": "cand-6177",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Condiciones de ventisca extrema en Palisades Tahoe",
-   "texto": "🚨 Crews battle zero visibility in a massive Sierra winter storm. Mountain operations crews at Palisades Tahoe in Lake Tahoe are working through severe whiteout conditions. Tracks are cutting through heavy snow and lifts are barely visible in the Sierra Nevada storm. Winter operations continue as staff clear snow to manage the heavy accumulation.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Lake Tahoe, Estados Unidos — Dec 31, 2026\n\n🚨 Cuadrillas enfrentan visibilidad nula en una gran tormenta invernal. Las cuadrillas de operaciones de montaña en Palisades Tahoe, en Lake Tahoe, trabajan en medio de severas condiciones de tormenta blanca. Los equipos abren caminos entre la nieve pesada y los andariveles apenas son visibles en la tormenta de Sierra Nevada mientras continúan las labores invernales.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#PalisadesTahoe #SnowStorm #SierraNevada #brecheandot",
-   "foto": "media/cand-6177.jpg",
-   "video": "media/cand-6177.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhnT5tjhv7b/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798722807
   }
  ]
 }
