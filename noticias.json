@@ -1,6 +1,22 @@
 {
- "actualizado": 1798840430,
+ "actualizado": 1798854121,
  "items": [
+  {
+   "id": "cand-6187",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Explosión de camión en East Village deja 8 heridos",
+   "texto": "🚨 Surveillance video captures the exact moment a box truck exploded in the East Village. Surveillance footage shows the sudden box truck explosion today in the East Village in New York. According to the NYPD, 8 people were injured in the incident, which authorities believe was caused by a propane tank inside the vehicle. An investigation is currently underway by local emergency services to determine the full cause.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 New York, USA — Jan 2, 2027\n\n🚨 Un video de seguridad capta el momento exacto en que un camión explotó en el East Village. Un video de seguridad muestra la repentina explosión de un camión hoy en el East Village de Nueva York. Según el NYPD, 8 personas resultaron heridas en el incidente, el cual las autoridades estiman que fue causado por un tanque de propano dentro del vehículo. Los servicios de emergencia locales mantienen una investigación en curso.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #EastVillage #NewYork #fullsong #usa #brecheandot",
+   "foto": "media/cand-6187.jpg",
+   "video": "",
+   "youtube": "6Utt4o13dzw",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/6Utt4o13dzw"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798854121
+  },
   {
    "id": "cand-6186",
    "tipo": "noticia",
@@ -1808,21 +1824,6 @@
    "seccion": "nueva-york",
    "puntos": 25,
    "fecha": 1798655637
-  },
-  {
-   "id": "diario-50c21087a7c7",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Desempleo en Chile baja al 9,7%",
-   "texto": "La tasa de desempleo en Chile cae al 9,7 por ciento en noviembre con 83000 empleos creados, explicando cómo te afecta según las proyecciones de Scotiabank para 2027.",
-   "foto": "media/diario-50c21087a7c7.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/chile/las-cifras-de-desempleo-le-dan-un-respiro-a-chile-cual-fue-la-reaccion-del-gobierno/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798654400
   }
  ]
 }
