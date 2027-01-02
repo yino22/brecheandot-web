@@ -1,6 +1,21 @@
 {
- "actualizado": 1798916277,
+ "actualizado": 1798917510,
  "items": [
+  {
+   "id": "diario-457732726688",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Se aleja frente frío y disminuyen las lluvias",
+   "texto": "Actualización del clima en República Dominicana: el sistema frontal se aleja y bajan las precipitaciones, lo que explica cómo esto afecta las actividades en el país.",
+   "foto": "media/diario-457732726688.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Listín Diario",
+   "url_fuente": "https://listindiario.com/la-republica/20270102/aleja-sistema-frontal-disminuyen-lluvias-gran-parte-pais_935832.html",
+   "seccion": "clima",
+   "puntos": 15,
+   "fecha": 1798917510
+  },
   {
    "id": "diario-b08cfd7fc1cb",
    "tipo": "noticia",
@@ -1809,21 +1824,6 @@
    "seccion": "nueva-york",
    "puntos": 75,
    "fecha": 1798732555
-  },
-  {
-   "id": "diario-7e4593ec9aec",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "África domina de nuevo la carrera San Silvestre en Sao Paulo",
-   "texto": "Mailu y Chepkirui ganan la carrera atlética San Silvestre en Sao Paulo, Brasil, demostrando el dominio africano en el atletismo internacional. Los aficionados buscan resultados de la San Silvestre y ganadores de maratones.",
-   "foto": "media/diario-7e4593ec9aec.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/el-deporte/olimpismo/20261231/africa-domina-nuevo-san-silvestre-sao-paulo-triunfos-mailu-chepkirui_935673.html",
-   "seccion": "dominicana",
-   "puntos": 35,
-   "fecha": 1798731321
   }
  ]
 }
