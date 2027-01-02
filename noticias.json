@@ -1,6 +1,21 @@
 {
- "actualizado": 1798865222,
+ "actualizado": 1798867214,
  "items": [
+  {
+   "id": "senal-4de6bd30a130",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "jumanji cast",
+   "texto": "El elenco de Jumanji, encabezado por Dwayne Johnson, vuelve a acaparar la atención del público tras el estreno y la recepción de su nueva película de acción y aventuras de 126 minutos.",
+   "foto": "media/senal-4de6bd30a130.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://movieweb.com/jumanji-open-world-rotten-tomatoes-audience-score/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798867214
+  },
   {
    "id": "cand-6189",
    "tipo": "noticia",
@@ -1811,21 +1826,6 @@
    "seccion": "entretenimiento",
    "puntos": 15,
    "fecha": 1798659465
-  },
-  {
-   "id": "diario-097af9c42db2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Colombia da 15 días a militares para frenar minería ilegal",
-   "texto": "El presidente Gustavo Petro ordenó a la Fuerza Pública de Colombia destruir maquinaria de minería ilegal en 15 días, explicando por qué los comandantes infractores serán destituidos.",
-   "foto": "media/diario-097af9c42db2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Bloomberg Línea",
-   "url_fuente": "https://www.bloomberglinea.com/latinoamerica/colombia/de-la-espriella-da-15-dias-a-la-fuerza-publica-para-desmantelar-maquinaria-de-mineria-ilegal-en-colombia/",
-   "seccion": "economia",
-   "puntos": 35,
-   "fecha": 1798658237
   }
  ]
 }
