@@ -1,6 +1,21 @@
 {
- "actualizado": 1798911252,
+ "actualizado": 1798912581,
  "items": [
+  {
+   "id": "diario-f6cb44bc4e36",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Tormenta Éric deja a 400.000 hogares sin luz en Francia",
+   "texto": "La tormenta Éric provocó cortes de luz en 400.000 hogares y graves alteraciones en el transporte en Francia. Descubre cómo afecta esto a los viajes y la red eléctrica ante alertas meteorológicas.",
+   "foto": "media/diario-f6cb44bc4e36.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Acento",
+   "url_fuente": "https://acento.com.do/france24/la-tormenta-eric-deja-a-400-000-hogares-sin-electricidad-en-francia-y-provoca-alteraciones-en-el-transporte-9818299.html",
+   "seccion": "clima",
+   "puntos": 60,
+   "fecha": 1798912581
+  },
   {
    "id": "diario-a5556d5ab73c",
    "tipo": "noticia",
@@ -1811,21 +1826,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798726254
-  },
-  {
-   "id": "diario-24196da36a3d",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Enorme tormenta invernal azota el sur de California",
-   "texto": "Una enorme tormenta invernal azota el sur de California tras causar ventiscas en las montañas. Este temporal de clima severo y tormenta invernal en California trae nieve y fuertes lluvias a la región.",
-   "foto": "media/diario-24196da36a3d.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/noticias/medio-ambiente/una-enorme-tormenta-invernal-azota-el-sur-de-california-tras-causar-ventiscas-en-las-montanas-b3110480.html",
-   "seccion": "clima",
-   "puntos": 85,
-   "fecha": 1798725174
   }
  ]
 }
