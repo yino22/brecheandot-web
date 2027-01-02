@@ -1,6 +1,21 @@
 {
- "actualizado": 1798913807,
+ "actualizado": 1798915038,
  "items": [
+  {
+   "id": "diario-7561a2a08378",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Retiran alertas meteorológicas en nueve provincias",
+   "texto": "El Indomet retiró las alertas meteorológicas en nueve provincias de la República Dominicana al disminuir las lluvias y mejorar las condiciones.",
+   "foto": "media/diario-7561a2a08378.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Acento",
+   "url_fuente": "https://acento.com.do/ecologia/indomet-retira-alertas-en-nueve-provincias-al-disminuir-las-lluvias-9818213.html",
+   "seccion": "clima",
+   "puntos": 25,
+   "fecha": 1798915038
+  },
   {
    "id": "diario-1e6ea21c3ea1",
    "tipo": "noticia",
@@ -1808,21 +1823,6 @@
    "seccion": "nueva-york",
    "puntos": 25,
    "fecha": 1798728868
-  },
-  {
-   "id": "diario-8c5fb883ccde",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "¿Qué hacen los exministros dominicanos tras dejar el poder?",
-   "texto": "Exmiembros del gabinete del presidente Luis Abinader regresaron al sector privado y al activismo político tras dejar la administración pública. Qué hacen los exministros explica la transición de la función privada al gobierno en la política de República Dominicana.",
-   "foto": "media/diario-8c5fb883ccde.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Diario Libre",
-   "url_fuente": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/esto-hacen-los-exministros-de-abinader/3762559",
-   "seccion": "dominicana",
-   "puntos": 25,
-   "fecha": 1798727637
   }
  ]
 }
