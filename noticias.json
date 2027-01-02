@@ -1,6 +1,22 @@
 {
- "actualizado": 1798896932,
+ "actualizado": 1798896940,
  "items": [
+  {
+   "id": "cand-6191",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Dron iraní impacta la Embajada de EE. UU. en Bagdad",
+   "texto": "🚨 Video captures the moment an Iranian drone struck the U.S. Embassy compound in Baghdad. Footage recorded an Iranian drone strike targeting the U.S. Embassy in Baghdad, Iraq. Security teams at the diplomatic site are evaluating the impact and checking for damages. Analysts discuss what this means for diplomatic security and regional stability.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Bagdad, Irak — Jan 2, 2027\n\n🚨 Un video muestra el momento en que un dron iraní impactó el complejo de la Embajada de EE. UU. en Bagdad. Imágenes registraron un ataque con dron iraní contra la Embajada de Estados Unidos en Bagdad, Irak. Equipos de seguridad en la sede diplomática evalúan el impacto y verifican los daños sufridos. Expertos analizan qué significa esto para la seguridad diplomática y la estabilidad regional.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Baghdad #USEmbassy #Iran #usa #brecheandot",
+   "foto": "media/cand-6191.jpg",
+   "video": "media/cand-6191.mp4",
+   "youtube": "",
+   "redes": {
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7726203029569031437"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798896880
+  },
   {
    "id": "diario-4525605baafc",
    "tipo": "noticia",
@@ -15,23 +31,6 @@
    "seccion": "entretenimiento",
    "puntos": 15,
    "fecha": 1798896932
-  },
-  {
-   "id": "cand-6191",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Dron iraní impacta la Embajada de EE. UU. en Bagdad",
-   "texto": "🚨 Video captures the moment an Iranian drone struck the U.S. Embassy compound in Baghdad. Footage recorded an Iranian drone strike targeting the U.S. Embassy in Baghdad, Iraq. Security teams at the diplomatic site are evaluating the impact and checking for damages. Analysts discuss what this means for diplomatic security and regional stability.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Bagdad, Irak — Jan 2, 2027\n\n🚨 Un video muestra el momento en que un dron iraní impactó el complejo de la Embajada de EE. UU. en Bagdad. Imágenes registraron un ataque con dron iraní contra la Embajada de Estados Unidos en Bagdad, Irak. Equipos de seguridad en la sede diplomática evalúan el impacto y verifican los daños sufridos. Expertos analizan qué significa esto para la seguridad diplomática y la estabilidad regional.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Baghdad #USEmbassy #Iran #usa #brecheandot",
-   "foto": "media/cand-6191.jpg",
-   "video": "media/cand-6191.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1220102040479702/",
-    "facebook_news": "https://www.facebook.com/reel/1236535355833493/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798896880
   },
   {
    "id": "senal-ac4485e44410",
