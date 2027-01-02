@@ -1,6 +1,21 @@
 {
- "actualizado": 1798897096,
+ "actualizado": 1798898294,
  "items": [
+  {
+   "id": "diario-5c2e9c614088",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Kendra Scott se aleja de Instagram tras su divorcio de Zac Brown",
+   "texto": "La diseñadora de joyas Kendra Scott anunció que se tomará un descanso de Instagram tras su divorcio del músico Zac Brown tras seis meses de matrimonio. Te contamos por qué Kendra Scott decidió alejarse de las redes tras su separación.",
+   "foto": "media/diario-5c2e9c614088.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439216/kendra-scott-taking-a-break-from-instagram-amid-zac-brown-divorce?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 20,
+   "fecha": 1798898294
+  },
   {
    "id": "cand-6191",
    "tipo": "noticia",
@@ -1810,21 +1825,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798712886
-  },
-  {
-   "id": "senal-f7ae824b9f74",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "marvel rivals",
-   "texto": "Se han anunciado los equipos All-State oficiales para las competiciones de Esports de Marvel Rivals, Rocket League y Splatoon. Las listas destacan a los mejores jugadores y rosters seleccionados dentro de esta categoría.",
-   "foto": "media/senal-f7ae824b9f74.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://chsaanow.com/news/2026/12/30/esports-all-state-teams-2026-fall",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798711655
   }
  ]
 }
