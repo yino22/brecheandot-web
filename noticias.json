@@ -1,6 +1,21 @@
 {
- "actualizado": 1798915368,
+ "actualizado": 1798916277,
  "items": [
+  {
+   "id": "diario-b08cfd7fc1cb",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Deamvi asistió a más de 38 mil mujeres y ejecutó 9,223 órdenes de arresto en 2026",
+   "texto": "Deamvi asistió a 38,578 mujeres y ejecutó 9,223 órdenes de arresto por violencia de género en 2026 en República Dominicana, mostrando las estadísticas oficiales sobre denuncias.",
+   "foto": "media/diario-b08cfd7fc1cb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Noticias SIN",
+   "url_fuente": "https://noticiassin.com/pais/nacional/2027/01/02/deamvi-asistio-a-38578-mujeres-y-ejecuto-9223-arrestos-en-2026-2199084/",
+   "seccion": "dominicana",
+   "puntos": 50,
+   "fecha": 1798916277
+  },
   {
    "id": "cand-6197",
    "tipo": "noticia",
@@ -1809,21 +1824,6 @@
    "seccion": "dominicana",
    "puntos": 35,
    "fecha": 1798731321
-  },
-  {
-   "id": "diario-40682272fbe2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Tormenta de Año Nuevo amenaza de costa a costa",
-   "texto": "Un severo sistema de tormentas de Año Nuevo se desplaza desde California hasta la Costa Este, trayendo intensas lluvias y nieve. Así es como afecta los viajes festivos y qué significa esto para tus planes.",
-   "foto": "media/diario-40682272fbe2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Noticias Telemundo",
-   "url_fuente": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/clima/video/la-tormenta-de-ano-nuevo-amenaza-con-extenderse-desde-california-hasta-la-costa-este-tmvo13259906",
-   "seccion": "clima",
-   "puntos": 85,
-   "fecha": 1798730095
   }
  ]
 }
