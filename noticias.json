@@ -1,6 +1,21 @@
 {
- "actualizado": 1798898294,
+ "actualizado": 1798899878,
  "items": [
+  {
+   "id": "diario-dff4e3d592da",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Cómo les fue a las principales cripto como Bitcoin y Ether en 2026",
+   "texto": "El rendimiento del mercado de criptomonedas en 2026 mostró una tendencia a la baja para activos principales como bitcoin y ether. Por qué fue un año difícil para el ecosistema cripto explicado con datos del mercado.",
+   "foto": "media/diario-dff4e3d592da.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Bloomberg Línea",
+   "url_fuente": "https://www.bloomberglinea.com/cripto/como-les-fue-a-las-principales-cripto-durante-el-2026-del-bitcoin-al-ether/",
+   "seccion": "economia",
+   "puntos": 45,
+   "fecha": 1798899878
+  },
   {
    "id": "diario-5c2e9c614088",
    "tipo": "noticia",
@@ -1810,21 +1825,6 @@
    "seccion": "clima",
    "puntos": null,
    "fecha": 1798714116
-  },
-  {
-   "id": "senal-c57a865f9c83",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "malam tahun baru",
-   "texto": "Transjakarta ajustó 21 rutas de transporte durante la celebración de Nochevieja 2027 para gestionar la movilidad ciudadana.",
-   "foto": "media/senal-c57a865f9c83.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://megapolitan.kompas.com/read/2026/12/31/17001111/transjakarta-sesuaikan-21-rute-saat-malam-tahun-baru-2027-ini-daftarnya",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798712886
   }
  ]
 }
