@@ -1,6 +1,21 @@
 {
- "actualizado": 1798888189,
+ "actualizado": 1798889418,
  "items": [
+  {
+   "id": "senal-34a81842b999",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "xbox games",
+   "texto": "Microsoft cierra el año 2026 enfrentando nuevos cambios y controversias en su división de videojuegos, mientras continúan las dudas sobre su estrategia a futuro.",
+   "foto": "media/senal-34a81842b999.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.polygon.com/xbox-2026-year-in-review/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798889418
+  },
   {
    "id": "senal-6981b4044501",
    "tipo": "tendencia",
@@ -1809,21 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798703038
-  },
-  {
-   "id": "senal-902dcef8e42a",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "새해 전야",
-   "texto": "Una tormenta con niveles récord de lluvia azotó el estado de California en vísperas de Año Nuevo, acumulando en un solo día el equivalente a un mes completo de precipitaciones de su temporada húmeda.",
-   "foto": "media/senal-902dcef8e42a.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.koreatimes.com/article/11637422",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798701804
   }
  ]
 }
