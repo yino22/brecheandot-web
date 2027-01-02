@@ -1,6 +1,21 @@
 {
- "actualizado": 1798867555,
+ "actualizado": 1798868445,
  "items": [
+  {
+   "id": "senal-8188741cb5f4",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "heath ledger",
+   "texto": "El difunto actor Heath Ledger firmó su testamento a los 24 años dejando todos sus bienes a sus padres y hermanas, sin actualizarlo tras el nacimiento de su hija dos años después.",
+   "foto": "media/senal-8188741cb5f4.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://finance.yahoo.com/small-business/articles/heath-ledger-signed-24-left-102812649.html",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798868445
+  },
   {
    "id": "cand-6190",
    "tipo": "noticia",
@@ -1812,21 +1827,6 @@
    "seccion": "dominicana",
    "puntos": 75,
    "fecha": 1798661959
-  },
-  {
-   "id": "diario-28f17ceba8c4",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Sharna Burgess Comparte Fotos Inéditas de su Familia Ensamblada",
-   "texto": "La bailarina Sharna Burgess compartió imágenes navideñas de su hijo Zane junto a los hijos de Brian Austin Green y Megan Fox. El festejo muestra cómo funciona una familia ensamblada en Hollywood de forma armoniosa.",
-   "foto": "media/diario-28f17ceba8c4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439172/megan-foxs-3-kids-with-brian-austin-green-shown-in-sharna-burgess-photo?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 22,
-   "fecha": 1798660728
   }
  ]
 }
