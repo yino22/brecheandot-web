@@ -1,6 +1,21 @@
 {
- "actualizado": 1798879492,
+ "actualizado": 1798880721,
  "items": [
+  {
+   "id": "senal-a24192e8dfc8",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "paul giamatti",
+   "texto": "El actor Paul Giamatti recibirá el galardón Chairman's Award en el Festival Internacional de Cine de Palm Springs el 7 de enero de 2027 por su trabajo en la película The Debut.",
+   "foto": "media/senal-a24192e8dfc8.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.mcgoo.com.au/paul-giamatti-palm-springs-chairmans-award-on-7-january-2027-for-the-debut/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798880721
+  },
   {
    "id": "senal-b24a92c227e9",
    "tipo": "tendencia",
@@ -1809,22 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798694426
-  },
-  {
-   "id": "cand-6176",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Evacuación inmediata en Kurten, Texas tras incendio y explosión química",
-   "texto": "🚨 An urgent evacuation order is in effect for parts of Kurten, Texas. Authorities ordered residents to leave northeast of Bryan following a fire and explosion involving hazardous materials. Emergency crews are on-site managing the Kurten hazmat incident to prevent further risks. This situation highlights how hazardous material protocols work during industrial accidents.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Kurten, Texas, Estados Unidos — Dec 30, 2026\n\n🚨 Se ha emitido una orden de evacuación inmediata para sectores de Kurten, Texas. Las autoridades ordenaron la salida de residentes al noreste de Bryan tras un incendio y explosión con materiales peligrosos. Equipos de emergencia trabajan en el lugar del incidente químico en Kurten para mitigar riesgos. Este suceso muestra cómo funciona el protocolo de evacuación ante emergencias industriales.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #KurtenTexas #Hazmat #TexasFire #myfirstwatchorder #brecheandot",
-   "foto": "media/cand-6176.jpg",
-   "video": "media/cand-6176.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhmSiV3BjtJ/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798688485
   }
  ]
 }
