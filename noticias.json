@@ -1,6 +1,21 @@
 {
- "actualizado": 1798900946,
+ "actualizado": 1798901207,
  "items": [
+  {
+   "id": "diario-0de2ba0d5823",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Jessica Alba compartirá su pensión de actriz de por vida con su ex Cash Warren",
+   "texto": "Según documentos judiciales presentados el 31 de diciembre, Jessica Alba y Cash Warren acordaron dividir al 50 % sus beneficios de jubilación de SAG-AFTRA tras su divorcio. Así es cómo funciona la división de bienes en un divorcio en California.",
+   "foto": "media/diario-0de2ba0d5823.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439215/jessica-albas-ex-cash-warren-gets-her-acting-pension-portion-in-divorce?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 35,
+   "fecha": 1798901207
+  },
   {
    "id": "cand-6193",
    "tipo": "noticia",
@@ -1812,21 +1827,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798717803
-  },
-  {
-   "id": "senal-73a50d569d32",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "steelers release michael badgley",
-   "texto": "Los Pittsburgh Steelers realizaron movimientos en su equipo de práctica que incluyeron la salida del pateador Michael Badgley.",
-   "foto": "media/senal-73a50d569d32.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.steelers.com/news/steelers-make-practice-squad-moves-x5917",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798716572
   }
  ]
 }
