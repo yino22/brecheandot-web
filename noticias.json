@@ -1,6 +1,21 @@
 {
- "actualizado": 1798873358,
+ "actualizado": 1798874583,
  "items": [
+  {
+   "id": "senal-e174e6d95855",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "insurance",
+   "texto": "Analistas económicos advierten sobre los factores que impactarán los costos de los seguros y la economía personal para el año 2027.",
+   "foto": "media/senal-e174e6d95855.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://foxbaltimore.com/news/nation-world/what-will-impact-your-wallet-in-2027-economic-analyst-offers-his-list",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798874583
+  },
   {
    "id": "senal-39cbcaac59f0",
    "tipo": "tendencia",
@@ -1812,21 +1827,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798669363
-  },
-  {
-   "id": "diario-f97d5748f6b2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Muere futbolista Diógenes Vinicius y su bebé en accidente de bote",
-   "texto": "El futbolista brasileño Diógenes Vinicius y su hijo de 11 meses Miguel murieron en un accidente de bote cerca de Río de Janeiro.",
-   "foto": "media/diario-f97d5748f6b2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439170/diogenes-vinicius-brazilian-soccer-star-baby-son-dead-in-boat-accident?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "deportes",
-   "puntos": 75,
-   "fecha": 1798668224
   }
  ]
 }
