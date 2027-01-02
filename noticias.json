@@ -1,6 +1,21 @@
 {
- "actualizado": 1798894471,
+ "actualizado": 1798895701,
  "items": [
+  {
+   "id": "senal-ac4485e44410",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "paramount+ shows to binge watch",
+   "texto": "La plataforma de streaming Paramount+ destaca tres series recomendadas para maratonear este fin de semana, incluyendo el estreno de un nuevo thriller de atracos.",
+   "foto": "media/senal-ac4485e44410.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://movieweb.com/paramount-series-binge-january-2-2027/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798895701
+  },
   {
    "id": "senal-33880f96c5d7",
    "tipo": "tendencia",
@@ -1809,21 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798709198
-  },
-  {
-   "id": "senal-1b611ba18283",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "kickboxing",
-   "texto": "El comentarista y podcaster Joe Rogan le sugirió al presidente de la UFC, Dana White, que abandone sus planes con el boxeo y promueva combates de kickboxing en su lugar.",
-   "foto": "media/senal-1b611ba18283.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/mma/articles/joe-rogan-told-dana-white-232055809.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798707961
   }
  ]
 }
