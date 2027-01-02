@@ -1,6 +1,21 @@
 {
- "actualizado": 1798909921,
+ "actualizado": 1798911252,
  "items": [
+  {
+   "id": "diario-a5556d5ab73c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Revelan causa de muerte de Ana Gabriela Amato, esposa de Julián Quiñones",
+   "texto": "Un representante del atleta Julián Quiñones compartió la causa de muerte de Ana Gabriela Amato en Arabia Saudita. Este reporte aclara por qué murió la esposa del jugador de la Selección Mexicana.",
+   "foto": "media/diario-a5556d5ab73c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "E! News",
+   "url_fuente": "https://www.eonline.com/news/1439219/julian-quinones-wife-ana-gabriela-amato-dead-cause-of-death-revealed?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "seccion": "entretenimiento",
+   "puntos": 65,
+   "fecha": 1798911252
+  },
   {
    "id": "diario-63d6098005b7",
    "tipo": "noticia",
@@ -1811,21 +1826,6 @@
    "seccion": "clima",
    "puntos": 85,
    "fecha": 1798725174
-  },
-  {
-   "id": "diario-fcc72772831e",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Al menos 60 atrapados tras alud de nieve en Cachemira",
-   "texto": "Al menos 60 personas quedaron atrapadas tras un alud de nieve en una aldea de Cachemira en el Himalaya, activando operativos de rescate de emergencia en la región.",
-   "foto": "media/diario-fcc72772831e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Independent en Español",
-   "url_fuente": "https://www.independentespanol.com/noticias/medio-ambiente/al-menos-60-atrapados-tras-una-alud-de-nieve-en-una-aldea-de-cachemira-en-el-himalaya-b3110558.html",
-   "seccion": "clima",
-   "puntos": 85,
-   "fecha": 1798723948
   }
  ]
 }
