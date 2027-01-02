@@ -1,6 +1,22 @@
 {
- "actualizado": 1798912581,
+ "actualizado": 1798913234,
  "items": [
+  {
+   "id": "cand-6196",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "Aviones de combate de EE. UU. e Israel vuelan sobre Bagdad",
+   "texto": "🚨 Military aircraft are spotted flying at low altitude over Baghdad. US and Israeli warplanes were reported flying over Baghdad at low altitude. This development in Baghdad, Iraq, comes amid escalating regional tensions. Authorities are monitoring the situation as military flights continue over the capital.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Baghdad, Iraq — Jan 2, 2027\n\n🚨 Aeronaves militares fueron avistadas volando a baja altitud sobre Bagdad. Reportaron que aviones de combate de Estados Unidos e Israel vuelan sobre Bagdad a baja altitud. Este hecho en Bagdad, Irak, ocurre en medio de crecientes tensiones regionales. Las autoridades monitorean la situación mientras los vuelos militares continúan sobre la capital.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #Baghdad #MiddleEast #usa #brecheandot",
+   "foto": "media/cand-6196.jpg",
+   "video": "",
+   "youtube": "2X1CC48DJF8",
+   "redes": {
+    "youtube": "https://www.youtube.com/shorts/2X1CC48DJF8"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798913234
+  },
   {
    "id": "diario-f6cb44bc4e36",
    "tipo": "noticia",
@@ -1807,25 +1823,6 @@
    "seccion": "clima",
    "puntos": 10,
    "fecha": 1798726409
-  },
-  {
-   "id": "cand-5243",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "¿Por qué no debes apagar el botón ESP de tu carro? 🚗",
-   "texto": "¿Por qué no debes apagar el botón ESP de tu carro? 🚗\n\nEse botón desconecta a tu guardián contra el derrape. Se llame ESP, ESC, DSC o VSA, el sistema vigila el ángulo del volante, el giro de la carrocería y cada rueda, y según Bosch compara tu dirección pedida con la real 25 veces por segundo. Si no coinciden, reduce la potencia y puede frenar una sola rueda para devolverte a tu trayectoria, algo imposible con un solo pedal. Bosch afirma que puede evitar hasta 8 de cada 10 accidentes por derrape y estimó unas 15.000 vidas salvadas en la Unión Europea en 25 años, hasta 2020. Pero no crea agarre: con neumáticos gastados o exceso de velocidad manda la física. Si el testigo parpadea, está trabajando; si queda fijo y no es el indicador de apagado, puede haber una falla. Solo apágalo un momento si estás atascado en nieve, barro o arena, y enciéndelo en cuanto salgas.\n\n¿Sabías que ese botón solo debería apagarse unos segundos para salir de un atasco?\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#ESP #SeguridadVial #Carros #ComoFunciona #Curiosidades #AprendiendoConBrecheandot #Brecheandot #AprendeCadaDia #ManejoSeguro #Derrape #Bosch #DidYouKnow",
-   "foto": "media/cand-5243.jpg",
-   "video": "",
-   "youtube": "ACmUCwOc9DA",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/30599717909621325/",
-    "instagram": "https://www.instagram.com/reel/DhnZ8whhp1y/",
-    "tiktok": "https://www.tiktok.com/@aprendiendooficial/video/7725468710156209422",
-    "youtube": "https://www.youtube.com/shorts/ACmUCwOc9DA"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798726254
   }
  ]
 }
