@@ -1,6 +1,21 @@
 {
- "actualizado": 1798877038,
+ "actualizado": 1798878265,
  "items": [
+  {
+   "id": "senal-d3411ca593cb",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "lil durk",
+   "texto": "El rapero Lil Durk se acerca a la posibilidad de obtener su libertad tras presentar una propuesta de fianza ante las autoridades.",
+   "foto": "media/senal-d3411ca593cb.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.xxlmag.com/lil-durk-jail-release-bond-package/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798878265
+  },
   {
    "id": "senal-05f1924ebc5c",
    "tipo": "tendencia",
@@ -1809,22 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798684817
-  },
-  {
-   "id": "cand-6174",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "Fuerte temporal inunda calles de San Francisco",
-   "texto": "🚨 A heavy rainstorm hits San Francisco with intense flooding in hours. A severe rainstorm hit San Francisco, California, dumping a massive amount of water in just a few hours and causing flash flooding across the city. Local authorities are monitoring the situation as streets and infrastructure deal with heavy rainfall. How this affects traffic and daily commute remains a primary concern for residents.\nWhat else would you like me to explain the easy way in 30 seconds? The comment with the most likes becomes the next video.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 San Francisco, Estados Unidos — Dec 30, 2026\n\n🚨 Una fuerte tormenta azota San Francisco dejando inundaciones en pocas horas. Un fuerte temporal de lluvias azotó San Francisco, California, acumulando una gran cantidad de agua en pocas horas y provocando inundaciones repentinas en la ciudad. Las autoridades locales monitorean la situación mientras las calles y la infraestructura enfrentan la acumulación de agua. Cómo te afecta en el tráfico y traslado diario es una de las principales preocupaciones para los residentes.\n¿Qué otra cosa o noticia quieres que te explique fácil en 30 segundos? El comentario con más likes es el próximo video.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #SanFrancisco #WeatherUpdate #brecheandot",
-   "foto": "media/cand-6174.jpg",
-   "video": "media/cand-6174.mp4",
-   "youtube": "",
-   "redes": {
-    "instagram": "https://www.instagram.com/reel/DhmBa8GKCXZ/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798679544
   }
  ]
 }
