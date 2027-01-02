@@ -1,6 +1,21 @@
 {
- "actualizado": 1798907041,
+ "actualizado": 1798908362,
  "items": [
+  {
+   "id": "diario-e7354514e95c",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "Legislatura de NY 2027: Inicia nueva sesión",
+   "texto": "El Senado y la Asamblea estatal de Nueva York iniciaron su sesión legislativa con legisladores latinos en altos cargos, exigiendo nuevas protecciones. Qué significa esto para la política de Nueva York y las comunidades locales.",
+   "foto": "media/diario-e7354514e95c.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "El Diario NY",
+   "url_fuente": "https://eldiariony.com/2027/01/02/legislatura-de-ny-2027-retos-y-llamado-a-aprobar-mas-protecciones/",
+   "seccion": "nueva-york",
+   "puntos": 15,
+   "fecha": 1798908362
+  },
   {
    "id": "diario-91822d9d1c31",
    "tipo": "noticia",
@@ -1812,21 +1827,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798722807
-  },
-  {
-   "id": "senal-02727e744744",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "television show",
-   "texto": "Se han anunciado las fechas de estreno previstas para las series nuevas y las temporadas que regresan más esperadas de la televisión de cara a 2027.",
-   "foto": "media/senal-02727e744744.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://deadline.com/lists/most-anticipated-tv-shows-2027/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798722719
   }
  ]
 }
