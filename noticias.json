@@ -1,6 +1,21 @@
 {
- "actualizado": 1798870903,
+ "actualizado": 1798872129,
  "items": [
+  {
+   "id": "senal-1dd8a63a8220",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "how many episodes in season 3 of p valley",
+   "texto": "La tercera temporada de la serie P-Valley genera expectativa entre los seguidores con el estreno de su episodio 7, del cual ya se conocen los detalles sobre su fecha de lanzamiento, horario y plataforma de transmisión.",
+   "foto": "media/senal-1dd8a63a8220.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.thereviewgeek.com/pvalley-s3e7releasedate/",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798872129
+  },
   {
    "id": "senal-974f06f0bb9d",
    "tipo": "tendencia",
@@ -1812,21 +1827,6 @@
    "seccion": "entretenimiento",
    "puntos": 35,
    "fecha": 1798666655
-  },
-  {
-   "id": "diario-e3b29ecb2ca8",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Cenizas de Clint Eastwood con su Gerente",
-   "texto": "Tras su cremación el 23 de diciembre, las cenizas de Clint Eastwood se mantienen en la casa de su manager en Carmel, California, revelando su lugar de descanso final.",
-   "foto": "media/diario-e3b29ecb2ca8.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439175/clint-eastwood-resting-place-ashes-with-howard-bernstein-business-manager?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 65,
-   "fecha": 1798664871
   }
  ]
 }
