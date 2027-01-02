@@ -1,6 +1,21 @@
 {
- "actualizado": 1798868445,
+ "actualizado": 1798869677,
  "items": [
+  {
+   "id": "senal-456a541014fe",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "hayden christensen",
+   "texto": "Se ha revelado el tráiler final de la segunda temporada de la serie 'Star Wars: Ahsoka', generando gran expectativa entre los seguidores de la saga sobre el regreso de Hayden Christensen en su papel.",
+   "foto": "media/senal-456a541014fe.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798869677
+  },
   {
    "id": "senal-8188741cb5f4",
    "tipo": "tendencia",
@@ -1812,21 +1827,6 @@
    "seccion": "entretenimiento",
    "puntos": 35,
    "fecha": 1798663605
-  },
-  {
-   "id": "diario-0d9fd42c4734",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Miles de policías vigilarán Año Nuevo en Times Square por amenaza de guerra con Irán",
-   "texto": "Miles de agentes de policía vigilarán la celebración de Año Nuevo en Times Square, Nueva York, debido a los riesgos de seguridad vinculados al conflicto con Irán. Esto muestra cómo las tensiones globales afectan a los eventos locales y grandes concentraciones.",
-   "foto": "media/diario-0d9fd42c4734.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Listín Diario",
-   "url_fuente": "https://listindiario.com/las-mundiales/20261230/policia-vigilara-despedida-ano-times-square-debido-riesgo-guerra-iran_935566.html",
-   "seccion": "dominicana",
-   "puntos": 75,
-   "fecha": 1798661959
   }
  ]
 }
