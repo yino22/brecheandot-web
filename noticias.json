@@ -1,6 +1,21 @@
 {
- "actualizado": 1798881973,
+ "actualizado": 1798883204,
  "items": [
+  {
+   "id": "senal-9e2b396aa26a",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "bobby fischer",
+   "texto": "El legendario campeón mundial de ajedrez Bobby Fischer ofreció su perspectiva sobre quiénes son considerados los cinco mejores jugadores de la historia en este deporte.",
+   "foto": "media/senal-9e2b396aa26a.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798883204
+  },
   {
    "id": "senal-918de1c82f1c",
    "tipo": "tendencia",
@@ -1809,21 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798696889
-  },
-  {
-   "id": "senal-75a31203f152",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "跨年夜",
-   "texto": "Una fuerte masa de aire frío impacta las celebraciones de Nochevieja, activando alertas por temperaturas inferiores a los 10 grados en siete縣市, incluyendo Taipéi y Nuevo Taipéi.",
-   "foto": "media/senal-75a31203f152.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%86%B7%E6%B0%A3%E5%9C%98%E4%BE%86%E8%A5%B2%EF%BC%81%E9%9B%99%E5%8C%97%E7%AD%897%E7%B8%A3%E5%B8%82%E4%BD%8E%E6%BA%AB%E7%89%B9%E5%A0%B1-%E6%81%90%E4%B8%8D%E5%88%B010%E2%84%83-032911691.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798695655
   }
  ]
 }
