@@ -1,6 +1,21 @@
 {
- "actualizado": 1798884431,
+ "actualizado": 1798885732,
  "items": [
+  {
+   "id": "senal-3c73738a3d80",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "石油",
+   "texto": "Analistas advierten sobre dos grandes riesgos para la economía global este año, luego de señalar los factores que permitieron eludir una crisis en el periodo anterior, con la atención puesta en el mercado del petróleo.",
+   "foto": "media/senal-3c73738a3d80.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.worldjournal.com/wj/story/121209/9975131?zh-cn",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798885732
+  },
   {
    "id": "senal-7ff523ac2e38",
    "tipo": "tendencia",
@@ -1809,21 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798699347
-  },
-  {
-   "id": "senal-e7f0bc93183e",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "hawaii women's basketball",
-   "texto": "El equipo de baloncesto femenino de Nevada (Wolf Pack) inicia su participación en la conferencia enfrentándose como visitante al conjunto de Hawái.",
-   "foto": "media/senal-e7f0bc93183e.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://nevadawolfpack.com/news/2026/12/29/womens-basketball-wolf-pack-kicks-off-conference-play-at-hawai-i.aspx",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798698118
   }
  ]
 }
