@@ -1,6 +1,21 @@
 {
- "actualizado": 1798904583,
+ "actualizado": 1798905811,
  "items": [
+  {
+   "id": "diario-34973f8c3c35",
+   "tipo": "noticia",
+   "origen": "diario",
+   "titular": "161 muertos en ataques de EE.UU. e Israel a Irán",
+   "texto": "Ataques aéreos de Estados Unidos e Israel afectaron 28 provincias de Irán, dejando 161 fallecidos y 765 heridos, según los servicios de emergencia.",
+   "foto": "media/diario-34973f8c3c35.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Diario Libre",
+   "url_fuente": "https://www.diariolibre.com/mundo/medio-oriente/2027/01/02/suben-a-161-los-muertos-en-los-ataques-de-eeuu-e-israel-contra-iran/3764395",
+   "seccion": "dominicana",
+   "puntos": 95,
+   "fecha": 1798905811
+  },
   {
    "id": "diario-3a3cf0cc0758",
    "tipo": "noticia",
@@ -1812,21 +1827,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798721491
-  },
-  {
-   "id": "senal-89bad4b8a9b4",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "lake tahoe weather snow",
-   "texto": "Varias estaciones de esquí en la región de Lake Tahoe implementaron cierres de montaña y actualizaciones operativas debido a las condiciones meteorológicas adversas registradas el miércoles 30 de diciembre.",
-   "foto": "media/senal-89bad4b8a9b4.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://blog.palisadestahoe.com/operations/december-29-operations-update/",
-   "seccion": "clima",
-   "puntos": null,
-   "fecha": 1798720263
   }
  ]
 }
