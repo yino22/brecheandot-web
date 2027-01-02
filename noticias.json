@@ -1,6 +1,21 @@
 {
- "actualizado": 1798883204,
+ "actualizado": 1798884431,
  "items": [
+  {
+   "id": "senal-7ff523ac2e38",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "coco gauff",
+   "texto": "Una destacada figura del tenis ha emitido una audaz predicción sobre la intensa batalla por el número uno del ranking mundial entre Coco Gauff, Elena Rybakina, Aryna Sabalenka y Mirra Andreeva.",
+   "foto": "media/senal-7ff523ac2e38.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.tennis365.com/tennis-news/slam-champion-one-word-prediction-no-1-gauff-rybakina-sabalenka-andreeva",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798884431
+  },
   {
    "id": "senal-9e2b396aa26a",
    "tipo": "tendencia",
@@ -1809,21 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798698118
-  },
-  {
-   "id": "senal-efa43e408297",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "tia chan",
-   "texto": "El equipo profesional de hockey sobre hielo San Jose Sea Lions ha debutado de manera impresionante en la PWHL, capturando la atencion global de los aficionados.",
-   "foto": "media/senal-efa43e408297.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://sports.yahoo.com/womens-college-basketball/articles/san-jose-sea-lions-taken-200934378.html",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798696889
   }
  ]
 }
