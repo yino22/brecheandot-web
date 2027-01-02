@@ -1,6 +1,21 @@
 {
- "actualizado": 1798872129,
+ "actualizado": 1798873358,
  "items": [
+  {
+   "id": "senal-39cbcaac59f0",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "joseph baena",
+   "texto": "Katherine Schwarzenegger compartió fotografías de su celebración navideña familiar junto a sus padres, Maria Shriver y Arnold Schwarzenegger. Las imágenes generaron interés en las redes sociales debido a la ausencia de Joseph Baena en las postales compartidas.",
+   "foto": "media/senal-39cbcaac59f0.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://people.com/katherine-schwarzenegger-shares-family-christmas-photos-with-parents-maria-shriver-arnold-12433033",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798873358
+  },
   {
    "id": "senal-1dd8a63a8220",
    "tipo": "tendencia",
@@ -1812,21 +1827,6 @@
    "seccion": "deportes",
    "puntos": 75,
    "fecha": 1798668224
-  },
-  {
-   "id": "diario-b236a9de04b2",
-   "tipo": "noticia",
-   "origen": "diario",
-   "titular": "Diane von Furstenberg publica selfies en traje de baño",
-   "texto": "La diseñadora de moda Diane von Furstenberg publicó selfies en traje de baño antes de cumplir 80 años el 31 de diciembre, inspirando a sus fans. Por qué envejecer con confianza importa en la moda.",
-   "foto": "media/diario-b236a9de04b2.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "E! News",
-   "url_fuente": "https://www.eonline.com/news/1439176/diane-von-furstenberg-shares-bathing-suit-selfies-ahead-of-80th-birthday?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "seccion": "entretenimiento",
-   "puntos": 35,
-   "fecha": 1798666655
   }
  ]
 }
