@@ -1,6 +1,21 @@
 {
- "actualizado": 1798886960,
+ "actualizado": 1798888189,
  "items": [
+  {
+   "id": "senal-6981b4044501",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "la habana",
+   "texto": "La Habana permanece bajo alta tensión al cumplirse tres días de los recientes ataques ejecutados por Estados Unidos contra territorio cubano.",
+   "foto": "media/senal-6981b4044501.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.telemundo.com/noticias/la-habana-bajo-tension-tres-dias-despues-de-los-ataques-de-ee-uu-contra-cuba-tmvo9946328",
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798888189
+  },
   {
    "id": "senal-bf21c7461c77",
    "tipo": "tendencia",
@@ -1809,21 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798701804
-  },
-  {
-   "id": "senal-a1018c6318ce",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "australian open",
-   "texto": "Se han anunciado cinco partidos de la fase de grupos que captan la atención de cara al torneo United Cup de 2027, un evento clave vinculado al inicio de la temporada de tenis en Australia.",
-   "foto": "media/senal-a1018c6318ce.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://www.wtatennis.com/news/4625390/five-group-stage-matches-to-watch-at-the-2027-united-cup",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798700577
   }
  ]
 }
