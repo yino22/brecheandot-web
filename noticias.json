@@ -1,6 +1,22 @@
 {
- "actualizado": 1798900823,
+ "actualizado": 1798900833,
  "items": [
+  {
+   "id": "cand-6193",
+   "tipo": "noticia",
+   "origen": "redes",
+   "titular": "EE. UU. lanza bomba MOAB sobre isla iraní en el estrecho de Ormuz",
+   "texto": "🚨 U.S. forces have deployed one of their largest non-nuclear bombs in the Middle East. CENTCOM confirmed that U.S. forces launched a GBU-43 MOAB against an island used by the Islamic Revolutionary Guard Corps to threaten maritime traffic. The strike took place within the first hour of Operation Epic Fury's resumption. Analysts are evaluating what this means for global oil trade and shipping security in the region.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estrecho de Ormuz, Irán — Jan 2, 2027\n\n🚨 Fuerzas de EE. UU. lanzan una de sus bombas no nucleares más potentes en Medio Oriente. CENTCOM confirmó que las fuerzas estadounidenses lanzaron una bomba GBU-43 MOAB sobre una isla iraní utilizada por la Guardia Revolucionaria para amenazar el tráfico marítimo. El ataque ocurrió durante la primera hora de la reanudación de la Operación Furia Épica. Diversos análisis explican qué significa esto para el comercio global y la seguridad marítima en el estrecho de Ormuz.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #CENTCOM #StraitOfHormuz #Iran #usa #brecheandot",
+   "foto": "media/cand-6193.jpg",
+   "video": "media/cand-6193.mp4",
+   "youtube": "",
+   "redes": {
+    "tiktok": "https://www.tiktok.com/@brecheandot/video/7726219864800578829"
+   },
+   "seccion": "general",
+   "puntos": null,
+   "fecha": 1798900769
+  },
   {
    "id": "cand-6194",
    "tipo": "noticia",
@@ -16,23 +32,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798900719
-  },
-  {
-   "id": "cand-6193",
-   "tipo": "noticia",
-   "origen": "redes",
-   "titular": "EE. UU. lanza bomba MOAB sobre isla iraní en el estrecho de Ormuz",
-   "texto": "🚨 U.S. forces have deployed one of their largest non-nuclear bombs in the Middle East. CENTCOM confirmed that U.S. forces launched a GBU-43 MOAB against an island used by the Islamic Revolutionary Guard Corps to threaten maritime traffic. The strike took place within the first hour of Operation Epic Fury's resumption. Analysts are evaluating what this means for global oil trade and shipping security in the region.\nAnd if I missed an important detail, or you know an extra fact about this, drop it below so everyone else can learn it too.\nFollow BRECHEANDOT on TikTok, Instagram and Facebook for daily news.\n\n📍 Estrecho de Ormuz, Irán — Jan 2, 2027\n\n🚨 Fuerzas de EE. UU. lanzan una de sus bombas no nucleares más potentes en Medio Oriente. CENTCOM confirmó que las fuerzas estadounidenses lanzaron una bomba GBU-43 MOAB sobre una isla iraní utilizada por la Guardia Revolucionaria para amenazar el tráfico marítimo. El ataque ocurrió durante la primera hora de la reanudación de la Operación Furia Épica. Diversos análisis explican qué significa esto para el comercio global y la seguridad marítima en el estrecho de Ormuz.\nY si me faltó algún detalle importante o tú sabes un dato extra sobre esto, déjalo aquí abajo para que los demás también lo aprendan.\nSigue a BRECHEANDOT en TikTok, Instagram y Facebook para noticias diarias.\n\n#BreakingNews #CENTCOM #StraitOfHormuz #Iran #usa #brecheandot",
-   "foto": "media/cand-6193.jpg",
-   "video": "media/cand-6193.mp4",
-   "youtube": "",
-   "redes": {
-    "facebook": "https://www.facebook.com/reel/1749860923511948/",
-    "facebook_news": "https://www.facebook.com/reel/1184764830816071/"
-   },
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798900769
   },
   {
    "id": "diario-dff4e3d592da",
