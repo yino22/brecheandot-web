@@ -1,6 +1,21 @@
 {
- "actualizado": 1798891877,
+ "actualizado": 1798893243,
  "items": [
+  {
+   "id": "senal-c2500e7767d5",
+   "tipo": "tendencia",
+   "origen": "senal",
+   "titular": "snow",
+   "texto": "La autopista 50 del norte de California reabrió el tráfico tras permanecer cerrada durante la víspera de Año Nuevo a causa de una tormenta de nieve invernal.",
+   "foto": "media/senal-c2500e7767d5.jpg",
+   "video": "",
+   "redes": {},
+   "fuente": "Google Trends (EE. UU.)",
+   "url_fuente": "https://www.cbsnews.com/sacramento/news/highway-50-status-new-years-eve-after-closure/",
+   "seccion": "clima",
+   "puntos": null,
+   "fecha": 1798893243
+  },
   {
    "id": "senal-af6559dd6fae",
    "tipo": "tendencia",
@@ -1809,21 +1824,6 @@
    "seccion": "general",
    "puntos": null,
    "fecha": 1798706731
-  },
-  {
-   "id": "senal-e905576b7f14",
-   "tipo": "tendencia",
-   "origen": "senal",
-   "titular": "invincible",
-   "texto": "La marca Super7 ha presentado oficialmente una nueva figura de acción de edición deluxe del personaje Mark Grayson, conocido por la serie Invincible, luciendo su icónica camisa negra y azul.",
-   "foto": "media/senal-e905576b7f14.jpg",
-   "video": "",
-   "redes": {},
-   "fuente": "Google Trends (EE. UU.)",
-   "url_fuente": "https://bleedingcool.com/collectibles/super7-debuts-invincible-mark-grayson-black-blue-shirt-dx-figure/",
-   "seccion": "general",
-   "puntos": null,
-   "fecha": 1798705504
   }
  ]
 }
